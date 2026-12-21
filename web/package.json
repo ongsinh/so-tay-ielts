@@ -1,0 +1,40 @@
+{
+  "name": "so-tay-ielts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "db:migrate": "tsx --env-file=.env.local scripts/migrate.ts",
+    "db:seed": "tsx --env-file=.env.local scripts/seed.ts",
+    "db:seed:grammar": "tsx --env-file=.env.local scripts/seed-grammar.ts",
+    "db:seed:vocab": "tsx --env-file=.env.local scripts/seed-vocab.ts",
+    "db:admin": "tsx --env-file=.env.local scripts/make-admin.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0",
+    "@vercel/functions": "^4.0.5",
+    "cmu-pronouncing-dictionary": "^3.0.0",
+    "lucide-react": "^1.94.0",
+    "next": "^16.5.3",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1",
+    "web-push": "^4.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/web-push": "^3.6.4",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}

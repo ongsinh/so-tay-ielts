@@ -1,0 +1,40 @@
+import { ArrowRight, ClipboardCheck, Layers, Lock, NotebookPen, Search } from "lucide-react";
+import Link from "next/link";
+import { LessonItem, LevelChip } from "@/components/grammar/Theory";
+import { TrackButton } from "@/components/grammar/Study";
+import { Shell } from "@/components/Shell";
+import { getUser } from "@/lib/auth";
+import { home, kpList, roadmap, testName, topicList, type TestRow } from "@/lib/grammar/server";
+export const metadata = { title: "Ngữ pháp B1 – B2" };
+
+const TABS = [["b1", "Lộ trình B1"], ["b2", "Lộ trình B2"], ["chu-diem", "Theo chủ điểm"], ["tu-vung", "Từ vựng"]] as const;
+export default async function Page({ searchParams }: { searchParams: Promise<{ tab?: string }> }) {
+  const user = await getUser(), h = user ? await home(user) : null, r = h ?? (await roadmap(null));
+  const asked = (await searchParams).tab, tab = TABS.some((t) => t[0] === asked) ? asked! : h?.prefs.track === "B2" ? "b2" : "b1", track = tab === "b2" ? "B2" : "B1";
+  const [topics, kps] = tab === "chu-diem" ? await Promise.all([topicList(), h?.kps ?? kpList()]) : [[], []];
+  const complete = r.lessons.filter((l) => l.status === "done" || l.status === "master").length, pct = Math.round((complete / r.lessons.length) * 100);
+  return <Shell user={user} active="/ngu-phap" theme="mint"><div className="stack">
+    <header className="page-header"><div className="row wrap"><h1 className="t-display grow">Ngữ pháp và từ vựng</h1><Link href="/ngu-phap/tra-cuu" className="btn btn--soft btn--sm"><Search size={17} />Tra cứu</Link>{h && <Link href="/ngu-phap/loi-sai" className="btn btn--soft btn--sm"><NotebookPen size={17} />Sổ lỗi sai{h.mistakes > 0 && <span className="count">{h.mistakes}</span>}</Link>}</div>
+      {h ? <div className="row"><div className="progress progress--accent grow" role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100} aria-label="Tiến độ chung"><div className="progress__bar" style={{ width: `${pct}%` }} /></div><span className="t-small num">{complete}/{r.lessons.length} bài</span></div> : <p>42 bài ngữ pháp và 28 chủ đề từ vựng trình độ B1, B2. Bạn có thể xem thử bài đầu của mỗi lộ trình.</p>}</header>
+    {h ? <div className="trio">
+      <section className="card card--grid stack-s"><span className="t-note">{h.next?.status === "learning" ? "Học tiếp nhé" : "Bài tiếp theo"}</span>{h.next ? <><h2 className="t-h3">{h.next.id} · {h.next.name_vi}</h2><p className="t-small">{h.next.done}/{h.next.exercises} bài luyện đã làm</p><Link href={`/ngu-phap/bai/${h.next.id}`} className="btn btn--primary" style={{ justifySelf: "start" }}>{h.next.status === "learning" ? "Học tiếp" : "Bắt đầu"}<ArrowRight size={18} /></Link></> : <h2 className="t-h3">Bạn đã học hết các bài</h2>}</section>
+      <section className="card stack-s"><h2 className="t-h3">Điểm yếu cần ôn</h2>{h.weak.length ? <ul className="stack-s">{h.weak.map((k) => <li key={k.code}><Link href={`/ngu-phap/chu-diem/${k.topic}#${k.code}`} className="row weak"><span className="grow">{k.title}</span><LevelChip level={k.level} score={k.score} /></Link></li>)}</ul> : <p className="t-small">{h.mastery.size ? "Chưa có phần nào dưới 80%." : "Làm vài bài luyện để thấy phần bạn còn yếu."}</p>}</section>
+      <section className="card card--tinted theme-lavender stack-s"><h2 className="t-h3">{h.due ? `${h.due} thẻ từ đến hạn` : "Không có thẻ nào đến hạn"}</h2><p className="t-small">{h.cards ? `Bạn đang ôn ${h.cards} thẻ theo lịch 1, 2, 4, 8, 16 ngày.` : "Mở một chủ đề từ vựng rồi bấm Học thẻ."}</p><Link href={h.due ? "/ngu-phap/on-the" : "/ngu-phap?tab=tu-vung"} className="btn btn--accent" style={{ justifySelf: "start" }}><Layers size={18} />{h.due ? "Ôn ngay" : "Chọn chủ đề"}</Link></section>
+    </div> : <section className="card card--tinted row wrap"><p className="grow"><b>Đăng nhập để làm bài luyện,</b> lưu tiến độ và ôn lại câu sai.</p><Link href="/auth/register?redirect=/ngu-phap" className="btn btn--primary">Tạo tài khoản</Link><Link href="/auth/login?redirect=/ngu-phap" className="btn btn--soft">Đăng nhập</Link></section>}
+    {h && !h.prefs.placement_at && <section className="card row wrap"><ClipboardCheck size={26} className="t-accent" /><p className="grow"><b>Chưa biết bắt đầu từ đâu?</b> Làm bài xếp lớp 30 câu, khoảng 15 phút, để biết nên học B1 hay B2.</p><Link href="/ngu-phap/lam/placement/all" className="btn btn--outline">Kiểm tra xếp lớp</Link></section>}
+    <nav className="seg seg--scroll" aria-label="Cách học">{TABS.map(([k, n]) => <Link key={k} href={`/ngu-phap?tab=${k}`} scroll={false} className="seg__item" aria-selected={tab === k} aria-current={tab === k ? "page" : undefined} role="tab">{n}</Link>)}</nav>
+    {(tab === "b1" || tab === "b2") && <Roadmap track={track} r={r} user={Boolean(user)} active={h?.prefs.track === track} />}
+    {tab === "chu-diem" && <div className="grid-topics">{topics.map((t) => { const ks = kps.filter((k) => k.topic === t.code), known = ks.filter((k) => h?.mastery.get(k.code)), avg = known.length ? Math.round(known.reduce((s, k) => s + h!.mastery.get(k.code)!.score, 0) / known.length) : 0; return <Link key={t.code} href={`/ngu-phap/chu-diem/${t.code}`} className="card topic"><span className="row between"><span className="chip chip--tag">{t.code}</span>{h?.prefs.mastered.includes(t.code) ? <span className="chip chip--success">Đã nắm</span> : <span className="t-small num">{known.length}/{ks.length} phần</span>}</span><b className="t-h3">{t.name_vi}</b><span className="t-small" lang="en">{t.name_en}</span><span className="progress progress--accent"><span className="progress__bar" style={{ width: `${avg * (known.length / ks.length)}%`, display: "block" }} /></span></Link>; })}</div>}
+    {tab === "tu-vung" && <div className="stack">{(["B1", "B2"] as const).map((tr) => <section key={tr} className="stack-s"><h2 className="t-h2">Chủ đề {tr}</h2><div className="grid-topics theme-lavender">{r.lessons.filter((l) => l.track === tr && l.kind === "V").map((l) => <Link key={l.id} href={`/ngu-phap/bai/${l.id}`} className="card topic"><span className="row between"><span className="chip chip--tag">{l.vocab}</span><span className="t-small num">{l.percent ? `${l.percent}%` : `${l.total} câu`}</span></span><b className="t-h3">{l.name_vi}</b><span className="t-small" lang="en">{l.name_en}</span></Link>)}</div></section>)}</div>}
+  </div></Shell>;
+}
+function Roadmap({ track, r, user, active }: { track: "B1" | "B2"; r: Awaited<ReturnType<typeof roadmap>>; user: boolean; active: boolean }) {
+  const ls = r.lessons.filter((l) => l.track === track), ts = r.tests.filter((t) => t.track === track), step = track === "B1" ? 3 : 2;
+  const blocks = Array.from({ length: Math.ceil(ls.length / step) }, (_, i) => ({ ls: ls.slice(i * step, i * step + step), end: (i + 1) * step }));
+  return <div className="stack"><div className="row wrap between"><p className="t-small">Bài kế tiếp mở khi bài trước đạt từ 60%. Bạn cũng có thể làm bài học vượt để mở sớm.</p>{user && <TrackButton track={track} active={active} />}</div>
+    <div className="blocks">{blocks.map((b, i) => <section key={b.end} className="card stack-s"><h2 className="t-h3">Chặng {i + 1}</h2><ul className="list list--units">{b.ls.map((l) => <LessonItem key={l.id} l={l} />)}{ts.filter((t) => t.pos === b.end).map((t) => <Test key={t.id} t={t} />)}</ul></section>)}</div></div>;
+}
+const Test = ({ t }: { t: TestRow }) => {
+  const inner = <><span className="unit__no theme-peach">{t.open ? <ClipboardCheck size={18} aria-hidden /> : <Lock size={17} aria-hidden />}</span><span className="grow"><b>{testName(t)}</b><span className="t-small unit__en">Kiểm tra U{t.units[0]}–U{t.units.at(-1)} · {t.total} điểm · {t.minutes} phút</span></span><span className="unit__meta">{t.best !== null ? <span className="chip chip--success">Cao nhất {t.best}%</span> : <span className="chip">{t.open ? "Sẵn sàng" : "Chưa mở"}</span>}</span></>;
+  return <li className={t.open ? "" : "is-locked"}>{t.open ? <Link href={`/ngu-phap/lam/test/${t.id}`} className="unit">{inner}</Link> : <div className="unit" title="Hoàn thành tất cả bài học được kiểm tra để mở">{inner}</div>}</li>;
+};

@@ -1,0 +1,174 @@
+= G19 | Câu điều kiện; unless, in case, provided | Conditionals; unless, in case, provided | Writing Task 2 nêu giải pháp và giả định. Speaking Part 3 hay hỏi What would happen if…
+@ G19.1 | Cấu tạo câu điều kiện | B1, B2
+- Gồm mệnh đề if và mệnh đề kết quả :: If it rains, we'll stay in. = Nếu trời mưa, chúng ta ở nhà.
+- if đứng đầu có dấu phẩy, đứng sau thì không :: We'll stay in if it rains. = Chúng ta ở nhà nếu trời mưa.
+! If I will see him, I'll tell him. => If I see him, I'll tell him. ; Không dùng will trong mệnh đề if.
+@ G19.2 | Loại 0: sự thật | B1, B2
+: Cấu trúc | If + hiện tại đơn, hiện tại đơn | If you heat ice, it melts.
+- Điều luôn đúng, quy tắc; if có thể thay bằng when :: If I drink coffee at night, I can't sleep. = Cứ uống cà phê buổi tối là tôi mất ngủ.
+! If you will mix red and blue, you get purple. => If you mix red and blue, you get purple. ; Cả hai vế dùng hiện tại đơn.
+@ G19.3 | Loại 1: có thể xảy ra | B1, B2
+: Cấu trúc | If + thì hiện tại, will / may / can + V | If we hurry, we'll catch it.
+: Mệnh lệnh | If + hiện tại, V! | If you're hungry, have a sandwich.
++ If you should…: có thể nhưng khó xảy ra :: If you should need help, call me. = Nhỡ có cần giúp thì gọi tôi.
+! If she studies hard, she would pass. => If she studies hard, she will pass. ; Tình huống có thật dùng will.
+@ G19.4 | Loại 2: không có thật ở hiện tại | B1, B2
+: Cấu trúc | If + quá khứ đơn, would / could / might + V | If I had time, I'd travel.
+- Lời khuyên với If I were you :: If I were you, I'd apologise. = Nếu là bạn, tôi sẽ xin lỗi.
++ were trang trọng hơn was cho mọi ngôi :: If he were here, he'd know what to do. = Nếu anh ấy ở đây, anh ấy sẽ biết phải làm gì.
+! If I would have money, I would buy it. => If I had money, I would buy it. ; Không dùng would trong mệnh đề if.
+@ G19.5 | Loại 3: trái với quá khứ | B1, B2
+: Cấu trúc | If + had + V3, would / could / might have + V3 | If I'd known, I'd have come.
+- Tiếc nuối hoặc giả định về việc đã qua :: If he had left earlier, he wouldn't have missed the train. = Nếu đi sớm hơn, anh ấy đã không lỡ tàu.
+! If I knew about it yesterday, I would have told you. => If I had known about it yesterday, I would have told you. ; Giả định về quá khứ dùng had + V3.
+@ G19.6 | Câu điều kiện hỗn hợp và đảo ngữ | B2
+: Quá khứ → hiện tại | If + had + V3, would + V | If I'd studied law, I'd be rich now.
+: Hiện tại → quá khứ | If + quá khứ đơn, would have + V3 | If I were braver, I'd have told him.
+: Đảo ngữ loại 1 | Should + S + V | Should you need help, call us.
+: Đảo ngữ loại 2 | Were + S (+ to V) | Were I you, I'd refuse.
+: Đảo ngữ loại 3 | Had + S + V3 | Had I known, I'd have left.
+! If had I known, I would have called. => Had I known, I would have called. ; Đảo ngữ thì bỏ if.
+@ G19.7 | unless, in case, as long as, provided (that) | B1, B2
+: unless | trừ khi, if … not | Unless you hurry, you'll be late.
+: in case | phòng khi | Take an umbrella in case it rains.
+: as / so long as | miễn là | You can go as long as you're back by ten.
+: provided (that) | với điều kiện là | I'll lend it to you provided you return it.
+! Unless you don't work, you'll fail. => Unless you work, you'll fail. ; unless đã có nghĩa phủ định.
+= G20 | Câu tường thuật | Reported speech | Writing Task 2 cần động từ tường thuật để dẫn ý kiến: claim, suggest, argue.
+@ G20.1 | Lùi thì | B1, B2
+: Hiện tại đơn → quá khứ đơn | "I like it." | She said she liked it.
+: Hiện tại tiếp diễn → quá khứ tiếp diễn | "I'm leaving." | He said he was leaving.
+: Quá khứ đơn, hiện tại hoàn thành → quá khứ hoàn thành | "I lost it." | He said he had lost it.
+: will → would, can → could, may → might, must → had to | "I'll help." | She said she would help.
+- Không lùi: sự thật hiển nhiên, động từ tường thuật ở hiện tại :: Tony says he's busy. = Tony nói cậu ấy đang bận.
+! She said that she will call me. => She said that she would call me. ; Lùi will thành would.
+@ G20.2 | Đổi đại từ, thời gian, nơi chốn | B1, B2
+: Thời gian | now → then, today → that day, tonight → that night | He said he was busy that day.
+: Thời gian | tomorrow → the next / following day, yesterday → the day before | She said she'd go the next day.
+: Thời gian | next week → the following week, last week → the week before, ago → before | two years before
+: Nơi chốn, chỉ định | here → there, this → that / the | He said he'd lived there.
+! He said he had seen her yesterday. => He said he had seen her the day before. ; Đổi yesterday khi tường thuật vào hôm khác.
+@ G20.3 | Câu hỏi tường thuật | B1, B2
+: Yes/No | asked + (sb) + if / whether + S + V | He asked if I was ready.
+: Wh- | asked + (sb) + Wh- + S + V | She asked where I lived.
+- Trật tự câu khẳng định, không có do/does/did, không dấu hỏi :: They asked what I wanted. = Họ hỏi tôi muốn gì.
+! He asked me where did I work. => He asked me where I worked. ; Không đảo ngữ.
+@ G20.4 | Mệnh lệnh và yêu cầu tường thuật | B1
+: Mệnh lệnh | told + sb + (not) to V | She told us to wait.
+: Yêu cầu | asked + sb + (not) to V | He asked me to help.
+! He told me don't touch it. => He told me not to touch it. ; Phủ định dùng not to V.
+! She said me to sit down. => She told me to sit down. ; say không đi trực tiếp với người.
+@ G20.5 | Động từ tường thuật và mẫu câu | B1, B2
+: V + to V | agree, offer, promise, refuse, threaten | He refused to pay.
+: V + sb + to V | advise, ask, beg, invite, order, remind, warn | She reminded me to lock up.
+: V + V-ing | admit, deny, suggest | He denied taking it.
+: V + that | claim, deny, explain, say, state, suggest | They claim that it works.
+: V + giới từ + V-ing | apologise for, insist on, accuse sb of | She apologised for being late.
+! He suggested to go out. => He suggested going out. ; suggest + V-ing hoặc that + mệnh đề.
+= G21 | Wish, if only và quá khứ giả định | Wishes and the unreal past | Nói về điều tiếc nuối, mong muốn trong Speaking Part 2.
+@ G21.1 | wish và if only | B1, B2
+: Ước về hiện tại | wish + quá khứ đơn / tiếp diễn | I wish I were taller.
+: Ước về quá khứ | wish + had + V3 | I wish I had studied more.
+: Phàn nàn | wish + người khác + would + V | I wish you would listen.
+: Ước có khả năng | wish + could + V | I wish I could fly.
+- If only mạnh hơn I wish :: If only I had more time! = Giá mà tôi có thêm thời gian!
+! I wish I would be rich. => I wish I were rich. ; Không dùng would cho chính mình.
+! I wish I didn't say that yesterday. => I wish I hadn't said that yesterday. ; Ước về quá khứ dùng had + V3.
+@ G21.2 | hope hay wish | B1, B2
+- Điều có thể xảy ra thì dùng hope :: I hope you pass your test. = Mong bạn thi đậu.
+- hope + to V khi cùng chủ ngữ :: We hope to see you soon. = Chúng tôi mong sớm gặp bạn.
+! I wish you have a good trip. => I hope you have a good trip. ; Điều có thể xảy ra ở tương lai dùng hope.
+@ G21.3 | Quá khứ giả định | B2
+: It's (high / about) time | + S + quá khứ đơn | It's time we left.
+: would rather + người khác | + S + quá khứ đơn | I'd rather you didn't smoke.
+: suppose, imagine, what if | + S + quá khứ đơn | Suppose you won a million dollars.
+- Dạng quá khứ nhưng nói về hiện tại hoặc tương lai :: It's high time you found a job. = Đã đến lúc bạn phải kiếm việc rồi.
+! It's time we go home. => It's time we went home. ; It's time + S + quá khứ đơn.
+= G22 | V-ing hay to V; prefer, would rather, had better | -ing or infinitive; preferences; purpose | Nhóm lỗi dạng động từ rất hay bị trừ điểm. Mục đích (in order to, so that) giúp lập luận rõ.
+@ G22.1 | Động từ + V-ing | B1, B2
+- Sau admit, avoid, deny, enjoy, finish, keep, mind, miss, practise, risk, suggest :: I enjoy living here. = Tôi thích sống ở đây.
+- Sau giới từ, kể cả to là giới từ :: I look forward to hearing from you. = Tôi mong nhận được tin bạn.
+- Làm chủ ngữ :: Swimming is good for you. = Bơi lội tốt cho bạn.
+~ can't help, feel like, give up, put off, it's no use, it's worth
+! I look forward to meet you. => I look forward to meeting you. ; to ở đây là giới từ.
+@ G22.2 | Động từ + to V | B1, B2
+- Sau afford, agree, arrange, decide, expect, fail, hope, learn, manage, offer, plan, promise, refuse, seem, tend, want :: We decided to wait. = Chúng tôi quyết định đợi.
+- Một số có người ở giữa: want, ask, advise, encourage, teach + sb + to V :: My parents want me to study abroad. = Bố mẹ muốn tôi du học.
+! I want that you come. => I want you to come. ; want + người + to V.
+@ G22.3 | Tân ngữ + động từ nguyên mẫu | B1, B2
+: let, make | let / make + sb + V | They made me wait.
+: Tri giác trọn vẹn | see / hear + sb + V | I saw him fall.
+: Tri giác một phần | see / hear + sb + V-ing | I saw him waiting.
+: Bị động | be made / seen / heard + to V | I was made to wait.
+! My boss made me to work late. => My boss made me work late. ; make + người + V không to.
+@ G22.4 | Động từ đi với cả hai dạng | B1, B2
+: remember, forget | V-ing: nhớ việc đã làm / to V: nhớ phải làm | I remember meeting him. / Remember to call.
+: stop | V-ing: thôi không làm / to V: dừng để làm | Stop talking! / We stopped to rest.
+: try | V-ing: thử / to V: cố gắng | Try restarting it. / I tried to sleep.
++ regret, go on, mean cũng đổi nghĩa :: I regret telling him. / We regret to inform you that… = Tôi hối hận đã nói. / Chúng tôi rất tiếc phải báo…
+- begin, start, continue, love, hate, prefer: nghĩa gần như không đổi :: It started raining / to rain. = Trời bắt đầu mưa.
+! I stopped to smoke last year and feel great. => I stopped smoking last year and feel great. ; Bỏ một thói quen dùng V-ing.
+@ G22.5 | prefer, would prefer, would rather, had better | B2
+: prefer | V-ing / N + to + V-ing / N | I prefer reading to watching TV.
+: would prefer | to V (rather than V) | I'd prefer to stay in.
+: would rather | V (than V) | I'd rather walk than drive.
+: had better | (not) + V | You'd better hurry.
+! I would rather to go home. => I would rather go home. ; would rather + V không to.
+@ G22.6 | Chỉ mục đích | B2
+: to / in order to / so as to | + V | I left early to avoid traffic.
+: Phủ định | in order not to / so as not to + V | He whispered so as not to wake us.
+: so (that) | + S + can / could / will / would + V | Write it down so that you don't forget.
+! She studied hard for passing the exam. => She studied hard to pass the exam. ; Mục đích dùng to V.
+= G23 | Both, either, neither; so, neither, nor | Both, either, neither; so, neither, nor | Trả lời ngắn tự nhiên trong hội thoại; so sánh hai đối tượng trong Writing.
+@ G23.1 | both, either, neither | B1
+: both … and | cả hai | Both Lan and Hoa came.
+: either … or | một trong hai | Either you or I must go.
+: neither … nor | cả hai đều không | Neither Tom nor Ben knew.
+: + of | both / either / neither of + the / đại từ | neither of us
+- both đi với động từ số nhiều; neither mang nghĩa phủ định nên động từ ở dạng khẳng định :: Neither answer is correct. = Cả hai đáp án đều không đúng.
+! Neither of them didn't come. => Neither of them came. ; neither đã là phủ định.
+@ G23.2 | So do I, Neither do I | B1, B2
+: Đồng tình câu khẳng định | So + trợ động từ + S | I like tea. – So do I.
+: Đồng tình câu phủ định | Neither / Nor + trợ động từ + S | I can't swim. – Neither can I.
+- Trợ động từ theo thì của câu trước :: She went home, and so did he. = Cô ấy về, anh ấy cũng về.
+! I'm tired. – So do I. => I'm tired. – So am I. ; Câu trước dùng be.
+@ G23.3 | Đảo ngữ sau as | B2
+: Cấu trúc | …, as + trợ động từ + S | He is a doctor, as was his father.
+- Văn viết trang trọng, nghĩa là cũng như vậy :: Prices rose, as did wages. = Giá tăng, lương cũng tăng.
+! Sales fell, as were profits. => Sales fell, as did profits. ; Động từ thường ở quá khứ thì dùng did.
+= G24 | Liên từ: thời gian và tương phản | Connectives: time and contrast | Từ nối tương phản là yếu tố chính của Coherence and Cohesion trong Writing Task 2.
+@ G24.1 | Liên từ thời gian | B1
+: until / till | cho đến khi | Wait until I come back.
+: as soon as | ngay khi | Call me as soon as you know.
+: while | trong khi | I read while she sleeps.
+- Nói về tương lai vẫn dùng thì hiện tại :: We'll eat after he arrives. = Anh ấy đến rồi chúng ta ăn.
+! Stay here until I will return. => Stay here until I return. ; Không dùng will sau until.
+@ G24.2 | although, though, even though | B1, B2
+: Cấu trúc | although / though / even though + S + V | Although it was late, we went out.
+- even though nhấn mạnh hơn; though thân mật, đứng được ở cuối câu :: It's small. It's comfortable, though. = Nó nhỏ. Nhưng thoải mái.
+! Although he was ill, but he went to work. => Although he was ill, he went to work. ; Không dùng although và but trong cùng một câu.
+@ G24.3 | despite, in spite of | B1, B2
+: + N / V-ing | despite / in spite of + N / V-ing | Despite the rain, we played.
+: + mệnh đề | despite the fact that + S + V | Despite the fact that he's old, he runs daily.
+! Despite of the rain, we went out. => Despite the rain, we went out. ; despite không có of.
+! Despite she was tired, she worked. => Despite being tired, she worked. ; Sau despite không phải mệnh đề.
+@ G24.4 | however, nevertheless, while, whereas | B1, B2
+: however | nối hai câu, có dấu phẩy | It's old. However, it works well.
+: nevertheless | trang trọng hơn however | It was risky. Nevertheless, they tried.
+: while / whereas | đối lập hai sự thật | I like tea, whereas she prefers coffee.
+! It was cold, however we swam. => It was cold. However, we swam. ; however nối hai câu riêng, không nối hai mệnh đề bằng dấu phẩy.
+= G25 | Đảo ngữ | Inversion | Dùng một, hai câu đảo ngữ đúng chỗ trong Task 2 để tăng độ đa dạng. Không nên lạm dụng.
+@ G25.1 | Đảo ngữ với trạng từ phủ định | B2
+: Never, Rarely, Seldom | + trợ động từ + S + V | Never have I felt so tired.
+: No sooner … than | No sooner + had + S + V3 + than … | No sooner had I sat down than he called.
+: Hardly … when | Hardly + had + S + V3 + when … | Hardly had we left when it rained.
+: Not only … but also | Not only + trợ động từ + S + V | Not only did she sing, but she also danced.
+: Under no circumstances, At no time | + trợ động từ + S + V | Under no circumstances should you open it.
+: Not until, Only when | đảo ở mệnh đề chính | Only when he left did I relax.
+! Never I have seen such a mess. => Never have I seen such a mess. ; Trợ động từ đứng trước chủ ngữ.
+! Only when did he leave I relaxed. => Only when he left did I relax. ; Đảo ở mệnh đề chính.
+@ G25.2 | Đảo ngữ với so, such và trong điều kiện | B2
+: So + tính từ | So + adj + be + S + that … | So strong was the wind that trees fell.
+: Such | Such + be + N + that … | Such was his anger that he left.
+: Điều kiện | Should / Were / Had + S … | Were he here, he'd help.
+! So was late the train that we left. => So late was the train that we left. ; Tính từ đi ngay sau so.

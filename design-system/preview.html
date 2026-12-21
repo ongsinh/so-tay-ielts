@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design System – Web học IELTS (preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Nunito:wght@400;500;600;700;800;900&family=Patrick+Hand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+<style>
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 32px 20px 80px; display: grid; gap: 28px; }
+  .sec-h { display: flex; align-items: baseline; gap: 18px; margin-bottom: 12px; }
+  .row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .grid4 { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
+  .sw { border-radius: 14px; overflow: hidden; box-shadow: var(--shadow-ring); background: var(--c-surface); }
+  .sw div { height: 56px; }
+  .sw p { margin: 0; padding: 8px 10px; font-size: 12.5px; font-weight: 700; }
+  .sw code { display: block; font: 500 11.5px/1.4 ui-monospace, monospace; color: var(--c-ink-muted); }
+  .pal { display: grid; grid-template-columns: repeat(5, 1fr); }
+  .pal span { height: 44px; }
+  .box { display: grid; place-items: center; height: 72px; background: var(--c-surface); font-size: 12px; font-weight: 700; }
+  .sp { display: grid; grid-template-columns: 150px 1fr; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; }
+  .sp i { display: block; height: 14px; background: var(--accent); border-radius: 3px; }
+  svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .two { display: grid; grid-template-columns: 1.6fr 1fr; gap: 16px; align-items: start; }
+  @media (max-width: 860px) { .two { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="page-header theme-yellow">
+    <div class="row" style="justify-content:space-between">
+      <h1 class="t-display">Design system – Web học IELTS</h1>
+      <button class="btn btn--icon" id="themeBtn" title="Đổi sáng/tối"><svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+    </div>
+    <p class="t-note" style="margin:0">Giấy ấm, khối màu pastel, chữ đậm, bo góc mềm.</p>
+  </header>
+
+  <!-- MÀU -->
+  <section class="card">
+    <div class="sec-h"><h2 class="t-h2">1. Màu nền tảng</h2></div>
+    <div class="grid4" id="base"></div>
+    <div class="sec-h" style="margin-top:22px"><h3 class="t-h3">Palette “giấy màu” theo khu vực</h3><span class="t-small">bg · card · line · accent · text</span></div>
+    <div class="grid4" id="pal"></div>
+  </section>
+
+  <!-- TYPO -->
+  <section class="card">
+    <div class="sec-h"><h2 class="t-h2">2. Typography</h2></div>
+    <div style="display:grid;gap:10px">
+      <div class="t-display">Display 28 – Chào bạn, học tiếp nhé.</div>
+      <div class="t-h1">H1 26 – Listening</div>
+      <div class="t-h2">H2 24 – Hôm nay học gì?</div>
+      <div class="t-h3">H3 21 – Lộ trình hôm nay.</div>
+      <div class="t-body">Body 15 / 500 – Nghe một đoạn hội thoại và điền từ còn thiếu vào chỗ trống.</div>
+      <div class="t-small">Small 13.5 / 600 – Cambridge 18 · Test 2 · Section 3</div>
+      <div class="t-note">Note (viết tay) 20 – Mỗi ngày một chút, đều đặn là được.</div>
+    </div>
+  </section>
+
+  <!-- SPACING / RADIUS / SHADOW -->
+  <section class="card">
+    <div class="sec-h"><h2 class="t-h2">3. Spacing · Bo góc · Đổ bóng</h2></div>
+    <div class="two">
+      <div style="display:grid;gap:6px" id="space"></div>
+      <div class="grid4" style="grid-template-columns:repeat(3,1fr)" id="radius"></div>
+    </div>
+    <div class="grid4" style="margin-top:18px" id="shadow"></div>
+  </section>
+
+  <!-- BUTTONS / BADGES -->
+  <section class="card theme-pink">
+    <div class="sec-h"><h2 class="t-h2">4. Nút & Badge</h2></div>
+    <div class="row">
+      <button class="btn btn--primary">Bắt đầu học <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <button class="btn btn--primary btn--pill btn--sm"><svg viewBox="0 0 24 24"><path d="M7 4l12 8-12 8z"/></svg> Học tiếp</button>
+      <button class="btn btn--accent">Nộp bài</button>
+      <button class="btn btn--soft">Huỷ</button>
+      <button class="btn btn--outline btn--pill"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg> Đã lưu <span class="count">2</span></button>
+      <button class="btn btn--icon" aria-label="Cài đặt"><svg viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></button>
+      <button class="btn btn--round" aria-label="Lặp"><svg viewBox="0 0 24 24"><path d="M17 2l4 4-4 4M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4M21 13v2a3 3 0 0 1-3 3H3"/></svg></button>
+      <button class="btn btn--link">Xem tất cả (120) →</button>
+      <button class="btn btn--primary" disabled>Disabled</button>
+    </div>
+    <div class="row" style="margin-top:16px">
+      <span class="chip">36.200 người đang học</span>
+      <span class="chip chip--level theme-sky">Band 6.5</span>
+      <span class="chip chip--level theme-mint">B1</span>
+      <span class="chip chip--tag theme-sky">Section 2 · 3/10</span>
+      <span class="chip chip--success">Đúng 8/10</span>
+      <span class="chip chip--danger">Sai 2</span>
+      <span class="chip chip--warning">Sắp hết giờ</span>
+    </div>
+  </section>
+
+  <!-- FEATURE CARDS -->
+  <section>
+    <div class="sec-h"><h2 class="t-h2">5. Thẻ kỹ năng</h2><span class="t-note">Hôm nay luyện gì?</span></div>
+    <div class="grid4">
+      <a class="feature card--dots theme-sky" href="#"><span class="chip">1.240 bài</span><b class="feature__title">Listening</b><span class="feature__desc">4 section, chấm điểm tức thì</span></a>
+      <a class="feature card--dots theme-mint" href="#"><span class="chip">860 bài</span><b class="feature__title">Reading</b><span class="feature__desc">Passage học thuật, giải thích đáp án</span></a>
+      <a class="feature card--dots theme-peach" href="#"><span class="chip">Task 1 & 2</span><b class="feature__title">Writing</b><span class="feature__desc">Viết bài, nhận nhận xét theo tiêu chí</span></a>
+      <a class="feature card--dots theme-pink" href="#"><span class="chip">Part 1–3</span><b class="feature__title">Speaking</b><span class="feature__desc">Ghi âm, luyện phát âm, shadowing</span></a>
+      <a class="feature card--dots theme-lavender" href="#"><span class="chip">3.000 từ</span><b class="feature__title">Từ vựng</b><span class="feature__desc">Theo chủ đề IELTS, ôn lặp lại</span></a>
+      <a class="feature card--dots theme-yellow" href="#"><span class="chip">48 chủ điểm</span><b class="feature__title">Ngữ pháp</b><span class="feature__desc">Từng bước, chắc từng cấp</span></a>
+      <a class="feature card--dots theme-kraft" href="#"><span class="chip">20 đề</span><b class="feature__title">Thi thử</b><span class="feature__desc">Full test bấm giờ như thi thật</span></a>
+      <a class="feature card--dots theme-teal" href="#"><span class="chip">Tra mọi trang</span><b class="feature__title">Từ điển</b><span class="feature__desc">Nghĩa, phát âm, ví dụ</span></a>
+    </div>
+  </section>
+
+  <!-- FORM / TABS -->
+  <section class="card theme-pink">
+    <div class="sec-h"><h2 class="t-h2">6. Input · Tabs · Toggle · Progress</h2></div>
+    <div class="row">
+      <label class="field" style="flex:1;min-width:240px"><svg class="field__icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input class="input" placeholder="Tìm bài nghe, chủ đề…"></label>
+      <select class="input select" style="width:220px"><option>Chọn chủ đề & band</option></select>
+      <input class="input input--error" style="width:200px" value="wrng answer">
+    </div>
+    <div class="row" style="margin-top:16px">
+      <nav class="seg" role="tablist">
+        <button class="seg__item" role="tab" aria-selected="false">Dictation</button>
+        <button class="seg__item" role="tab" aria-selected="false">Shadowing</button>
+        <button class="seg__item" role="tab" aria-selected="false">Quiz</button>
+        <button class="seg__item" role="tab" aria-selected="true">Subtitles</button>
+      </nav>
+      <button class="toggle" aria-pressed="true"><span class="toggle__track"></span>Bản dịch</button>
+      <button class="toggle" aria-pressed="false"><span class="toggle__track"></span>IPA</button>
+    </div>
+    <div class="row" style="margin-top:16px">
+      <div class="progress" style="flex:1"><div class="progress__bar" style="width:36%"></div></div><b>36%</b>
+      <div class="progress progress--accent" style="flex:1"><div class="progress__bar" style="width:72%"></div></div><b>72%</b>
+    </div>
+  </section>
+
+  <!-- PLAYER -->
+  <section class="theme-pink">
+    <div class="sec-h"><h2 class="t-h2">7. Video player + phụ đề song ngữ</h2></div>
+    <div class="two">
+      <div class="player">
+        <div class="player__video" style="background:linear-gradient(135deg,#2b2140,#120f1c)">
+          <span class="player__play-overlay"><svg viewBox="0 0 24 24" style="fill:#1d1c27;stroke:none"><path d="M8 5l11 7-11 7z"/></svg></span>
+          <span class="player__time">00:12 / 05:55</span>
+        </div>
+        <div class="player__stage">
+          <div class="player__en">The city is famous for its <span class="is-future">historic architecture.</span></div>
+          <div class="player__vi">Thành phố nổi tiếng với kiến trúc cổ kính.</div>
+        </div>
+        <div class="player__controls">
+          <button class="ctrl" disabled aria-label="Câu trước"><svg viewBox="0 0 24 24"><path d="M6 5v14M18 5l-9 7 9 7z"/></svg></button>
+          <button class="ctrl" aria-label="Âm lượng"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM16 9a4 4 0 0 1 0 6"/></svg></button>
+          <button class="ctrl ctrl--play" aria-label="Tạm dừng"><svg viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></svg></button>
+          <button class="ctrl" aria-label="Lặp câu"><svg viewBox="0 0 24 24"><path d="M17 2l4 4-4 4M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4M21 13v2a3 3 0 0 1-3 3H3"/></svg></button>
+          <button class="ctrl" aria-label="Câu sau"><svg viewBox="0 0 24 24"><path d="M18 5v14M6 5l9 7-9 7z"/></svg></button>
+          <div class="seek"><div class="seek__track"><div class="seek__fill" style="width:24%"></div></div><span class="seek__thumb" style="left:24%"></span></div>
+          <div class="speed"><button>0,8x</button><button aria-pressed="true">1x</button><button>1,2x</button></div>
+          <button class="ctrl ctrl--on" aria-label="Phụ đề"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M7 11h3M7 15h7M13 11h4"/></svg></button>
+        </div>
+      </div>
+      <div>
+        <div class="folder-tabs"><button class="folder-tab" aria-selected="true">Phụ đề</button><button class="folder-tab" aria-selected="false">Từ vựng</button></div>
+        <div class="transcript">
+          <div class="cue" aria-current="true"><div class="cue__en">The city is famous for its <mark>historic</mark> architecture.</div><p class="cue__vi">Thành phố nổi tiếng với kiến trúc cổ kính.</p></div>
+          <div class="cue"><div class="cue__en">Most visitors come in the summer months.</div><p class="cue__vi">Phần lớn du khách đến vào những tháng hè.</p></div>
+          <div class="cue"><div class="cue__en">But spring is arguably the best time to go.</div><p class="cue__vi">Nhưng mùa xuân có lẽ là thời điểm đẹp nhất.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIALOG -->
+  <section class="theme-pink">
+    <div class="sec-h"><h2 class="t-h2">8. Dialog chọn chế độ</h2></div>
+    <div class="dialog" style="margin:0 auto">
+      <div class="dialog__head"><h3 class="t-title">Chọn cách học</h3><button class="btn btn--round" style="border-radius:12px;width:40px;height:40px" aria-label="Đóng"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+        <button class="option" aria-checked="true"><span class="option__icon"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 10h1M11 10h1M15 10h1M7 14h10"/></svg></span><span><div class="option__title">Dictation</div><div class="option__desc">Nghe và chép lại</div></span></button>
+        <button class="option" aria-checked="false"><span class="option__icon"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><span><div class="option__title">Shadowing</div><div class="option__desc">Nghe và nói lại</div></span></button>
+        <button class="option option--correct"><span class="option__icon" style="background:#fff;color:var(--c-success)">✓</span><span><div class="option__title">Đáp án B</div><div class="option__desc">Đúng</div></span></button>
+        <button class="option option--wrong"><span class="option__icon" style="background:#fff;color:var(--c-danger)">✕</span><span><div class="option__title">Đáp án C</div><div class="option__desc">Chưa đúng</div></span></button>
+      </div>
+      <div class="dialog__foot"><button class="btn btn--soft">Huỷ</button><button class="btn btn--primary">Bắt đầu học →</button></div>
+    </div>
+  </section>
+
+  <section class="row">
+    <span class="toast toast--ok">✓ Đã lưu tiến độ</span>
+    <span class="toast toast--err">✕ Không kết nối được, thử lại</span>
+  </section>
+</div>
+
+<script>
+  const css = getComputedStyle(document.documentElement);
+  const v = n => css.getPropertyValue(n).trim();
+  const mk = (tag, cls) => { const e = document.createElement(tag); if (cls) e.className = cls; return e; };
+  // Màu nền tảng
+  ['ink','ink-2','ink-muted','ground','rail','surface','surface-warm','surface-alt','border','border-strong','success','danger','warning','info','highlight','streak'].forEach(k => {
+    const s = mk('div','sw'), d = mk('div'), p = mk('p'), c = mk('code');
+    d.style.background = `var(--c-${k})`; p.textContent = k; c.textContent = `--c-${k}: ${v('--c-'+k)}`;
+    p.appendChild(c); s.append(d, p); document.getElementById('base').appendChild(s);
+  });
+  ['sky','mint','pink','lavender','peach','yellow','kraft','teal','ivory'].forEach(n => {
+    const s = mk('div','sw'), pal = mk('div','pal'), p = mk('p');
+    ['bg','card','line','accent','text'].forEach(k => { const sp = mk('span'); sp.style.background = `var(--p-${n}-${k})`; sp.title = v(`--p-${n}-${k}`); pal.appendChild(sp); });
+    p.textContent = n; s.append(pal, p); document.getElementById('pal').appendChild(s);
+  });
+  ['0_5','1','1_5','2','3','4','5','6','8','10','12','16'].forEach(k => {
+    const r = mk('div','sp'), b = mk('i'), t = mk('span');
+    b.style.width = v('--space-'+k); t.textContent = `space-${k.replace('_','.')} · ${v('--space-'+k)}`; r.append(t, b);
+document.getElementById('space').appendChild(r);
+  });
+  ['sm','chip','ctl','btn','card','card-lg'].forEach(k => {
+    const b = mk('div','box'); b.style.borderRadius = `var(--radius-${k})`; b.style.boxShadow = 'var(--shadow-ring)';
+    b.textContent = `${k} · ${v('--radius-'+k)}`; document.getElementById('radius').appendChild(b);
+  });
+  ['ring','soft','btn','lift','paper','dialog','field'].forEach(k => {
+    const b = mk('div','box'); b.style.boxShadow = `var(--shadow-${k})`; b.style.borderRadius = '16px';
+    b.textContent = `shadow-${k}`; document.getElementById('shadow').appendChild(b);
+  });
+  // Tương tác demo
+  document.querySelectorAll('.seg').forEach(g => g.addEventListener('click', e => {
+    const b = e.target.closest('.seg__item'); if (!b) return;
+    g.querySelectorAll('.seg__item').forEach(x => x.setAttribute('aria-selected', x === b));
+  }));
+  document.querySelectorAll('.toggle').forEach(t => t.addEventListener('click', () => t.setAttribute('aria-pressed', t.getAttribute('aria-pressed') !== 'true')));
+  document.querySelectorAll('.speed').forEach(g => g.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    g.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  }));
+  document.getElementById('themeBtn').addEventListener('click', () => {
+    const r = document.documentElement; r.dataset.theme = r.dataset.theme === 'dark' ? 'light' : 'dark';
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,281 @@
+# Dòng: "=" chủ điểm | "@" điểm kiến thức | ":" bảng cấu trúc | "-" cách dùng :: ví dụ = nghĩa | "+" phần B2 | "~" tín hiệu | "!" sai => đúng ; ghi chú
+= G01 | Hiện tại đơn, hiện tại tiếp diễn, động từ trạng thái | Present simple, present continuous, stative verbs | Writing Task 1 dạng quy trình dùng hiện tại đơn. Speaking Part 1 hỏi nhiều về thói quen và sở thích.
+@ G01.1 | Hiện tại đơn | B1
+: Khẳng định | S + V / V-s, V-es | She works in a bank.
+: Phủ định | S + don't / doesn't + V | I don't drink coffee.
+: Nghi vấn | Do / Does + S + V? | Does he live here?
+: be | am / is / are | They are at home.
+: have | have / has | It has four legs.
+- Thói quen và hành động lặp lại :: My father walks to work every day. = Bố tôi đi bộ đi làm mỗi ngày.
+- Tình huống lâu dài :: My sister lives in Da Nang. = Chị tôi sống ở Đà Nẵng.
+- Sự thật hiển nhiên :: Ice melts at zero degrees. = Đá tan ở không độ.
+! He go to school by bus. => He goes to school by bus. ; Ngôi thứ ba số ít phải thêm -s hoặc -es.
+! She doesn't likes fish. => She doesn't like fish. ; Sau do/does luôn là động từ nguyên mẫu.
+@ G01.2 | Trạng từ tần suất và do/does nhấn mạnh | B1, B2
+- Trạng từ tần suất đứng trước động từ thường :: We usually have dinner at seven. = Chúng tôi thường ăn tối lúc bảy giờ.
+- Nhưng đứng sau be :: Our teacher is never late. = Cô giáo chúng tôi không bao giờ đến trễ.
+- Cụm chỉ số lần đứng cuối câu :: I go swimming twice a week. = Tôi đi bơi hai lần một tuần.
++ Dùng do/does trong câu khẳng định để nhấn mạnh :: I do enjoy cooking, but I rarely have time. = Tôi thật sự thích nấu ăn, nhưng hiếm khi có thời gian.
+~ always, usually, often, sometimes, rarely, never, every Monday, once a week, three times a month
+! He often is tired. => He is often tired. ; Trạng từ tần suất đứng sau be.
+@ G01.3 | Hiện tại tiếp diễn | B1, B2
+: Khẳng định | S + am / is / are + V-ing | The baby is sleeping.
+: Phủ định | S + am / is / are + not + V-ing | We aren't watching TV.
+: Nghi vấn | Am / Is / Are + S + V-ing? | Are you listening?
+- Hành động đang xảy ra lúc nói :: Be quiet! I'm talking on the phone. = Yên nào! Tôi đang nói chuyện điện thoại.
+- Tình huống tạm thời :: She's staying with friends this month. = Tháng này cô ấy ở nhờ nhà bạn.
++ Tình huống đang thay đổi :: Electric cars are becoming cheaper. = Xe điện đang rẻ dần.
++ Thói quen gây khó chịu, đi với always :: He's always losing his keys! = Anh ta cứ làm mất chìa khoá suốt!
+~ now, right now, at the moment, today, this week, Look!, Listen!
+! Look! The bus comes. => Look! The bus is coming. ; Hành động đang diễn ra trước mắt.
+@ G01.4 | Động từ trạng thái | B1, B2
+- Suy nghĩ: believe, know, mean, understand, think :: I don't understand this question. = Tôi không hiểu câu hỏi này.
+- Cảm xúc: hate, like, love, need, prefer, want :: Do you want some tea? = Bạn muốn uống trà không?
+- Giác quan và vẻ ngoài: hear, see, smell, taste, look, seem :: This soup smells wonderful. = Món súp này thơm tuyệt.
+- Sở hữu và quan hệ: belong to, consist of, include, own :: This bike belongs to my cousin. = Chiếc xe đạp này là của em họ tôi.
+! I am knowing the answer. => I know the answer. ; Động từ trạng thái không chia tiếp diễn.
+! I am liking reading books. => I like reading books. ; like chỉ cảm xúc, không phải hành động.
+@ G01.5 | Động từ vừa trạng thái vừa hành động | B1, B2
+: have | sở hữu: have · ăn uống, trải nghiệm: be having | I have a car. / I'm having lunch.
+: think | cho rằng: think · đang suy nghĩ: be thinking | I think it's fair. / I'm thinking about my exam.
+: see | nhìn thấy, hiểu: see · gặp, hẹn hò: be seeing | I see what you mean. / I'm seeing the doctor at ten.
+: taste, smell | có vị, có mùi: taste · nếm, ngửi: be tasting | It tastes sweet. / He's tasting the sauce.
+: be | bản chất: be · cư xử nhất thời: be being | She is polite. / You're being silly today.
+! What are you thinking of my new coat? => What do you think of my new coat? ; Hỏi ý kiến là trạng thái.
+= G02 | Hiện tại hoàn thành đơn và tiếp diễn | Present perfect simple and continuous | Speaking Part 1 và 2 hỏi về trải nghiệm (Have you ever…?). Writing Task 2 cần thì này để nói về xu hướng gần đây.
+@ G02.1 | Hiện tại hoàn thành đơn | B1, B2
+: Khẳng định | S + have / has + V3 | We have finished.
+: Phủ định | S + haven't / hasn't + V3 | He hasn't called.
+: Nghi vấn | Have / Has + S + V3? | Have you seen it?
+- Bắt đầu trong quá khứ và còn đúng đến nay :: I have known Mai since 2015. = Tôi quen Mai từ năm 2015.
+- Đã xảy ra, không nói rõ lúc nào :: She has visited Japan. = Cô ấy từng đến Nhật.
+- Việc đã xong, kết quả còn thấy ở hiện tại :: I've lost my passport. = Tôi làm mất hộ chiếu rồi (giờ không có).
++ Chuỗi hành động kéo dài đến nay :: He has written six novels so far. = Đến nay ông đã viết sáu cuốn tiểu thuyết.
+@ G02.2 | Từ tín hiệu và phân biệt với quá khứ đơn | B1, B2
+- for + khoảng thời gian, since + mốc thời gian :: They have lived here for ten years. = Họ sống ở đây mười năm rồi.
+- just, already trong câu khẳng định; yet trong câu hỏi và phủ định :: I haven't eaten yet. = Tôi vẫn chưa ăn.
+- It's the first/second time + hiện tại hoàn thành :: It's the first time I've tried sushi. = Đây là lần đầu tôi ăn thử sushi.
+- Có mốc quá khứ rõ ràng thì dùng quá khứ đơn :: I saw her yesterday. = Hôm qua tôi gặp cô ấy.
++ Người Mỹ hay dùng quá khứ đơn với already, just; nói gotten thay cho got :: Did you eat yet? (US) / Have you eaten yet? (UK) = Bạn ăn chưa?
+~ for, since, just, already, yet, ever, never, so far, recently
+! I have done my homework last night. => I did my homework last night. ; last night là thời điểm đã kết thúc.
+! She has worked here since five years. => She has worked here for five years. ; Khoảng thời gian đi với for.
+@ G02.3 | Hiện tại hoàn thành tiếp diễn | B1, B2
+: Khẳng định | S + have / has been + V-ing | It has been raining.
+: Phủ định | S + haven't / hasn't been + V-ing | I haven't been sleeping well.
+: Nghi vấn | Have / Has + S + been + V-ing? | Have you been waiting long?
+- Kéo dài đến hiện tại :: I've been learning English for six years. = Tôi học tiếng Anh sáu năm nay.
+- Vừa dừng và còn dấu hiệu :: Her eyes are red because she's been crying. = Mắt cô ấy đỏ vì vừa khóc.
+~ for, since, all day, all week, lately
+! Have you ever been flying in a helicopter? => Have you ever flown in a helicopter? ; Không dùng dạng tiếp diễn với ever, never.
+@ G02.4 | So sánh hoàn thành đơn và hoàn thành tiếp diễn | B1, B2
+: Đơn: kết quả, số lượng | have / has + V3 | She's written three emails. (đã xong)
+: Tiếp diễn: quá trình, bao lâu | have / has been + V-ing | She's been writing emails all morning. (chưa chắc xong)
+- Nói số lượng hoàn thành thì dùng dạng đơn :: I've read fifty pages. = Tôi đã đọc năm mươi trang.
+- Với live, work, study, hai dạng gần như cùng nghĩa :: I've worked / I've been working here for years. = Tôi làm ở đây nhiều năm rồi.
+! I've been knowing him for years. => I've known him for years. ; Động từ trạng thái dùng dạng đơn.
+= G03 | Thì quá khứ, used to, would, be/get used to | Past tenses, used to, would, be/get used to | Speaking Part 2 kể chuyện quá khứ. Part 3 thường yêu cầu so sánh xưa và nay.
+@ G03.1 | Quá khứ đơn | B1, B2
+: Khẳng định | S + V-ed / V2 | We went home.
+: Phủ định | S + didn't + V | He didn't answer.
+: Nghi vấn | Did + S + V? | Did you enjoy it?
+- Hành động đã xong ở thời điểm xác định :: The film started at eight. = Phim bắt đầu lúc tám giờ.
+- Thói quen hoặc chuỗi sự kiện trong quá khứ :: He opened the door, looked around and left. = Anh ta mở cửa, nhìn quanh rồi đi.
++ did nhấn mạnh trong câu khẳng định :: We did try to warn you. = Chúng tôi thật sự đã cố cảnh báo bạn.
+~ yesterday, last week, in 2001, two days ago, when I was young
+! Did you went to the party? => Did you go to the party? ; Sau did là nguyên mẫu.
+@ G03.2 | Quá khứ tiếp diễn | B1, B2
+: Khẳng định | S + was / were + V-ing | I was reading.
+: Phủ định | S + wasn't / weren't + V-ing | They weren't listening.
+- Đang diễn ra tại một thời điểm quá khứ :: At nine last night I was studying. = Chín giờ tối qua tôi đang học.
+- Hành động ngắn xen vào hành động dài :: The phone rang while I was having a shower. = Điện thoại reo khi tôi đang tắm.
+- Hai việc song song với while :: Dad was cooking while Mum was working. = Bố nấu ăn trong lúc mẹ làm việc.
++ Thói quen gây khó chịu với always :: My old neighbour was always shouting. = Người hàng xóm cũ của tôi cứ la hét suốt.
+! I was going to the cinema three times last month. => I went to the cinema three times last month. ; Hành động lặp lại dùng quá khứ đơn.
+@ G03.3 | Quá khứ hoàn thành đơn | B1, B2
+: Cấu trúc | S + had (not) + V3 | The train had left.
+- Xảy ra trước một mốc hoặc hành động quá khứ khác :: When we arrived, the shop had closed. = Khi chúng tôi đến, cửa hàng đã đóng.
+- Đổi thì là đổi nghĩa :: The lesson started when I arrived. / The lesson had started when I arrived. = Tôi đến thì lớp bắt đầu. / Tôi đến thì lớp đã bắt đầu rồi.
++ It was the first time + quá khứ hoàn thành :: It was the first time I'd seen snow. = Đó là lần đầu tôi thấy tuyết.
+~ by, by the time, before, after, just, already
+! By the time we got there, they ate everything. => By the time we got there, they had eaten everything. ; Việc xảy ra trước dùng had + V3.
+@ G03.4 | Quá khứ hoàn thành tiếp diễn | B1, B2
+: Cấu trúc | S + had been + V-ing | She had been waiting.
+- Kéo dài đến một thời điểm quá khứ :: He had been driving for hours before he stopped. = Anh ấy lái xe hàng giờ rồi mới dừng.
+- Giải thích dấu hiệu trong quá khứ :: The ground was wet because it had been raining. = Mặt đất ướt vì trời vừa mưa.
+~ for, since, before, all day
+! She was tired because she has been working. => She was tired because she had been working. ; Mốc là quá khứ nên dùng had been.
+@ G03.5 | used to + động từ | B1, B2
+: Khẳng định | S + used to + V | I used to play chess.
+: Phủ định | S + didn't use to + V | She didn't use to like tea.
+: Nghi vấn | Did + S + use to + V? | Did you use to live here?
+- Thói quen hoặc trạng thái cũ, nay không còn :: There used to be a cinema on this street. = Trước đây phố này có một rạp phim.
+! I didn't used to eat fish. => I didn't use to eat fish. ; Sau did dùng use, không có -d.
+@ G03.6 | would chỉ thói quen trong quá khứ | B2
+- Hành động lặp lại trong quá khứ xa :: Every summer we would visit our grandparents. = Mỗi mùa hè chúng tôi lại về thăm ông bà.
+- Không dùng cho trạng thái, khi đó dùng used to :: We used to own a farm. = Trước đây chúng tôi có một trang trại.
+! I would have long hair as a child. => I used to have long hair as a child. ; have ở đây là trạng thái.
+@ G03.7 | be used to và get used to | B2
+: Đã quen | be used to + V-ing / N | I'm used to getting up early.
+: Đang dần quen | get used to + V-ing / N | She's getting used to the noise.
+- to ở đây là giới từ nên theo sau là V-ing :: He isn't used to driving on the left. = Anh ấy chưa quen lái xe bên trái.
+! I'm used to get up early. => I'm used to getting up early. ; be used to + V-ing.
+= G04 | Diễn đạt tương lai và mệnh đề thời gian | Future forms and time clauses | Writing Task 1 có dự báo số liệu. Speaking Part 1 hỏi về kế hoạch.
+@ G04.1 | Hiện tại tiếp diễn cho kế hoạch đã sắp xếp | B1, B2
+- Việc đã hẹn, đã đặt chỗ :: We're flying to Hue on Friday. = Thứ sáu chúng tôi bay ra Huế.
+- Không dùng cho dự đoán :: It will probably rain tomorrow. = Có lẽ mai trời mưa.
+! I think our team is winning next week. => I think our team will win next week. ; Dự đoán dùng will.
+@ G04.2 | will và shall | B1, B2
+: Khẳng định | S + will + V | I'll help you.
+: Phủ định | S + won't + V | It won't hurt.
+- Quyết định ngay lúc nói :: The phone's ringing. I'll get it! = Điện thoại reo kìa. Để tôi nghe!
+- Dự đoán theo ý kiến :: I think she'll pass. = Tôi nghĩ cô ấy sẽ đậu.
+- Lời hứa, đề nghị, yêu cầu :: Will you open the window, please? = Bạn mở cửa sổ giúp nhé?
+- Đề nghị với I, we thì dùng Shall :: Shall I carry that for you? = Để tôi xách giúp bạn nhé?
+! Will I make you some tea? => Shall I make you some tea? ; Đề nghị làm giúp với I/we dùng Shall.
+@ G04.3 | be going to | B1, B2
+: Cấu trúc | S + am / is / are going to + V | I'm going to apply.
+- Dự định đã có từ trước :: We're going to repaint the kitchen. = Chúng tôi định sơn lại bếp.
+- Dự đoán có bằng chứng trước mắt :: Look at that tree! It's going to fall. = Nhìn cái cây kìa! Nó sắp đổ.
++ will trang trọng hơn be going to :: The President will visit the region in May. = Tổng thống sẽ thăm khu vực này vào tháng năm.
+! Look at those clouds! It will rain. => Look at those clouds! It's going to rain. ; Có bằng chứng thì dùng be going to.
+@ G04.4 | Hiện tại đơn cho lịch trình | B1, B2
+- Giờ tàu xe, lịch học, lịch chiếu :: The last bus leaves at 11.15. = Chuyến xe buýt cuối chạy lúc 11 giờ 15.
+! What time is the film beginning tonight? => What time does the film begin tonight? ; Lịch cố định dùng hiện tại đơn.
+@ G04.5 | Tương lai hoàn thành và tương lai tiếp diễn | B2
+: Tương lai tiếp diễn | will be + V-ing | This time tomorrow I'll be flying.
+: Tương lai hoàn thành | will have + V3 | By June I'll have graduated.
+: Tương lai hoàn thành tiếp diễn | will have been + V-ing | By then I'll have been working here for a year.
+- by + mốc tương lai đi với tương lai hoàn thành :: They'll have finished the bridge by 2030. = Đến 2030 họ sẽ xây xong cây cầu.
+~ by next year, by the time, this time tomorrow, in two weeks' time
+! By next week I will finish this book. => By next week I will have finished this book. ; Xong trước mốc tương lai.
+@ G04.6 | Thì hiện tại trong mệnh đề thời gian | B1, B2
+- Sau when, as soon as, before, after, until, while, once không dùng will :: I'll text you when I land. = Hạ cánh tôi sẽ nhắn bạn.
+- Hiện tại hoàn thành nhấn việc đã xong :: Don't leave until you've finished. = Đừng về khi chưa làm xong.
+- Mệnh đề thời gian đứng đầu thì có dấu phẩy :: As soon as he arrives, we'll start. = Anh ấy đến là chúng ta bắt đầu ngay.
+! I'll call you when I will get home. => I'll call you when I get home. ; Không dùng will sau when chỉ thời gian.
+@ G04.7 | Khác biệt Anh – Mỹ khi nói về thời gian | B2
+: Anh | on Monday; from Monday to Friday | We're meeting on Monday.
+: Mỹ | Monday; Monday through Friday | We're meeting Monday.
+: Anh | at the weekend | What are you doing at the weekend?
+: Mỹ | on the weekend | What are you doing on the weekend?
+- Bài thi IELTS chấp nhận cả hai, nhưng cần nhất quán trong một bài :: The museum is open from Monday to Saturday. = Bảo tàng mở từ thứ hai đến thứ bảy.
+! The office is open Monday to through Friday. => The office is open Monday through Friday. ; Không trộn hai cách viết.
+= G05 | Giới từ chỉ thời gian và nơi chốn | Prepositions of time and place | Giới từ sai là lỗi rất hay gặp trong Writing. Task 1 bản đồ cần giới từ nơi chốn chính xác.
+@ G05.1 | in | B1
+- Thời gian: tháng, năm, mùa, buổi :: My birthday is in April. = Sinh nhật tôi vào tháng tư.
+- Sau một khoảng thời gian nữa :: I'll be back in ten minutes. = Mười phút nữa tôi quay lại.
+- Nơi chốn: thành phố, quốc gia, bên trong :: The keys are in the drawer. = Chìa khoá ở trong ngăn kéo.
+~ in 2020, in summer, in the morning, in the future, in the middle of
+! I was born in 5 May. => I was born on 5 May. ; Có ngày cụ thể thì dùng on.
+@ G05.2 | on | B1
+- Thời gian: thứ, ngày, buổi của một ngày cụ thể :: The exam is on Monday morning. = Bài thi vào sáng thứ hai.
+- Nơi chốn: bề mặt, đảo, trang sách, bên trái/phải :: There's a photo on page 20. = Có một bức ảnh ở trang 20.
+~ on Tuesday, on 1 June, on my birthday, on the beach, on the left
+! See you in Friday evening. => See you on Friday evening. ; Buổi của một ngày cụ thể dùng on.
+@ G05.3 | at và trường hợp không dùng giới từ | B1
+- Thời gian: giờ, kỳ nghỉ, night, the moment :: The shop closes at nine. = Cửa hàng đóng cửa lúc chín giờ.
+- Nơi chốn: địa điểm, địa chỉ, nơi diễn ra hoạt động :: I'll meet you at the station. = Tôi sẽ gặp bạn ở nhà ga.
+- Không dùng giới từ trước tomorrow, yesterday, next, last :: We moved here last year. = Chúng tôi chuyển đến đây năm ngoái.
+- Động từ chuyển động đi với to :: She walked to the bank. = Cô ấy đi bộ tới ngân hàng.
+~ at six, at night, at Christmas, at the weekend, at the top, at the door
+! I'll see you on next Monday. => I'll see you next Monday. ; Không dùng giới từ trước next.
+@ G05.4 | Giới từ mở rộng | B2
+: on time / in time | đúng giờ / kịp lúc | The train left on time. / We got there in time to see him.
+: in the end / at the end of | cuối cùng thì / ở cuối | In the end, we stayed. / at the end of the film
+: arrive in / arrive at | thành phố, nước / toà nhà, điểm | arrive in Paris / arrive at the hotel
+: in / on / at the corner | góc phòng / góc phố | a chair in the corner / a shop on the corner
+: in front of / opposite | phía trước / đối diện | a car in front of the house / the bank opposite the park
+- between dùng cho hai vật, towards chỉ hướng tới :: He ran towards the door. = Anh ta chạy về phía cửa.
+! We arrived to the airport at noon. => We arrived at the airport at noon. ; arrive không đi với to.
+= G06 | Câu bị động | The passive | Writing Task 1 dạng quy trình gần như bắt buộc dùng bị động. Task 2 dùng để viết khách quan.
+@ G06.1 | Cách chuyển câu bị động | B1
+: Cấu trúc | S + be + V3 (+ by …) | The window was broken.
+- Tân ngữ câu chủ động thành chủ ngữ; be chia theo thì của động từ gốc :: They clean the office daily. → The office is cleaned daily. = Văn phòng được lau dọn hằng ngày.
+- Giữ nguyên tiểu từ của cụm động từ :: The meeting was put off. = Cuộc họp bị hoãn.
+! The letter was wrote by Tom. => The letter was written by Tom. ; Sau be là quá khứ phân từ (V3).
+@ G06.2 | Bị động ở các thì và với modal | B1, B2
+: Tiếp diễn | am/is/are/was/were being + V3 | The road is being repaired.
+: Hoàn thành | have/has/had been + V3 | Dinner has been served.
+: Tương lai | will be / be going to be + V3 | You will be told.
+: Modal | modal + be + V3 | It must be finished today.
+: Modal hoàn thành | modal + have been + V3 | It should have been checked.
++ Danh động từ và to V bị động :: I hate being told what to do. = Tôi ghét bị người khác sai bảo.
+! The house is building now. => The house is being built now. ; Tiếp diễn bị động cần being.
+@ G06.3 | Khi nào dùng bị động; by và with | B1, B2
+- Không biết hoặc không cần nói ai làm :: My wallet was stolen. = Ví tôi bị lấy cắp.
+- by + người hoặc tác nhân, with + dụng cụ :: The cake was cut with a plastic knife. = Cái bánh được cắt bằng dao nhựa.
++ Nội động từ và have, lack, let không có bị động :: The stranger disappeared. = Người lạ biến mất.
+! The accident was happened at night. => The accident happened at night. ; happen là nội động từ.
+@ G06.4 | Bị động khách quan | B2
+: Với it | It is said / believed that + mệnh đề | It is said that he is rich.
+: Với chủ ngữ thật | S + is said / believed to + V | He is said to be rich.
+: Chuyện quá khứ | S + is said to have + V3 | She is thought to have left.
+- Dùng khi thuật lại ý kiến chung, rất hợp văn học thuật :: The painting is believed to be a copy. = Người ta tin bức tranh là bản sao.
+! He is believed that he is a spy. => He is believed to be a spy. ; Chủ ngữ là người thì dùng to V.
+@ G06.5 | Bị động với động từ hai tân ngữ | B1, B2
+: Người làm chủ ngữ | S (người) + be + V3 + vật | Jill was given a prize.
+: Vật làm chủ ngữ | S (vật) + be + V3 + to + người | A prize was given to Jill.
+- Cách đặt người làm chủ ngữ phổ biến hơn :: We were offered free tickets. = Chúng tôi được mời vé miễn phí.
+! A prize was given Jill. => A prize was given to Jill. ; Vật làm chủ ngữ thì cần to trước người.
+= G07 | Thể sai khiến | The causative | Dùng tự nhiên trong Speaking khi nói về dịch vụ: cắt tóc, sửa nhà, sửa xe.
+@ G07.1 | have + tân ngữ + V3 | B1
+: Cấu trúc | S + have + O + V3 | I have my hair cut every month.
+: Nghi vấn | Do / Did + S + have + O + V3? | Did you have the carpet cleaned?
+- Nhờ hoặc thuê người khác làm; have chia mọi thì :: We're having the roof repaired. = Chúng tôi đang thuê sửa mái nhà.
+- Thêm by để nói ai làm :: She had her dress made by a tailor. = Cô ấy thuê thợ may chiếc váy.
+! I cut my hair at the salon. => I had my hair cut at the salon. ; Người khác cắt cho mình.
+! Did you have delivered the sofa? => Did you have the sofa delivered? ; V3 luôn đứng sau tân ngữ.
+@ G07.2 | get + tân ngữ + V3; việc không mong muốn | B1, B2
+- get thân mật hơn have :: I need to get my phone fixed. = Tôi phải mang điện thoại đi sửa.
+- Việc xui xảy ra với mình, thường dùng have :: He had his bike stolen. = Anh ấy bị mất trộm xe đạp.
+! We got stolen our car. => We had our car stolen. ; Tân ngữ đứng trước V3.
+@ G07.3 | get sb to do và have sb do | B2
+: get | get + người + to V | I got Nam to help me.
+: have | have + người + V | I had Nam help me.
+- Dùng khi muốn nói rõ nhờ ai :: The teacher had us write an essay. = Cô giáo bắt chúng tôi viết một bài luận.
+! I got my brother fix my laptop. => I got my brother to fix my laptop. ; get + người + to V.
+= G08 | Tân ngữ trực tiếp và gián tiếp | Direct and indirect objects | Giúp viết câu đúng trật tự, tránh lỗi thừa giới từ.
+@ G08.1 | Nội động từ và ngoại động từ | B1
+- Nội động từ không có tân ngữ: fall down, happen, laugh, sleep, arrive :: Everybody laughed. = Mọi người cười.
+- Ngoại động từ cần tân ngữ: borrow, close, invite, open, plant :: She invited all her classmates. = Cô ấy mời tất cả bạn cùng lớp.
+! Did you enjoy at the party? => Did you enjoy the party? ; enjoy cần tân ngữ trực tiếp.
+! He laughed me. => He laughed at me. ; laugh cần giới từ trước tân ngữ.
+@ G08.2 | Hai cách đặt hai tân ngữ | B1, B2
+: Người trước | V + người + vật | She gave Jill some flowers.
+: Vật trước với to | V + vật + to + người | She gave some flowers to Jill.
+: Vật trước với for | V + vật + for + người | He bought a scarf for his mum.
+- to: give, lend, offer, owe, pass, pay, read, sell, send, show, teach, tell, throw, write :: I lent my notes to Lan. = Tôi cho Lan mượn vở.
+- for: buy, cook, find, get, make, save :: Could you make a sandwich for me? = Bạn làm giúp tôi cái bánh mì nhé?
+! He bought a present to his wife. => He bought a present for his wife. ; buy đi với for.
+@ G08.3 | Không dùng giới từ khi người đứng trước vật | B1
+- Người đứng ngay sau động từ thì bỏ to/for :: Please pass me the salt. = Đưa tôi lọ muối với.
+- Vật là đại từ (it, them) thì đặt vật trước :: Give it to me. = Đưa nó cho tôi.
+! She told to me a story. => She told me a story. ; Không có to khi người đứng trước vật.
+= G09 | Danh từ đếm được, không đếm được và lượng từ | Countable and uncountable nouns, quantifiers | Lỗi số nhiều (informations, advices) bị trừ điểm rõ trong Writing.
+@ G09.1 | Danh từ đếm được | B1
+- Có số ít và số nhiều, đi với a/an, many, a few, số đếm :: I have two brothers. = Tôi có hai anh em trai.
+: Số nhiều bất quy tắc | child – children, person – people, man – men, woman – women | three children
+: Số nhiều bất quy tắc | foot – feet, tooth – teeth, mouse – mice | clean your teeth
+! There were many childs. => There were many children. ; Số nhiều bất quy tắc.
+@ G09.2 | Danh từ không đếm được và danh từ luôn số nhiều | B1, B2
+- Không có số nhiều, động từ chia số ít :: The news is good. = Tin tốt.
+- Muốn đếm thì dùng a piece of, a bit of :: Let me give you a piece of advice. = Để tôi cho bạn một lời khuyên.
++ Luôn số nhiều: clothes, jeans, trousers, scissors, groceries :: These scissors are sharp. = Cây kéo này bén.
+~ advice, bread, furniture, hair, homework, information, knowledge, luggage, money, news, rice, traffic
+! She gave me some useful advices. => She gave me some useful advice. ; advice không đếm được.
+@ G09.3 | Danh từ đổi nghĩa theo cách đếm | B1, B2
+: paper | giấy / tờ báo, bài viết | some paper / a paper
+: glass | thuỷ tinh / cái cốc | made of glass / a glass of water
+: hair | tóc / một sợi tóc | short hair / a hair in my soup
+: time | thời gian / lần, dịp | have time / three times
+: experience | kinh nghiệm / trải nghiệm | work experience / an exciting experience
+! I had a great experience in teaching for ten years. => I have great experience in teaching. ; Kinh nghiệm nói chung không đếm được.
+@ G09.4 | Lượng từ | B1, B2
+: some / any | khẳng định / phủ định, câu hỏi | some milk / not any milk
+: many / much | đếm được / không đếm được | many books / much time
+: a few / few | một vài / rất ít (đếm được) | a few friends / few friends
+: a little / little | một chút / rất ít (không đếm được) | a little hope / little hope
+- a lot of, lots of dùng với cả hai loại :: There's a lot of traffic. = Xe cộ rất đông.
+- few, little mang ý tiêu cực :: Few people came, so we cancelled. = Ít người đến quá nên chúng tôi huỷ.
+! How many money do you need? => How much money do you need? ; money không đếm được.

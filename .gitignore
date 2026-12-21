@@ -1,0 +1,9 @@
+# Khoá bí mật và tệp sinh ra khi chạy
+.env*
+node_modules/
+.next/
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+# Sách mua có bản quyền, chỉ giữ trên máy
+*.pdf

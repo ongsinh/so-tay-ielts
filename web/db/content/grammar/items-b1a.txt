@@ -1,0 +1,300 @@
+## B1-U1 | Phân biệt việc thường làm với việc đang diễn ra, và nhận ra động từ không chia tiếp diễn.
+# Q01
+G01.1 | My uncle [teach/*teaches] maths at a secondary school. | Chủ ngữ ngôi thứ ba số ít nên động từ thêm -es.
+G01.3 | Listen! Someone [knocks/*is knocking] at the door. | Listen! báo hiệu việc đang xảy ra.
+G01.4 | I [*believe/am believing] everything she says. | believe là động từ trạng thái, không chia tiếp diễn.
+G01.2 | We [*usually go/go usually] to the market on Sundays. | Trạng từ tần suất đứng trước động từ thường.
+G01.5 | Sorry, Dad can't talk now. He [has/*is having] a shower. | have a shower là hành động, đang diễn ra nên dùng tiếp diễn.
+G01.3 | I [work/*am working] from home this week because the office is closed. | Tình huống tạm thời trong tuần này.
+# Q04
+G01.1 | The museum ___ (not open) on Mondays. | does not open ; is not open | Sự thật cố định, phủ định ngôi thứ ba dùng doesn't.
+G01.4 | This soup ___ (taste) delicious. | tastes | taste nghĩa là có vị, là động từ trạng thái.
+G01.3 | Please be quiet. The children ___ (sleep). | are sleeping | Đang xảy ra lúc nói.
+G01.1 | ___ your sister ___ (speak) Spanish? | does & speak | Câu hỏi về khả năng, sự thật chung dùng Does + nguyên mẫu.
+G01.4 | That red bicycle ___ (belong) to my neighbour. | belongs | belong chỉ sở hữu, không chia tiếp diễn.
+G01.5 | Why ___ you ___ (taste) the sauce again? It's fine! | are & tasting | Ở đây taste là hành động nếm.
+# Q11
+G01.2 | {She goes always} to bed before ten. | She always goes | always đứng trước động từ thường.
+G01.4 | {I am needing} a new pair of shoes. | I need | need là động từ trạng thái.
+G01.1 | My brother {don't like} spicy food. | doesn't like ; does not like | Ngôi thứ ba số ít dùng doesn't.
+G01.2 | {He often is} late for class. | He is often | Trạng từ tần suất đứng sau be.
+# Q16
+G01.1 | water / boil / 100 degrees | Water boils at 100 degrees. | Sự thật hiển nhiên dùng hiện tại đơn.
+G01.3 | look! / the bus / come | Look! The bus is coming. ; Look, the bus is coming. | Việc đang diễn ra trước mắt.
+G01.2 | my parents / never / eat / fast food | My parents never eat fast food. | never đứng trước động từ thường.
+G01.5 | I / think about / my exam / at the moment | I am thinking about my exam at the moment. ; At the moment, I am thinking about my exam. | think about ở đây là đang suy nghĩ, một hành động.
+## B1-U2 | Kể lại việc đã qua, tả bối cảnh đang diễn ra và nói về thói quen cũ.
+# Q01
+G03.1 | We [*bought/were buying] our house in 2018. | Hành động đã xong, có mốc 2018.
+G03.2 | I [burned/*was burning] old papers when the smoke alarm went off. | Hành động dài đang diễn ra thì có việc khác xen vào.
+G03.5 | My grandfather [*used to/use to] ride a motorbike to work. | Câu khẳng định dùng used to.
+G03.2 | While I [cleaned/*was cleaning] the kitchen, Tom was washing the car. | Hai hành động song song với while.
+G03.1 | She [was calling/*called] me three times yesterday. | Hành động lặp lại với số lần dùng quá khứ đơn.
+# Q04
+G03.1 | They ___ (not enjoy) the concert last night. | did not enjoy | Phủ định quá khứ đơn: didn't + nguyên mẫu.
+G03.2 | What ___ you ___ (do) at eight o'clock yesterday evening? | were & doing | Đang diễn ra tại một thời điểm quá khứ.
+G03.1 | He ___ (leave) school when he was sixteen. | left | Quá khứ bất quy tắc của leave.
+G03.2 | It ___ (rain) when we left the cinema. | was raining | Bối cảnh đang diễn ra.
+G03.5 | There ___ (used / be) a library here before they built the hotel. | used to be | Trạng thái trong quá khứ, nay không còn.
+# Q04
+G03.5 | I didn't ___ (used / like) vegetables, but now I love them. | use to like | Sau didn't dùng use to.
+G03.1 | ___ you ___ (see) the match on Saturday? | did & see | Câu hỏi quá khứ đơn.
+G03.2 | The phone rang while she ___ (have) dinner. | was having | Hành động dài bị xen ngang.
+G03.5 | ___ you ___ (used / play) any sports at school? | did & use to play | Nghi vấn: Did + S + use to + V.
+# Q16
+G03.5 | my mother / used to / work / in a bank (khẳng định) | My mother used to work in a bank. | used to + nguyên mẫu.
+G03.2 | I / read / when / the lights / go out | I was reading when the lights went out. ; When the lights went out, I was reading. | Hành động dài: was reading; hành động ngắn: went out.
+G03.1 | when / you / start / learning English? | When did you start learning English? | Câu hỏi quá khứ đơn cần did.
+## B1-U4 | Nói về trải nghiệm, việc vừa xong và việc kéo dài đến hiện tại.
+# Q01
+G02.2 | I [have seen/*saw] Minh at the gym last night. | last night là thời điểm đã kết thúc.
+G02.3 | We're tired because we [have moved/*have been moving] furniture all day. | Nhấn quá trình, có all day và dấu hiệu tired.
+G02.2 | She has lived in Hanoi [*since/for] 2019. | since + mốc thời gian.
+G02.4 | He [*has written/has been writing] ten emails so far this morning. | Có số lượng hoàn thành nên dùng dạng đơn.
+G02.1 | [*Have you ever eaten/Did you ever eat] snake before? Never! | Hỏi trải nghiệm đến nay.
+# Q02
+G02.2 | It's the first time I ___ a presentation in English. | give / gave / *have given / am giving | It's the first time đi với hiện tại hoàn thành.
+G02.1 | Someone ___ my umbrella. I can't find it anywhere. | takes / *has taken / has been taking / is taking | Kết quả còn thấy ở hiện tại.
+G02.3 | How long ___ for the bus? | do you wait / are you waiting / did you waited / *have you been waiting | Hành động kéo dài đến hiện tại.
+G02.2 | They have ___ finished painting the bedroom. Be careful, it's still wet. | yet / *just / ever / since | just = vừa mới.
+G02.4 | I ___ Lan since we were children. | know / am knowing / *have known / have been knowing | know là động từ trạng thái nên dùng dạng đơn.
+# Q05 | box: already, ever, for, just, since, yet
+G02.2 | Have you done your homework ___? | yet | yet đứng cuối câu hỏi.
+G02.2 | My parents have been married ___ thirty years. | for | for + khoảng thời gian.
+G02.1 | This is the best film I've ___ seen. | ever | So sánh nhất + ever với hiện tại hoàn thành.
+G02.2 | Don't cook for me. I've ___ eaten. | already | already = đã rồi, trong câu khẳng định.
+G02.3 | He's been studying ___ seven o'clock this morning. | since | since + mốc thời gian.
+# Q04
+G02.1 | I ___ (not finish) my essay yet. | have not finished | yet trong câu phủ định hiện tại hoàn thành.
+G02.3 | Her hands are dirty because she ___ (work) in the garden. | has been working | Vừa dừng và còn dấu hiệu.
+G02.4 | We ___ (visit) five museums so far. | have visited | Đếm số lượng nên dùng dạng đơn.
+# Q16
+G02.3 | it / rain / all day | It has been raining all day. | Kéo dài cả ngày đến hiện tại.
+G02.4 | she / read / fifty pages / so far | She has read fifty pages so far. ; So far, she has read fifty pages. | Có số lượng đã hoàn thành.
+## B1-U5 | Sắp xếp việc nào xảy ra trước trong một câu chuyện quá khứ.
+# Q02
+G03.3 | By the time the ambulance arrived, the man ___. | recovers / recovered / *had recovered / has recovered | Xảy ra trước mốc quá khứ by the time.
+G03.4 | She was out of breath because she ___. | has run / *had been running / runs / was run | Nguyên nhân kéo dài ngay trước thời điểm quá khứ.
+G03.3 | I didn't watch the film because I ___ it before. | saw / have seen / *had seen / see | Việc xem trước đó xảy ra trước hành động quá khứ.
+G03.4 | They ___ for two hours when the teacher finally came. | have waited / wait / are waiting / *had been waiting | Nhấn khoảng thời gian trước mốc quá khứ.
+# Q03
+G03.3 | When I got home, my family had eaten dinner. | *They ate before I got home. / They ate after I got home. | had eaten xảy ra trước got home.
+G03.3 | The lesson started when I arrived. | The lesson was in progress when I arrived. / *I arrived and then the lesson started. | Hai quá khứ đơn nối tiếp: đến rồi mới bắt đầu.
+G03.4 | When she called, I had been sleeping for an hour. | *I started sleeping before she called. / I went to sleep after she called. | had been sleeping kéo dài đến lúc cô ấy gọi.
+# Q04
+G03.3 | When I opened my bag, I realised I ___ (leave) my keys at home. | had left | Quên chìa khoá xảy ra trước lúc nhận ra.
+G03.4 | The roads were dangerous because it ___ (snow) all night. | had been snowing | Kéo dài suốt đêm trước đó.
+G03.3 | We ___ (not meet) before the party, so I introduced myself. | had not met | Trước thời điểm bữa tiệc.
+G03.4 | How long ___ you ___ (wait) when the doctor finally saw you? | had & been waiting | Thời lượng tính đến một mốc quá khứ.
+# Q10
+G03.3 | After he had been finished his lunch, he went back to work. | been | Dùng had finished vì việc đã xong, không có been.
+G03.3 | The train had already left when we reached the platform. | - | Câu đúng: tàu đi trước khi chúng tôi tới.
+G03.4 | She had been working there for a year before she was got a promotion. | was | got là động từ chính ở quá khứ đơn.
+G03.4 | My eyes hurt because I had been using the computer all day. | - | Câu đúng: nguyên nhân kéo dài trước đó.
+# Q16
+G03.3 | when / we / arrive / the film / already / start | When we arrived, the film had already started. ; The film had already started when we arrived. | Phim bắt đầu trước khi chúng tôi đến.
+G03.4 | he / be tired / because / he / drive / all night | He was tired because he had been driving all night. | Hành động kéo dài trước thời điểm quá khứ.
+G03.3 | I / not / go out / until / I / finish / my homework (quá khứ) | I did not go out until I had finished my homework. ; I did not go out until I finished my homework. | Làm xong trước rồi mới ra ngoài.
+## B1-U7 | Chọn đúng cách nói về kế hoạch, dự đoán, quyết định và lịch trình.
+# Q01
+G04.3 | Look at those dark clouds! It [will/*is going to] rain. | Có bằng chứng trước mắt.
+G04.2 | That bag looks heavy. I ['m going to/*'ll] help you with it. | Quyết định ngay lúc nói.
+G04.1 | We [*are having/have] dinner with the Browns on Saturday. They invited us last week. | Kế hoạch đã hẹn trước.
+G04.4 | The train to Hue [*leaves/is going to leave] at 6.40 every evening. | Lịch tàu cố định.
+G04.2 | I promise I [am not telling/*won't tell] anyone. | Lời hứa dùng will.
+# Q02
+G04.4 | Hurry up! The film ___ in five minutes. | will start / *starts / is going start / has started | Lịch chiếu cố định dùng hiện tại đơn.
+G04.3 | I've bought some paint. I ___ my bedroom this weekend. | paint / will paint / *am going to paint / painted | Dự định đã có từ trước, đã mua sơn.
+G04.1 | Sorry, I can't come on Friday. I ___ the dentist at four. | see / *am seeing / will see / saw | Cuộc hẹn đã sắp xếp.
+G04.2 | Do you think people ___ on Mars one day? | are living / live / *will live / are going live | Dự đoán theo ý kiến với Do you think.
+# Q04
+G04.2 | I think our team ___ (win) the match on Sunday. | will win ; is going to win | Dự đoán: will, hoặc be going to.
+G04.1 | What ___ you ___ (do) tonight? Would you like to come over? | are & doing | Hỏi về kế hoạch đã sắp xếp.
+G04.4 | My English course ___ (finish) on 30 June. | finishes | Lịch học cố định.
+G04.3 | Watch out! You ___ (drop) those plates! | are going to drop | Dự đoán có bằng chứng.
+# Q06 | set: will, shall
+G04.2 | ___ I open a window? It's very hot in here. | shall | Đề nghị làm giúp với I.
+G04.2 | ___ you pass me that dictionary, please? | will | Yêu cầu người khác với you.
+G04.2 | What ___ we do this evening? | shall | Hỏi gợi ý với we.
+# Q16
+G04.3 | she / study / medicine / at university (dự định) | She is going to study medicine at university. | Dự định dùng be going to.
+G04.1 | we / fly / to Bangkok / tomorrow morning (đã đặt vé) | We are flying to Bangkok tomorrow morning. ; Tomorrow morning, we are flying to Bangkok. | Kế hoạch đã đặt vé.
+G04.3 | they / not / sell / their house (dự định) | They are not going to sell their house. ; They aren't going to sell their house. | Phủ định của be going to.
+G04.1 | I / meet / Lan / at six / tonight (đã hẹn) | I am meeting Lan at six tonight. ; I'm meeting Lan tonight at six. | Cuộc hẹn đã sắp xếp.
+G04.4 | the last bus / leave / at 10.30 | The last bus leaves at 10.30. | Lịch xe dùng hiện tại đơn.
+## B1-U8 | Dùng đúng in, on, at cho thời gian và nơi chốn.
+# Q06 | set: in, on, at
+G05.2 | I'll see you ___ Monday morning. | on | Buổi của một ngày cụ thể.
+G05.1 | My sister was born ___ 2008. | in | Năm đi với in.
+G05.3 | The lesson begins ___ half past eight. | at | Giờ đi với at.
+G05.1 | There's some milk ___ the fridge. | in | Bên trong vật.
+G05.2 | We spent the whole day ___ the beach. | on | Cụm cố định on the beach.
+G05.3 | There's someone ___ the door. Can you open it? | at | at the door.
+# Q01
+G05.3 | Are you doing anything [on next/*next] weekend? | Không dùng giới từ trước next.
+G05.3 | I usually stay up late [in/*at] night. | Cụm at night.
+G05.1 | I'm nearly ready. I'll be there [*in/at] five minutes. | in + khoảng thời gian: năm phút nữa.
+G05.2 | The answers are [in/*on] page 94. | Trang sách đi với on.
+G05.3 | She goes [at/*to] the gym every evening. | Động từ chuyển động đi với to.
+# Q05 | box: in the middle, on the left, at the top, at the moment, in the future, on my birthday
+G05.3 | Write your name ___ of the page. | at the top | at the top of = ở đầu trang.
+G05.1 | Nobody knows what will happen ___. | in the future | in the future = trong tương lai.
+G05.2 | The bank is ___, next to the post office. | on the left | Bên trái đi với on.
+G05.3 | The manager is busy ___. Can you call back later? | at the moment | at the moment = lúc này.
+G05.1 | There was a large table ___ of the room. | in the middle | in the middle of = ở giữa.
+G05.2 | My friends always sing to me ___. | on my birthday | Ngày cụ thể đi với on.
+# Q07 | title: A weekend away
+> Last weekend we went to a small town (1) the coast. We left home (2) Saturday and arrived (3) noon. Our hotel was (4) the centre of town, but it was very quiet (5) night. I'd love to go back (6) the summer.
+G05.2 | on | on the coast: ở ven biển.
+G05.2 | on | Thứ trong tuần đi với on.
+G05.3 | at | at noon: lúc giữa trưa.
+G05.1 | in | in the centre of: ở trung tâm.
+G05.3 | at | at night: vào ban đêm.
+G05.1 | in | Mùa đi với in.
+# Q16
+G05.3 | the meeting / be / three o'clock | The meeting is at three o'clock. ; The meeting will be at three o'clock. ; The meeting was at three o'clock. | Giờ đi với at.
+G05.2 | my exam / be / 12 May | My exam is on 12 May. ; My exam was on 12 May. ; My exam will be on 12 May. | Ngày đi với on.
+G05.1 | they / live / a small village / Italy | They live in a small village in Italy. | Làng và nước đi với in.
+## B1-U10 | Chuyển câu chủ động sang bị động và biết khi nào nên dùng.
+# Q04
+G06.1 | These cars ___ (make) in Thailand. | are made | Sự thật hiện tại: am/is/are + V3.
+G06.1 | The telephone ___ (invent) in the nineteenth century. | was invented | Quá khứ, không cần nói ai làm.
+G06.3 | Two men ___ (arrest) last night after the robbery. | were arrested | Hiển nhiên là cảnh sát bắt.
+G06.1 | English ___ (speak) in many countries. | is spoken | speak – spoke – spoken.
+G06.1 | How often ___ the rooms ___ (clean)? | are & cleaned | Câu hỏi bị động hiện tại.
+# Q07 | title: Chocolate
+> Chocolate is (1) from cocoa beans. The beans (2) grown in hot countries. After they have been picked, they are dried (3) the sun. Then they are sent to factories all over the world, where they are turned (4) chocolate bars. It (5) first drunk by the people of Central America thousands of years ago.
+G06.1 | made ; produced | is made from: được làm từ.
+G06.1 | are | Chủ ngữ số nhiều the beans, hiện tại đơn bị động.
+G06.3 | by ; in | Tác nhân là mặt trời (by the sun), hoặc phơi nắng (in the sun).
+G06.1 | into | Giữ nguyên giới từ của turn into trong câu bị động.
+G06.1 | was | Quá khứ số ít bị động.
+# Q08
+G06.1 | Somebody stole my bike yesterday. | WAS | My bike ___ yesterday. | was stolen | Tân ngữ my bike thành chủ ngữ, quá khứ đơn bị động.
+G06.3 | Shakespeare wrote Hamlet. | BY | Hamlet ___. | was written by Shakespeare | by + người làm khi quan trọng.
+G06.1 | They don't grow coffee in England. | GROWN | Coffee ___ in England. | is not grown | Phủ định hiện tại bị động.
+G06.1 | Did they invite you to the wedding? | WERE | ___ to the wedding? | were you invited | Câu hỏi bị động: đảo were lên trước.
+# Q16
+G06.1 | this castle / build / in 1500 | This castle was built in 1500. | Quá khứ đơn bị động.
+G06.3 | my phone / steal / on the bus / yesterday | My phone was stolen on the bus yesterday. ; Yesterday, my phone was stolen on the bus. | Không biết ai lấy.
+G06.1 | the bins / empty / every morning | The bins are emptied every morning. ; Every morning, the bins are emptied. | Việc lặp lại ở hiện tại.
+# Q17
+G06.3 | Viết hai câu bị động về đồ vật trong phòng bạn: làm bằng gì, sản xuất ở đâu. | My desk is made of wood. My laptop was made in China. | is made of + chất liệu; was made in + nơi sản xuất.
+## B1-U11 | Dùng bị động ở nhiều thì, với modal, và chọn by hay with.
+# Q01
+G06.2 | The bridge [is repairing/*is being repaired] at the moment. | Tiếp diễn bị động cần being.
+G06.2 | Your order [*has been sent/has sent]. It'll be there tomorrow. | Hoàn thành bị động: has been + V3.
+G06.2 | This form must [be sign/*be signed] before Friday. | modal + be + V3.
+G06.3 | The old man [was died/*died] peacefully in his sleep. | die là nội động từ, không có bị động.
+G06.2 | All the tickets [had sold/*had been sold] before we arrived. | Quá khứ hoàn thành bị động.
+# Q06 | set: by, with
+G06.3 | The photo was taken ___ a professional. | by | by + người làm.
+G06.3 | The box was opened ___ a knife. | with | with + dụng cụ.
+G06.3 | The city was destroyed ___ an earthquake. | by | Tác nhân gây ra.
+G06.3 | The soup should be stirred ___ a wooden spoon. | with | with + dụng cụ.
+# Q08
+G06.2 | They will announce the results tomorrow. | BE | The results ___ tomorrow. | will be announced | will be + V3.
+G06.2 | Someone has broken the window. | BEEN | The window ___. | has been broken | Hiện tại hoàn thành bị động.
+G06.2 | You can buy tickets online. | BOUGHT | Tickets ___ online. | can be bought | can + be + V3.
+G06.2 | They are building a new school near here. | BEING | A new school ___ near here. | is being built | Hiện tại tiếp diễn bị động.
+# Q16
+G06.2 | dinner / serve / now | Dinner is being served now. ; Dinner is now being served. | Đang diễn ra, bị động.
+G06.2 | the letter / should / send / last week | The letter should have been sent last week. | modal + have been + V3.
+# Q17
+G06.2 | Viết hai câu về những thay đổi đang diễn ra ở thành phố bạn, dùng bị động tiếp diễn hoặc hoàn thành. | A new metro line is being built. Many old buildings have been knocked down. | is being + V3 cho việc đang làm, has been + V3 cho việc đã xong.
+## B1-U13 | Nhận ra danh từ đếm được, không đếm được và chọn đúng lượng từ.
+# Q01
+G09.2 | The news [*is/are] very good today. | news không đếm được, động từ số ít.
+G09.4 | There isn't [many/*much] milk left. | milk không đếm được.
+G09.1 | How many [*children/childs] do they have? | Số nhiều bất quy tắc.
+G09.2 | Your hair [*looks/look] great! | hair (tóc) không đếm được, động từ số ít.
+G09.4 | Only [*a few/a little] students passed the test. | students đếm được.
+# Q02
+G09.4 | How ___ luggage are you taking? | many / *much / few / a few | luggage không đếm được.
+G09.2 | Can I give you ___ advice? | an / *a piece of / many / a few | advice không đếm được, đếm bằng a piece of.
+G09.3 | Waiter, there's ___ in my soup! | hair / *a hair / some hairs of / hairs | Một sợi tóc: đếm được.
+G09.4 | Have we got ___ eggs? I want to make a cake. | *any / much / a little / little | Câu hỏi với danh từ đếm được.
+G09.3 | This table is made of ___. | glasses / a glass / *glass / the glass | Chất liệu thuỷ tinh: không đếm được.
+# Q05 | box: feet, mice, people, teeth, women
+G09.1 | My ___ hurt after walking all day. | feet | foot – feet.
+G09.1 | There were about fifty ___ at the meeting. | people | person – people.
+G09.1 | You should brush your ___ twice a day. | teeth | tooth – teeth.
+G09.1 | Cats are good at catching ___. | mice | mouse – mice.
+# Q07 | title: Moving house
+> We're moving next week, so there's a (1) of work to do. We don't have (2) furniture, but we have hundreds of books. My dad has bought (3) new boxes, and a (4) friends are coming to help. We have only a (5) time left!
+G09.4 | lot | a lot of dùng với cả hai loại danh từ.
+G09.4 | much ; any | furniture không đếm được, câu phủ định.
+G09.4 | some ; many ; several | Câu khẳng định với danh từ số nhiều.
+G09.4 | few | a few + danh từ đếm được.
+G09.4 | little | a little + danh từ không đếm được.
+# Q08
+G09.4 | There aren't many eggs in the fridge. | FEW | There are ___ eggs in the fridge. | only a few ; very few ; few | few chỉ số lượng ít với danh từ đếm được.
+G09.2 | She told me some interesting things about Japan. | INFORMATION | She gave me ___ about Japan. | some interesting information | information không đếm được, không thêm -s.
+G09.3 | I have visited Rome on three occasions. | TIMES | I have been to Rome ___. | three times | time nghĩa là lần thì đếm được.
+G09.3 | He has worked as a chef for a long time. | EXPERIENCE | He has a lot ___ as a chef. | of experience | experience nghĩa kinh nghiệm không đếm được.
+G09.3 | I'd like to buy today's newspaper. | PAPER | I'd like to buy ___. | today's paper ; a paper | paper nghĩa tờ báo thì đếm được.
+## B1-U14 | Chọn a, an, the hoặc không dùng mạo từ.
+# Q06 | set: a, an, the, –
+G10.1 | She works as ___ engineer. | an | Nghề nghiệp số ít, engineer bắt đầu bằng nguyên âm.
+G10.2 | Can you turn off ___ light, please? | the | Cả hai đều biết đèn nào.
+G10.3 | I think ___ money can't buy everything. | – | Tiền nói chung, không mạo từ.
+G10.4 | They sailed down ___ Nile last year. | the | Tên sông có the.
+G10.5 | We usually go to school by ___ bus. | – | by + phương tiện không có mạo từ.
+G10.1 | It took us ___ hour to get home. | an | hour có h câm, bắt đầu bằng nguyên âm.
+G10.2 | ___ sun is very strong today. Wear a hat. | the | Vật duy nhất.
+G10.4 | ___ Mount Everest is the highest mountain in the world. | – | Tên ngọn núi đơn không có the.
+G10.5 | Can you play ___ guitar? | the | play the + nhạc cụ.
+# Q11
+G10.3 | {The life} is full of surprises. | Life | Cuộc sống nói chung, không có the.
+G10.1 | He wants to study at {an university} in Australia. | a university | university phát âm bắt đầu bằng /j/.
+G10.4 | My cousin lives in {the Canada}. | Canada | Đa số tên nước không có the.
+G10.2 | {Moon} goes round the Earth. | The moon | Vật duy nhất dùng the.
+G10.5 | I had {the breakfast} at seven this morning. | breakfast | Bữa ăn nói chung không có mạo từ.
+G10.3 | I'm afraid of {the snakes}. All of them! | snakes | Danh từ số nhiều nói chung.
+## B1-U16 | Dùng đúng đại từ, từ sở hữu và đại từ phản thân.
+# Q05 | box: hers, herself, its, mine, ours, themselves, us, we
+G11.2 | This isn't your pen. It's ___. I bought it yesterday. | mine | Đứng một mình nên dùng đại từ sở hữu.
+G11.3 | She taught ___ to play the piano. Nobody helped her. | herself | Chủ ngữ và tân ngữ là một.
+G11.1 | Mr Lee invited Tom and me to lunch. He invited ___ to lunch. | us | Tân ngữ của invited.
+G11.2 | The company has changed ___ name. | its | Từ hạn định sở hữu của it.
+G11.3 | The children dressed ___ this morning. | themselves | Phản thân số nhiều.
+G11.2 | That car belongs to my wife and me. It's ___. | ours | Đại từ sở hữu của we.
+G11.1 | Lan and I are cousins. ___ grew up together. | we | Chủ ngữ của câu.
+G11.2 | I used my ticket and Mai used ___. | hers | Thay cho her ticket.
+# Q01
+G11.1 | Between you and [I/*me], I don't like this plan. | Sau giới từ dùng dạng tân ngữ.
+G11.2 | The cat is licking [*its/it's] paws. | its là sở hữu; it's là it is.
+G11.3 | I hurt [me/*myself] playing football. | Chủ ngữ và tân ngữ là một.
+G11.1 | [Him/*He] and his brother run a café. | Làm chủ ngữ.
+G11.2 | Is this coat [your/*yours]? | Không có danh từ theo sau.
+# Q10
+G11.2 | Is that blue jacket over there a yours? | a | Đại từ sở hữu đứng một mình, không có mạo từ.
+G11.3 | He made himself a cup of tea and sat down. | - | Câu đúng: tự pha cho mình.
+G11.3 | I did my homework myself by without any help. | by | by myself hoặc myself, ở đây by thừa trước without.
+G11.1 | My teacher she gave us a lot of homework. | she | Không lặp lại chủ ngữ.
+G11.1 | I gave him the book that he wanted. | - | Câu đúng.
+G11.3 | We enjoyed us ourselves at the party. | us | Chỉ cần ourselves.
+## B1-U17 | Nối thông tin về người, vật, nơi chốn bằng mệnh đề quan hệ.
+# Q05 | box: when, where, which, who, whose, why
+G12.1 | That's the teacher ___ son won the national prize. | whose | Chỉ sở hữu: con trai của giáo viên.
+G12.1 | The restaurant ___ we had lunch was very cheap. | where | Chỉ nơi chốn.
+G12.2 | My bike, ___ I bought last year, has been stolen. | which | Vật, trong mệnh đề có dấu phẩy.
+G12.1 | Do you remember the day ___ we first met? | when | Chỉ thời gian.
+G12.1 | I don't know the reason ___ she left. | why | the reason why.
+G12.3 | People ___ exercise every day usually sleep better. | who | Chỉ người, làm chủ ngữ.
+# Q07 | title: An unusual hotel
+> The hotel (1) we stayed last summer used to be a prison. The owner, (2) name is Carla, bought it ten years ago. The rooms, (3) were once prison cells, are small but comfortable. Carla told us about a prisoner (4) escaped in 1950. It was a story (5) nobody believed at first.
+G12.1 | where | Nơi chúng tôi ở.
+G12.2 | whose | Tên của người chủ: sở hữu.
+G12.2 | which | Vật, sau dấu phẩy không dùng that.
+G12.3 | who ; that | Người, làm chủ ngữ.
+G12.3 | that ; which | Vật, làm tân ngữ.
+# Q10
+G12.3 | The boy who he broke the window ran away. | he | who đã là chủ ngữ.
+G12.3 | The photos you took on holiday are beautiful. | - | Câu đúng: lược which/that vì làm tân ngữ.
+G12.2 | My sister, who she lives in London, is a nurse. | she | Không lặp lại chủ ngữ sau who.
+G12.3 | This is the jacket which I bought it last week. | it | which đã là tân ngữ.
+# Q16
+G12.3 | Nối câu: I met a man. He speaks seven languages. | I met a man who speaks seven languages. ; I met a man that speaks seven languages. | who thay cho He.
+G12.2 | Nối câu: My laptop is very slow. I bought it in 2015. | My laptop, which I bought in 2015, is very slow. | which thay cho it, có hai dấu phẩy.
+G12.2 | Nối câu: Mr Nam is a great teacher. He is my neighbour. | Mr Nam, who is my neighbour, is a great teacher. | Tên riêng đã xác định nên dùng dấu phẩy.

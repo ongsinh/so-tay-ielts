@@ -1,0 +1,71 @@
+# mã bài | điểm kiến thức hoặc chủ đề từ vựng | tên tiếng Việt | tên tiếng Anh
+B1-U1|G01|Hiện tại đơn và hiện tại tiếp diễn|Present simple, present continuous, stative verbs
+B1-U2|G03.1,G03.2,G03.5|Quá khứ đơn, quá khứ tiếp diễn, used to|Past simple, past continuous, used to
+B1-U3|V1-01|Giải trí và trò chơi|Fun and games
+B1-U4|G02|Hiện tại hoàn thành|Present perfect simple, present perfect continuous
+B1-U5|G03.3,G03.4|Quá khứ hoàn thành|Past perfect simple, past perfect continuous
+B1-U6|V1-02|Học tập và hành động|Learning and doing
+B1-U7|G04.1,G04.2,G04.3,G04.4|Các cách nói về tương lai|Future time (present continuous, will, be going to, present simple)
+B1-U8|G05.1,G05.2,G05.3|Giới từ thời gian và nơi chốn|Prepositions of time and place
+B1-U9|V1-03|Đi lại và du lịch|Coming and going
+B1-U10|G06.1,G06.3|Câu bị động 1|The passive 1
+B1-U11|G06.2,G06.3|Câu bị động 2|The passive 2
+B1-U12|V1-04|Bạn bè và gia đình|Friends and relations
+B1-U13|G09|Danh từ đếm được và không đếm được|Countable and uncountable nouns
+B1-U14|G10|Mạo từ|Articles
+B1-U15|V1-05|Mua và bán|Buying and selling
+B1-U16|G11.1,G11.2,G11.3|Đại từ và từ sở hữu|Pronouns and possessive determiners
+B1-U17|G12.1,G12.2,G12.3|Mệnh đề quan hệ|Relative clauses
+B1-U18|V1-06|Phát minh và khám phá|Inventions and discoveries
+B1-U19|G13|Modal 1: khả năng, xin phép, lời khuyên|Modals 1: ability, permission, advice
+B1-U20|G14|Modal 2: bắt buộc, khả năng xảy ra|Modals 2: obligation, probability, possibility
+B1-U21|V1-07|Gửi và nhận, truyền thông|Sending and receiving
+B1-U22|G15|Modal 3: modal hoàn thành|Modals 3: the modal perfect
+B1-U23|G16|Câu hỏi, câu hỏi đuôi, câu hỏi gián tiếp|Questions, question tags, indirect questions
+B1-U24|V1-08|Con người và đời sống|People and daily life
+B1-U25|G17|so, such, too, enough|So and such, too and enough
+B1-U26|G18|So sánh hơn và so sánh nhất|Comparatives and superlatives
+B1-U27|V1-09|Công việc và thu nhập|Working and earning
+B1-U28|G19.1,G19.2,G19.3,G19.4|Câu điều kiện loại 0, 1, 2|Conditionals 1 (zero, first, second)
+B1-U29|G19.5|Câu điều kiện loại 3|Conditionals 2 (third)
+B1-U30|V1-10|Cơ thể và lối sống|Body and lifestyle
+B1-U31|G20.1,G20.2,G20.5|Câu tường thuật|Reported speech
+B1-U32|G20.3,G20.4|Câu hỏi và yêu cầu tường thuật|Reported questions, orders, requests
+B1-U33|V1-11|Sáng tạo, thời trang, xây dựng|Creating and building
+B1-U34|G08|Tân ngữ trực tiếp và gián tiếp|Direct and indirect objects
+B1-U35|G21.1,G21.2|Câu ước với wish|wish
+B1-U36|V1-12|Thiên nhiên và vũ trụ|Nature and the universe
+B1-U37|G22.1,G22.2,G22.3,G22.4|V-ing và to V|-ing and infinitive
+B1-U38|G23.1,G23.2|both, either, neither, so, nor|Both, either, neither, so, nor
+B1-U39|V1-13|Cảm xúc|Laughing and crying
+B1-U40|G24,G04.6,G19.7|Từ nối|Connectives (time words, although, in spite of/despite, however, unless)
+B1-U41|G07.1,G07.2|Cấu trúc nhờ vả have/get sth done|The causative
+B1-U42|V1-14|Vấn đề và giải pháp|Problems and solutions
+B2-U1|G01.2,G01.3,G01.4,G01.5,G02|Thì hiện tại|Present time: present simple, present continuous, present perfect simple & continuous, stative verbs
+B2-U2|V2-01|Du lịch và giao thông|Travel and transport
+B2-U3|G03|Thì quá khứ|Past time: past simple, past continuous, past perfect simple & continuous, would, used to, be/get used to
+B2-U4|V2-02|Sở thích, thể thao, trò chơi|Hobbies, sport and games
+B2-U5|G04.3,G04.4,G04.5,G04.6,G04.7,G05.4|Tương lai, mệnh đề thời gian, giới từ|Future time / present tenses in time clauses / prepositions of time and place
+B2-U6|V2-03|Khoa học và công nghệ|Science and technology
+B2-U7|G10,G09.2,G09.3,G09.4|Mạo từ, danh từ, lượng từ|Articles / countable and uncountable nouns / quantifiers
+B2-U8|V2-04|Truyền thông|The media
+B2-U9|G19|Câu điều kiện nâng cao|Conditionals: zero, first, second, third, mixed, inverted / unless, in case, as/so long as, provided (that)
+B2-U10|V2-05|Con người và xã hội|People and society
+B2-U11|G18,G17|So sánh, so, such, enough, too|Comparatives and superlatives / so, such, enough, too
+B2-U12|V2-06|Pháp luật và tội phạm|The law and crime
+B2-U13|G13,G14,G15|Động từ khuyết thiếu|Modals: ability, permission, advice, criticism, obligation and necessity, degrees of certainty
+B2-U14|V2-07|Sức khoẻ và thể chất|Health and fitness
+B2-U15|G06.2,G06.3,G06.4,G06.5,G07.2,G07.3,G08.2|Bị động, nhờ vả, hai tân ngữ|The passive / the causative / direct and indirect objects
+B2-U16|V2-08|Ăn uống|Food and drink
+B2-U17|G22|V-ing, to V và cấu trúc sở thích|-ing form or infinitive / prefer, would rather, had better / infinitives of purpose
+B2-U18|V2-09|Giáo dục|Education and learning
+B2-U19|G16|Các dạng câu hỏi|Questions / question tags / indirect questions
+B2-U20|V2-10|Thời tiết và môi trường|Weather and the environment
+B2-U21|G20.1,G20.2,G20.3,G20.5|Câu tường thuật nâng cao|Reported speech / reported questions / reporting verbs
+B2-U22|V2-11|Tiền bạc và mua sắm|Money and shopping
+B2-U23|G12|Mệnh đề quan hệ và phân từ|Relative clauses / participles
+B2-U24|V2-12|Giải trí|Entertainment
+B2-U25|G21,G24.2,G24.3,G24.4|Giả định, câu ước, tương phản|Unreal past, wishes / contrast
+B2-U26|V2-13|Thời trang và thiết kế|Fashion and design
+B2-U27|G25,G23.2,G23.3,G11.2,G11.4,G11.5|Đảo ngữ và sở hữu|Inversions / possessives
+B2-U28|V2-14|Công việc và kinh doanh|Work and business

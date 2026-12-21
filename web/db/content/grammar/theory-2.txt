@@ -1,0 +1,208 @@
+= G10 | Mạo từ | Articles | Mạo từ là lỗi phổ biến nhất của người Việt trong Writing. Sửa được nhóm này là tăng độ chính xác thấy rõ.
+@ G10.1 | a và an | B1, B2
+- Danh từ đếm được số ít, chưa xác định hoặc nhắc lần đầu :: I saw a strange bird. = Tôi thấy một con chim lạ.
+- Nói nghề nghiệp :: She's an architect. = Cô ấy là kiến trúc sư.
+- Chọn theo âm, không theo chữ :: an hour, an honest man, a uniform, a European city = một giờ, một người trung thực, một bộ đồng phục, một thành phố châu Âu
+! He is engineer. => He is an engineer. ; Nghề nghiệp số ít cần a/an.
+! It's an unique chance. => It's a unique chance. ; unique phát âm bắt đầu bằng /j/.
+@ G10.2 | the | B1, B2
+- Cả người nói và người nghe đều biết là cái nào :: Close the door, please. = Đóng cửa giúp nhé.
+- Nhắc lại lần hai :: I bought a book. The book is about birds. = Tôi mua một cuốn sách. Cuốn sách nói về chim.
+- Vật duy nhất :: The sun rises in the east. = Mặt trời mọc ở hướng đông.
++ Nói về một phát minh, một loài nói chung :: The computer has changed our lives. = Máy tính đã thay đổi cuộc sống chúng ta.
+! Moon looks beautiful tonight. => The moon looks beautiful tonight. ; Vật duy nhất dùng the.
+@ G10.3 | Không dùng mạo từ | B1, B2
+- Danh từ số nhiều hoặc không đếm được nói chung :: Dogs are loyal animals. = Chó là loài trung thành.
+- Khái niệm trừu tượng :: Happiness is important. = Hạnh phúc là điều quan trọng.
+! The life is short. => Life is short. ; Nói chung chung thì không có the.
+! I love the music. => I love music. ; Trừ khi nói một bản nhạc cụ thể.
+@ G10.4 | Mạo từ với địa danh, người, thời gian | B1, B2
+: Có the | sông, biển, dãy núi, quần đảo, nước dạng liên bang | the Nile, the Alps, the UK
+: Không mạo từ | thành phố, đa số quốc gia, châu lục, hồ, ngọn núi đơn | Vietnam, Asia, Lake Superior, Mount Everest
+: Người | the Queen, the French / become president | The French love cheese.
+: Thời gian | in the 1990s, in the morning / in 2008, at night | It happened in the 1990s.
+! He lives in the France. => He lives in France. ; Đa số tên nước không có the.
+@ G10.5 | Cụm cố định có và không có mạo từ | B1, B2
+: Giải trí | play the guitar, go to the cinema / play tennis, on TV | She plays the violin.
+: Đi lại | on the bus, take a taxi / by bus, on foot, go home | We went by train.
+: Nơi công cộng | go to school (đi học) / go to the school (đến trường có việc) | He's in hospital. (bệnh nhân)
+: Sức khoẻ | have a cold, have a headache / have flu | I've got a headache.
+! I go to the work by the bus. => I go to work by bus. ; go to work và by bus không có mạo từ.
+= G11 | Đại từ, từ sở hữu và sở hữu cách | Pronouns, possessives | Dùng đúng đại từ giúp đoạn văn mạch lạc, tránh lặp danh từ.
+@ G11.1 | Đại từ chủ ngữ và tân ngữ | B1
+: Chủ ngữ | I, you, he, she, it, we, they | They know me.
+: Tân ngữ | me, you, him, her, it, us, them | I know them.
+- Sau động từ và giới từ dùng dạng tân ngữ :: This is between you and me. = Chuyện này chỉ giữa bạn và tôi thôi.
+! Her and I are friends. => She and I are friends. ; Làm chủ ngữ dùng she.
+@ G11.2 | Từ hạn định sở hữu và đại từ sở hữu | B1, B2
+: Đi kèm danh từ | my, your, his, her, its, our, their | my pen
+: Đứng một mình | mine, yours, his, hers, ours, theirs | This pen is mine.
+- its là của nó, it's là it is hoặc it has :: The dog hurt its leg. = Con chó bị đau chân.
++ Đại từ sở hữu sau of :: a friend of mine = một người bạn của tôi
+! This bag is her's. => This bag is hers. ; Đại từ sở hữu không có dấu nháy.
+@ G11.3 | Đại từ phản thân | B1
+: Số ít | myself, yourself, himself, herself, itself | He hurt himself.
+: Số nhiều | ourselves, yourselves, themselves | They taught themselves.
+- Chủ ngữ và tân ngữ là một :: I cut myself while cooking. = Tôi bị đứt tay khi nấu ăn.
+- Nhấn mạnh tự mình làm :: She built the shelf herself. = Chính cô ấy tự đóng cái kệ.
+! They enjoyed theirselves. => They enjoyed themselves. ; Không có dạng theirselves.
+@ G11.4 | Cách viết sở hữu cách | B2
+: Số ít, tên riêng | 's | the boy's room
+: Số nhiều bất quy tắc | 's | women's rights
+: Số nhiều có s | s' | the workers' demands
+: Cả cụm | 's ở cuối cụm | Tom and Anna's house
+- Tên riêng tận cùng -s viết được cả hai cách :: Charles's car / Charles' car = xe của Charles
+! the childrens' toys => the children's toys ; children đã là số nhiều, thêm 's.
+@ G11.5 | Khi nào dùng 's, khi nào dùng of | B2
+- 's với người, con vật, nhóm người, cụm thời gian :: ten minutes' walk, today's news = mười phút đi bộ, tin hôm nay
+- of với đồ vật :: the back of the chair = lưng ghế
+! I need two week's rest. => I need two weeks' rest. ; weeks là số nhiều nên dấu nháy ở sau s.
+= G12 | Mệnh đề quan hệ và phân từ | Relative clauses and participles | Câu phức có mệnh đề quan hệ là dấu hiệu band 6 trở lên ở tiêu chí ngữ pháp.
+@ G12.1 | Đại từ quan hệ | B1, B2
+: who | người | the man who called
+: which | vật, con vật | the book which I read
+: where | nơi chốn | the town where I was born
+: whose | sở hữu | a girl whose father is a pilot
+: when / why | thời gian / lý do | the day when we met / the reason why he left
++ whom làm tân ngữ, trang trọng, bắt buộc sau giới từ :: the colleague to whom I spoke = người đồng nghiệp tôi đã nói chuyện
+! The man who he lives next door is a chef. => The man who lives next door is a chef. ; Không lặp lại chủ ngữ.
+@ G12.2 | Mệnh đề quan hệ không xác định | B1, B2
+- Thêm thông tin phụ, có dấu phẩy, không dùng that :: My uncle, who lives in Hue, is a doctor. = Chú tôi, người sống ở Huế, là bác sĩ.
++ which thay cho cả mệnh đề trước :: He passed, which surprised us all. = Anh ấy đậu, điều đó làm ai cũng ngạc nhiên.
+! Hanoi, that is the capital, is beautiful. => Hanoi, which is the capital, is beautiful. ; Sau dấu phẩy không dùng that.
+@ G12.3 | Mệnh đề quan hệ xác định | B1, B2
+- Thông tin cần thiết, không có dấu phẩy, dùng được that :: The phone that I bought is broken. = Cái điện thoại tôi mua bị hỏng.
+- Lược được đại từ khi nó làm tân ngữ :: The film we saw was great. = Bộ phim chúng tôi xem rất hay.
+! The people live next door are noisy. => The people who live next door are noisy. ; Làm chủ ngữ thì không được lược.
+@ G12.4 | Giới từ trong mệnh đề quan hệ | B2
+: Trang trọng | giới từ + which / whom | the house in which he was born
+: Thân mật | giới từ ở cuối | the house (that) he was born in
+- where, when đã gồm nghĩa giới từ :: the hotel where we stayed = khách sạn chúng tôi ở
+! the city where I live in => the city where I live ; Đã có where thì không thêm in.
+@ G12.5 | Phân từ và rút gọn mệnh đề | B2
+: Hiện tại | V-ing: chủ động, đồng thời | Walking home, I met Lan.
+: Quá khứ | V3: bị động | Built in 1900, the house needs repairs.
+: Hoàn thành | having + V3: xảy ra trước | Having eaten, we left.
+- Rút gọn mệnh đề quan hệ :: The man standing over there is my boss. = Người đàn ông đứng đằng kia là sếp tôi.
+- Chủ ngữ của phân từ phải trùng chủ ngữ câu :: Feeling tired, she went to bed. = Thấy mệt, cô ấy đi ngủ.
+! Walking down the street, a dog bit me. => Walking down the street, I was bitten by a dog. ; Con chó không phải người đang đi bộ.
+= G13 | Động từ khuyết thiếu 1: khả năng, xin phép, lời khuyên | Modals 1: ability, permission, advice | Speaking Part 1 nói về khả năng. Writing Task 2 đưa lời khuyên, giải pháp.
+@ G13.1 | Đặc điểm chung của modal | B1, B2
+: Cấu trúc | S + modal + V | She can swim.
+: Phủ định, nghi vấn | modal + not / đảo modal | You shouldn't go. / Can I sit here?
+: Bị động | modal + be + V3 | It can be done.
+- ought to, have to, need to là bán khuyết thiếu, có to :: You ought to rest. = Bạn nên nghỉ.
+! He can to drive. => He can drive. ; Sau modal là nguyên mẫu không to.
+! She cans speak French. => She can speak French. ; Modal không thêm -s.
+@ G13.2 | Khả năng: can, could, be able to | B1, B2
+- Hiện tại dùng can, khả năng chung trong quá khứ dùng could :: I could read when I was four. = Bốn tuổi tôi đã biết đọc.
+- Một lần cụ thể làm được trong quá khứ dùng was/were able to :: The road was blocked, but we were able to get home. = Đường bị chặn nhưng chúng tôi vẫn về được nhà.
+- Các thì khác dùng be able to :: I haven't been able to sleep. = Tôi không ngủ được.
+! I will can help you. => I will be able to help you. ; Không có hai modal liền nhau.
+@ G13.3 | Xin phép và cho phép | B1, B2
+: Thân mật → lịch sự | can < could < may | May I come in?
+- Việc được phép trong quá khứ dùng was/were allowed to :: We were allowed to leave early yesterday. = Hôm qua chúng tôi được về sớm.
+! Yesterday I could leave work early because my boss agreed. => Yesterday I was allowed to leave work early. ; Được phép trong một dịp cụ thể ở quá khứ.
+@ G13.4 | Lời khuyên: should, ought to | B1, B2
+: should | should (not) + V | You should see a dentist.
+: ought to | ought (not) to + V | You ought to apologise.
+- Hai từ gần như cùng nghĩa, should phổ biến hơn :: You shouldn't skip breakfast. = Bạn không nên bỏ bữa sáng.
+! You should to study more. => You should study more. ; should không đi với to.
+= G14 | Động từ khuyết thiếu 2: bắt buộc, cần thiết, suy đoán | Modals 2: obligation, necessity, certainty | Dùng might, may, could để viết thận trọng trong Task 2, tránh khẳng định quá đà.
+@ G14.1 | Bắt buộc: must, have to, need to | B1, B2
+- must: nghĩa vụ người nói đặt ra, biển báo :: I must call my mother tonight. = Tối nay tôi phải gọi cho mẹ.
+- have to: quy định bên ngoài :: We have to wear a uniform. = Chúng tôi phải mặc đồng phục.
+- Quá khứ dùng had to, tương lai dùng will have to :: I had to wait an hour. = Tôi phải đợi một tiếng.
+! I musted leave early yesterday. => I had to leave early yesterday. ; must không có dạng quá khứ.
+@ G14.2 | Không cần thiết và cấm | B1, B2
+: Không cần | don't have to / don't need to / needn't | You don't have to pay.
+: Cấm | mustn't | You mustn't smoke here.
+: Đã làm nhưng thừa | needn't have + V3 | You needn't have cooked.
++ didn't need to: không cần, có thể đã không làm :: I didn't need to buy milk. = Tôi không cần mua sữa.
++ need + V-ing mang nghĩa bị động :: The car needs washing. = Xe cần được rửa.
+! It's free, so you mustn't pay. => It's free, so you don't have to pay. ; mustn't nghĩa là cấm.
+@ G14.3 | Mức độ chắc chắn ở hiện tại | B1, B2
+: Chắc chắn đúng | must + V | She must be rich.
+: Khả năng cao | should / ought to + V | They should be home by now.
+: Có thể | may / might / could + V | It might rain.
+: Chắc chắn không | can't / couldn't + V | That can't be true.
+! He mustn't be at home; the lights are off. => He can't be at home; the lights are off. ; Suy đoán phủ định dùng can't.
+= G15 | Modal perfect | Modals 3: the modal perfect | Dùng trong Speaking khi kể điều tiếc nuối, nhận xét chuyện đã qua.
+@ G15.1 | could have + V3: có thể đã làm mà không làm | B1, B2
+: Cấu trúc | modal + have + V3 | You could have told me.
+- Đã có cơ hội nhưng không làm :: I could have bought that house, but I didn't. = Tôi đã có thể mua căn nhà đó nhưng không mua.
+- Khác với could + V chỉ khả năng chung :: I could run fast at school. = Hồi đi học tôi chạy nhanh.
+! You could told me. => You could have told me. ; Nói về quá khứ cần have + V3.
+@ G15.2 | should have + V3: phê phán, hối tiếc | B1, B2
+- Lẽ ra nên làm mà không làm :: You should have locked the door. = Lẽ ra bạn phải khoá cửa.
+- Lẽ ra không nên :: I shouldn't have said that. = Lẽ ra tôi không nên nói thế.
+! You should have went earlier. => You should have gone earlier. ; Sau have là V3.
+@ G15.3 | Suy đoán về quá khứ | B1, B2
+: Chắc chắn đã | must have + V3 | He must have forgotten.
+: Có thể đã | may / might / could have + V3 | They might have got lost.
+: Chắc chắn không | can't / couldn't have + V3 | She can't have seen us.
+! He mustn't have heard me. => He can't have heard me. ; Suy đoán phủ định dùng can't have.
+@ G15.4 | Kỳ vọng chưa xảy ra; needn't have | B1, B2
+- should have: lẽ ra giờ này đã xảy ra :: The parcel should have arrived by now. = Lẽ ra giờ này bưu kiện phải tới rồi.
+- needn't have: đã làm nhưng không cần :: You needn't have waited for me. = Bạn đã không cần đợi tôi (nhưng đã đợi).
+! You didn't need to have brought food; we have plenty. => You needn't have brought food; we have plenty. ; Đã mang rồi mà thừa.
+= G16 | Câu hỏi, câu hỏi đuôi, câu hỏi gián tiếp | Questions, question tags, indirect questions | Câu hỏi gián tiếp giúp nói lịch sự. Cấu trúc này cũng dùng trong Writing: It is unclear whether…
+@ G16.1 | Cách đặt câu hỏi | B1, B2
+: Động từ thường | (Wh-) + do/does/did + S + V? | Where do you live?
+: be, modal, have hoàn thành | (Wh-) + trợ động từ + S …? | What have you done?
+: Bị động | chỉ trợ động từ đầu đảo lên | Has he been told?
+! Where you went yesterday? => Where did you go yesterday? ; Cần trợ động từ did.
+! What means this word? => What does this word mean? ; mean là động từ thường.
+@ G16.2 | Who, What hỏi chủ ngữ và hỏi tân ngữ | B1, B2
+: Hỏi chủ ngữ | Who / What + V? | Who told you?
+: Hỏi tân ngữ | Who / What + do/does/did + S + V? | Who did you tell?
+- Hỏi chủ ngữ thì không có trợ động từ do :: What happened? = Chuyện gì đã xảy ra?
+! Who did break the glass? => Who broke the glass? ; Who là chủ ngữ.
+@ G16.3 | Câu hỏi đuôi | B1, B2
+: Khẳng định → phủ định | trợ động từ + n't + đại từ | You're tired, aren't you?
+: Phủ định → khẳng định | trợ động từ + đại từ | He can't swim, can he?
+: Let's / mệnh lệnh | shall we? / will you? | Let's go, shall we?
+: I am | aren't I? | I'm late, aren't I?
+: nobody, never, hardly | đuôi khẳng định | Nobody came, did they?
+- everyone, someone, nobody đi với they :: Everyone knows, don't they? = Ai cũng biết mà, phải không?
+! You like coffee, isn't it? => You like coffee, don't you? ; Đuôi theo trợ động từ của câu chính.
+@ G16.4 | Câu hỏi gián tiếp | B1, B2
+: Wh- | cụm mở đầu + Wh- + S + V | Can you tell me where he lives?
+: Yes/No | cụm mở đầu + if / whether + S + V | I wonder if she's coming.
+- Sau cụm mở đầu dùng trật tự câu khẳng định :: Do you know what time it is? = Bạn biết mấy giờ rồi không?
+~ Can you tell me…, Do you know…, I wonder…, I'd like to know…
+! Do you know where is the bank? => Do you know where the bank is? ; Không đảo ngữ trong câu hỏi gián tiếp.
+= G17 | So, such, too, enough | So, such, too, enough | Cấu trúc kết quả giúp câu Speaking và Writing có lý lẽ rõ hơn.
+@ G17.1 | so … that và such … that | B1, B2
+: so | so + tính từ / trạng từ + (that) | It was so cold that we left.
+: so many / much | so many + đếm được, so much + không đếm được | so many people, so much noise
+: such | such + (a/an) + tính từ + danh từ + (that) | It was such a cold day that we left.
+: such a lot of | such a lot of + danh từ | such a lot of work
+! It was so beautiful day. => It was such a beautiful day. ; Có danh từ thì dùng such.
+@ G17.2 | too | B1, B2
+: too + tính từ | too + adj + (for sb) + (to V) | The box is too heavy to lift.
+: too many / much | too many + đếm được, too much + không đếm được | too much sugar
+- too nghĩa là quá mức cần thiết, mang ý tiêu cực :: This coffee is too hot to drink. = Cà phê này nóng quá không uống được.
+! The film was too good! => The film was really good! ; Khen thì dùng very, really.
+@ G17.3 | enough | B1, B2
+: Sau tính từ | adj / adv + enough + (to V) | He's old enough to vote.
+: Trước danh từ | enough + danh từ | We have enough chairs.
+! She isn't enough tall. => She isn't tall enough. ; enough đứng sau tính từ.
+= G18 | So sánh hơn và so sánh nhất | Comparatives and superlatives | Writing Task 1 so sánh số liệu: significantly higher than, the lowest.
+@ G18.1 | So sánh với tính từ | B1, B2
+: 1 âm tiết | -er / the -est | cheap – cheaper – the cheapest
+: Nguyên âm + phụ âm | gấp đôi phụ âm | big – bigger – the biggest
+: Tận cùng -y | -ier / -iest | easy – easier – the easiest
+: 2 âm tiết trở lên | more / the most | modern – more modern – the most modern
+: Bất quy tắc | good, bad, far, little, many/much | better – best, worse – worst, further – furthest
+! This exercise is more easy. => This exercise is easier. ; Tính từ hai âm tiết tận cùng -y.
+@ G18.2 | So sánh với trạng từ | B1, B2
+: Đa số | more / most + trạng từ | more carefully
+: Cùng dạng tính từ | fast, hard, early, late → -er | faster, earlier
+: Bất quy tắc | well – better – best, badly – worse – worst | She sings better.
+! Please speak slowlier. => Please speak more slowly. ; Trạng từ đuôi -ly dùng more.
+@ G18.3 | than, the, of, in | B1, B2
+- So sánh hơn đi với than :: Trains are safer than cars. = Tàu hoả an toàn hơn ô tô.
+- So sánh nhất có the, rồi in + nơi chốn, of + nhóm :: He's the tallest boy in the class. = Nó cao nhất lớp.
++ Nhấn mức độ: much, far, a lot, slightly + so sánh hơn :: House prices are far higher than before. = Giá nhà cao hơn trước rất nhiều.
+! She is taller that me. => She is taller than me. ; So sánh hơn dùng than.

@@ -1,0 +1,172 @@
+# Bộ từ theo chủ đề thi IELTS – tự soạn. Mỗi dòng:
+# từ|loại|IPA Anh-Anh|CEFR|nghĩa|ví dụ|dịch ví dụ|cụm từ; …|đồng nghĩa; …|họ từ; …
+## ielts-moi-truong|Môi trường|Environment|ielts|B2
+biodiversity|n|ˌbaɪəʊdaɪˈvɜːsəti|C1|đa dạng sinh học|Cutting down rainforests destroys biodiversity.|Chặt phá rừng mưa làm mất đa dạng sinh học.|protect biodiversity; loss of biodiversity|variety of life|diverse (adj)
+carbon footprint|n|ˌkɑːbən ˈfʊtprɪnt|B2|lượng khí thải carbon của một người, tổ chức|Taking the train instead of flying reduces your carbon footprint.|Đi tàu thay vì đi máy bay giúp giảm lượng khí thải carbon của bạn.|reduce your carbon footprint; a large carbon footprint||
+conserve|v|kənˈsɜːv|B2|bảo tồn, dùng tiết kiệm|We must conserve water during the dry season.|Chúng ta phải tiết kiệm nước trong mùa khô.|conserve energy; conserve natural resources|preserve; save|conservation (n); conservationist (n)
+contaminate|v|kənˈtæmɪneɪt|C1|làm ô nhiễm, nhiễm bẩn|Chemicals from the factory contaminate the river.|Hoá chất từ nhà máy làm ô nhiễm con sông.|contaminate the soil; contaminated water|pollute|contamination (n); contaminated (adj)
+deforestation|n|ˌdiːˌfɒrɪˈsteɪʃn|B2|nạn phá rừng|Deforestation forces many animals to leave their homes.|Nạn phá rừng buộc nhiều loài vật phải rời nơi ở.|combat deforestation; illegal deforestation|forest clearance|forest (n)
+drought|n|draʊt|B2|hạn hán|The drought ruined most of the rice crop.|Đợt hạn hán làm hỏng phần lớn vụ lúa.|severe drought; suffer from drought|water shortage|
+ecosystem|n|ˈiːkəʊsɪstəm|B2|hệ sinh thái|Even a small pond is a complete ecosystem.|Ngay cả một cái ao nhỏ cũng là một hệ sinh thái trọn vẹn.|marine ecosystem; damage the ecosystem|habitat|ecology (n); ecological (adj)
+emission|n|ɪˈmɪʃn|B2|khí thải, sự thải ra|The city wants to cut vehicle emissions by half.|Thành phố muốn cắt giảm một nửa khí thải từ xe cộ.|carbon emissions; cut emissions|discharge|emit (v)
+endangered|adj|ɪnˈdeɪndʒəd|B2|có nguy cơ tuyệt chủng|The zoo looks after several endangered species.|Sở thú chăm sóc một số loài có nguy cơ tuyệt chủng.|endangered species; critically endangered|threatened|danger (n); endanger (v)
+exhaust fumes|n|ɪɡˈzɔːst fjuːmz|B2|khói xe|Exhaust fumes make it hard to breathe in the city centre.|Khói xe khiến việc hít thở ở trung tâm thành phố trở nên khó khăn.|breathe in exhaust fumes; reduce exhaust fumes|car emissions|
+fossil fuel|n|ˈfɒsl fjuːəl|B2|nhiên liệu hoá thạch|Most countries still depend on fossil fuels for electricity.|Phần lớn các nước vẫn phụ thuộc vào nhiên liệu hoá thạch để có điện.|burn fossil fuels; rely on fossil fuels|coal, oil and gas|
+habitat|n|ˈhæbɪtæt|B2|môi trường sống tự nhiên|Pandas are losing their natural habitat.|Gấu trúc đang mất dần môi trường sống tự nhiên.|natural habitat; destroy habitats|environment|inhabit (v); inhabitant (n)
+renewable|adj|rɪˈnjuːəbl|B2|tái tạo được|Wind is a renewable source of energy.|Gió là một nguồn năng lượng tái tạo.|renewable energy; renewable resources|sustainable|renew (v); renewal (n)
+sustainable|adj|səˈsteɪnəbl|B2|bền vững|Farmers are learning more sustainable methods.|Nông dân đang học các phương pháp bền vững hơn.|sustainable development; environmentally sustainable|eco-friendly; long-lasting|sustain (v); sustainability (n)
+threaten|v|ˈθretn|B2|đe doạ|Rising sea levels threaten coastal towns.|Mực nước biển dâng đe doạ các thị trấn ven biển.|threaten wildlife; seriously threaten|endanger|threat (n); threatening (adj)
+wildlife|n|ˈwaɪldlaɪf|B1|động vật hoang dã|Plastic waste harms marine wildlife.|Rác thải nhựa gây hại cho sinh vật biển.|protect wildlife; wildlife conservation|wild animals|
+## ielts-giao-duc|Giáo dục|Education|ielts|B2
+academic|adj|ˌækəˈdemɪk|B2|thuộc về học thuật|Her academic results improved after she changed schools.|Kết quả học tập của cô ấy tốt lên sau khi chuyển trường.|academic performance; academic achievement|scholarly|academy (n); academically (adv)
+acquire|v|əˈkwaɪə|B2|tiếp thu, có được|Children acquire a second language faster than adults.|Trẻ em tiếp thu ngôn ngữ thứ hai nhanh hơn người lớn.|acquire knowledge; acquire skills|gain; obtain|acquisition (n)
+assessment|n|əˈsesmənt|B2|sự đánh giá|The final assessment includes a short presentation.|Bài đánh giá cuối kỳ có một phần thuyết trình ngắn.|continuous assessment; carry out an assessment|evaluation|assess (v)
+compulsory|adj|kəmˈpʌlsəri|B2|bắt buộc|Maths is a compulsory subject in most schools.|Toán là môn bắt buộc ở hầu hết các trường.|compulsory education; make sth compulsory|mandatory; obligatory|
+curriculum|n|kəˈrɪkjələm|B2|chương trình học|Life skills should be part of the school curriculum.|Kỹ năng sống nên là một phần của chương trình học.|the national curriculum; broaden the curriculum|syllabus|extracurricular (adj)
+discipline|n|ˈdɪsəplɪn|B2|kỷ luật; ngành học|Learning an instrument teaches children discipline.|Học một nhạc cụ rèn cho trẻ tính kỷ luật.|maintain discipline; academic discipline|self-control|disciplined (adj); disciplinary (adj)
+distance learning|n|ˌdɪstəns ˈlɜːnɪŋ|B2|học từ xa|Distance learning suits people with full-time jobs.|Học từ xa phù hợp với người đi làm toàn thời gian.|a distance learning course; benefits of distance learning|online education|
+dropout|n|ˈdrɒpaʊt|C1|người bỏ học giữa chừng|The programme helps high-school dropouts find work.|Chương trình giúp những người bỏ học cấp ba tìm việc.|dropout rate; a school dropout||drop out (v)
+enrol|v|ɪnˈrəʊl|B2|ghi danh, nhập học|Over two hundred students enrolled on the course.|Hơn hai trăm sinh viên đã ghi danh vào khoá học.|enrol on a course; enrol at a university|register; sign up|enrolment (n)
+literacy|n|ˈlɪtərəsi|C1|khả năng đọc viết|Computer literacy is essential in modern offices.|Biết dùng máy tính là điều thiết yếu ở văn phòng hiện đại.|literacy rate; computer literacy|ability to read|literate (adj); illiterate (adj)
+peer pressure|n|ˈpɪə preʃə|B2|áp lực từ bạn bè cùng lứa|Many teenagers start smoking because of peer pressure.|Nhiều thiếu niên bắt đầu hút thuốc vì áp lực bạn bè.|give in to peer pressure; resist peer pressure||peer (n)
+rote learning|n|ˈrəʊt lɜːnɪŋ|C1|học vẹt|Rote learning does not help students think for themselves.|Học vẹt không giúp học sinh tự suy nghĩ.|rely on rote learning; move away from rote learning|memorisation|
+scholarship|n|ˈskɒləʃɪp|B2|học bổng|She won a scholarship to study in Australia.|Cô ấy giành được học bổng du học Úc.|win a scholarship; apply for a scholarship|grant|scholar (n)
+tuition fee|n|tjuˈɪʃn fiː|B2|học phí|High tuition fees stop some students from going to university.|Học phí cao khiến một số học sinh không thể vào đại học.|pay tuition fees; raise tuition fees|course fee|
+vocational|adj|vəʊˈkeɪʃənl|C1|thuộc về dạy nghề|Vocational courses prepare students for real jobs.|Các khoá học nghề chuẩn bị cho học viên những công việc thực tế.|vocational training; vocational school|job-related|vocation (n)
+well-rounded|adj|ˌwel ˈraʊndɪd|C1|toàn diện|Sport helps children become well-rounded people.|Thể thao giúp trẻ trở thành người phát triển toàn diện.|a well-rounded education; a well-rounded person|balanced|
+## ielts-cong-nghe|Công nghệ|Technology|ielts|B2
+artificial intelligence|n|ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns|B2|trí tuệ nhân tạo|Artificial intelligence can help doctors read X-rays.|Trí tuệ nhân tạo có thể giúp bác sĩ đọc phim X-quang.|advances in artificial intelligence; use artificial intelligence|machine intelligence|
+automate|v|ˈɔːtəmeɪt|C1|tự động hoá|The company automated its packing process last year.|Công ty đã tự động hoá khâu đóng gói vào năm ngoái.|automate a process; fully automated|mechanise|automation (n); automatic (adj)
+breakthrough|n|ˈbreɪkθruː|C1|bước đột phá|Scientists have made a breakthrough in battery design.|Các nhà khoa học đã có bước đột phá trong thiết kế pin.|a major breakthrough; make a breakthrough|advance|break through (v)
+cutting-edge|adj|ˌkʌtɪŋ ˈedʒ|C1|tối tân, tiên tiến nhất|The hospital uses cutting-edge equipment.|Bệnh viện dùng thiết bị tối tân.|cutting-edge technology; cutting-edge research|state-of-the-art|
+cybercrime|n|ˈsaɪbəkraɪm|C1|tội phạm mạng|Banks spend millions fighting cybercrime.|Các ngân hàng chi hàng triệu để chống tội phạm mạng.|fall victim to cybercrime; combat cybercrime|online crime|cybercriminal (n)
+data breach|n|ˈdeɪtə briːtʃ|C1|vụ rò rỉ dữ liệu|The data breach exposed thousands of passwords.|Vụ rò rỉ dữ liệu làm lộ hàng nghìn mật khẩu.|suffer a data breach; a serious data breach|leak|
+device|n|dɪˈvaɪs|B1|thiết bị|Turn off all electronic devices before the exam.|Hãy tắt mọi thiết bị điện tử trước khi thi.|an electronic device; a mobile device|gadget|devise (v)
+digital divide|n|ˌdɪdʒɪtl dɪˈvaɪd|C1|khoảng cách số|Cheap internet access could narrow the digital divide.|Internet giá rẻ có thể thu hẹp khoảng cách số.|bridge the digital divide; widen the digital divide||
+innovation|n|ˌɪnəˈveɪʃn|B2|sự đổi mới, sáng kiến|Competition between firms encourages innovation.|Sự cạnh tranh giữa các công ty thúc đẩy đổi mới.|technological innovation; encourage innovation|new idea|innovate (v); innovative (adj)
+instant|adj|ˈɪnstənt|B1|ngay lập tức|Social media gives us instant access to the news.|Mạng xã hội cho ta tiếp cận tin tức ngay lập tức.|instant access; instant messaging|immediate|instantly (adv)
+obsolete|adj|ˈɒbsəliːt|C1|lỗi thời, không còn dùng|Smartphones have made many cameras obsolete.|Điện thoại thông minh khiến nhiều máy ảnh trở nên lỗi thời.|become obsolete; obsolete technology|outdated|
+privacy|n|ˈprɪvəsi|B2|sự riêng tư|Many users worry about their privacy online.|Nhiều người dùng lo về quyền riêng tư trên mạng.|invasion of privacy; protect your privacy||private (adj)
+revolutionise|v|ˌrevəˈluːʃənaɪz|C1|cách mạng hoá, thay đổi hoàn toàn|The internet revolutionised the way we shop.|Internet đã thay đổi hoàn toàn cách ta mua sắm.|revolutionise the way; revolutionise an industry|transform|revolution (n); revolutionary (adj)
+screen time|n|ˈskriːn taɪm|B2|thời gian dùng màn hình|Parents should limit their children's screen time.|Cha mẹ nên giới hạn thời gian dùng màn hình của con.|limit screen time; excessive screen time||
+tech-savvy|adj|ˌtek ˈsævi|C1|rành công nghệ|My grandmother is surprisingly tech-savvy.|Bà tôi rành công nghệ đến bất ngờ.|a tech-savvy generation; become tech-savvy|computer-literate|
+user-friendly|adj|ˌjuːzə ˈfrendli|B2|dễ sử dụng|The new app is simple and user-friendly.|Ứng dụng mới đơn giản và dễ dùng.|a user-friendly interface; highly user-friendly|easy to use|
+## ielts-suc-khoe|Sức khoẻ|Health|ielts|B2
+addictive|adj|əˈdɪktɪv|B2|gây nghiện|Fast food can be as addictive as sugar.|Đồ ăn nhanh có thể gây nghiện chẳng kém đường.|highly addictive; an addictive habit|habit-forming|addict (n); addiction (n)
+balanced diet|n|ˌbælənst ˈdaɪət|B2|chế độ ăn cân bằng|A balanced diet includes plenty of vegetables.|Một chế độ ăn cân bằng có nhiều rau.|eat a balanced diet; maintain a balanced diet|healthy diet|balance (n, v)
+chronic|adj|ˈkrɒnɪk|C1|mạn tính, kéo dài|He has suffered from chronic back pain for years.|Anh ấy bị đau lưng mạn tính nhiều năm nay.|chronic disease; chronic pain|long-term|chronically (adv)
+contagious|adj|kənˈteɪdʒəs|C1|dễ lây|Stay at home, because this flu is very contagious.|Hãy ở nhà vì loại cúm này rất dễ lây.|highly contagious; a contagious disease|infectious|
+diagnose|v|ˈdaɪəɡnəʊz|B2|chẩn đoán|She was diagnosed with diabetes last spring.|Cô ấy được chẩn đoán mắc tiểu đường mùa xuân năm ngoái.|diagnose a disease; be diagnosed with|identify|diagnosis (n)
+fatigue|n|fəˈtiːɡ|C1|sự mệt mỏi, kiệt sức|Lack of sleep causes fatigue and poor concentration.|Thiếu ngủ gây mệt mỏi và kém tập trung.|mental fatigue; suffer from fatigue|exhaustion; tiredness|
+healthcare|n|ˈhelθkeə|B2|chăm sóc y tế|Everyone should have access to free healthcare.|Mọi người nên được chăm sóc y tế miễn phí.|access to healthcare; the healthcare system|medical care|
+immune system|n|ɪˈmjuːn sɪstəm|B2|hệ miễn dịch|Regular exercise strengthens the immune system.|Tập thể dục đều đặn tăng cường hệ miễn dịch.|boost the immune system; a weak immune system||immunity (n)
+life expectancy|n|ˈlaɪf ɪkspektənsi|C1|tuổi thọ trung bình|Life expectancy has risen in most countries.|Tuổi thọ trung bình đã tăng ở hầu hết các nước.|average life expectancy; increase life expectancy|lifespan|expect (v)
+mental health|n|ˌmentl ˈhelθ|B2|sức khoẻ tinh thần|Spending time in nature improves mental health.|Dành thời gian ở ngoài thiên nhiên giúp cải thiện sức khoẻ tinh thần.|mental health problems; look after your mental health|psychological well-being|mentally (adv)
+nutrition|n|njuˈtrɪʃn|B2|dinh dưỡng|Schools should teach children about good nutrition.|Trường học nên dạy trẻ về dinh dưỡng hợp lý.|poor nutrition; good nutrition|nourishment|nutritious (adj); nutrient (n)
+obesity|n|əʊˈbiːsəti|B2|bệnh béo phì|Childhood obesity is a growing problem in big cities.|Béo phì ở trẻ em là vấn đề ngày càng lớn tại các thành phố lớn.|childhood obesity; tackle obesity||obese (adj)
+prevention|n|prɪˈvenʃn|B2|sự phòng ngừa|Prevention is cheaper than treatment.|Phòng bệnh rẻ hơn chữa bệnh.|disease prevention; crime prevention|avoidance|prevent (v); preventive (adj)
+sedentary|adj|ˈsedntri|C1|ít vận động|Office workers often have a sedentary lifestyle.|Nhân viên văn phòng thường có lối sống ít vận động.|a sedentary lifestyle; a sedentary job|inactive|
+symptom|n|ˈsɪmptəm|B2|triệu chứng|A high temperature is a common symptom of flu.|Sốt cao là triệu chứng thường gặp của cúm.|show symptoms; relieve symptoms|sign|
+well-being|n|ˌwel ˈbiːɪŋ|B2|sự khoẻ mạnh, hạnh phúc|Friendly colleagues are good for your well-being.|Đồng nghiệp thân thiện tốt cho tinh thần của bạn.|physical well-being; improve well-being|welfare|
+## ielts-cong-viec|Công việc|Work|ielts|B2
+burnout|n|ˈbɜːnaʊt|C1|tình trạng kiệt sức vì công việc|Long hours without breaks lead to burnout.|Làm nhiều giờ không nghỉ dẫn tới kiệt sức.|suffer from burnout; avoid burnout|exhaustion|burn out (v)
+colleague|n|ˈkɒliːɡ|B1|đồng nghiệp|I often have lunch with my colleagues.|Tôi thường ăn trưa với đồng nghiệp.|a close colleague; a former colleague|co-worker|
+commute|v|kəˈmjuːt|B2|đi lại giữa nhà và chỗ làm|She commutes to work by train every day.|Cô ấy đi làm bằng tàu mỗi ngày.|commute to work; a long commute|travel to work|commuter (n)
+competitive|adj|kəmˈpetətɪv|B2|có tính cạnh tranh|The job market is very competitive this year.|Thị trường việc làm năm nay rất cạnh tranh.|highly competitive; a competitive salary||compete (v); competition (n)
+demanding|adj|dɪˈmɑːndɪŋ|B2|đòi hỏi nhiều công sức|Nursing is a demanding but rewarding job.|Điều dưỡng là nghề vất vả nhưng đáng làm.|physically demanding; a demanding job|challenging|demand (n, v)
+flexible|adj|ˈfleksəbl|B2|linh hoạt|Flexible hours help parents care for their children.|Giờ làm linh hoạt giúp cha mẹ chăm con.|flexible working hours; a flexible schedule|adaptable|flexibility (n)
+job satisfaction|n|ˌdʒɒb sætɪsˈfækʃn|B2|sự hài lòng với công việc|For many people, job satisfaction matters more than money.|Với nhiều người, sự hài lòng với công việc quan trọng hơn tiền.|gain job satisfaction; a high level of job satisfaction|fulfilment|satisfy (v)
+job security|n|ˌdʒɒb sɪˈkjʊərəti|B2|sự ổn định của công việc|Government jobs usually offer good job security.|Công việc nhà nước thường có tính ổn định cao.|lack of job security; offer job security|stability|
+motivate|v|ˈməʊtɪveɪt|B2|tạo động lực|A good manager knows how to motivate the team.|Người quản lý giỏi biết cách tạo động lực cho nhóm.|highly motivated; motivate employees|inspire|motivation (n); motivated (adj)
+promotion|n|prəˈməʊʃn|B2|sự thăng chức|She got a promotion after only six months.|Cô ấy được thăng chức chỉ sau sáu tháng.|get a promotion; promotion prospects|advancement|promote (v)
+qualification|n|ˌkwɒlɪfɪˈkeɪʃn|B2|bằng cấp, trình độ|You need a teaching qualification for this post.|Bạn cần bằng sư phạm cho vị trí này.|formal qualifications; gain a qualification|certificate|qualify (v); qualified (adj)
+redundant|adj|rɪˈdʌndənt|C1|bị sa thải do dư thừa|Fifty workers were made redundant last month.|Năm mươi công nhân bị cho nghỉ việc tháng trước.|make sb redundant; redundant staff|laid off|redundancy (n)
+remote work|n|rɪˌməʊt ˈwɜːk|B2|làm việc từ xa|Remote work saves employees hours of travel.|Làm việc từ xa giúp nhân viên tiết kiệm hàng giờ đi lại.|switch to remote work; the rise of remote work|telecommuting|remotely (adv)
+unemployment|n|ˌʌnɪmˈplɔɪmənt|B2|tình trạng thất nghiệp|Youth unemployment is falling at last.|Tình trạng thất nghiệp ở người trẻ cuối cùng cũng giảm.|unemployment rate; rising unemployment|joblessness|employ (v); unemployed (adj)
+workload|n|ˈwɜːkləʊd|B2|khối lượng công việc|Teachers often complain about their heavy workload.|Giáo viên thường than phiền về khối lượng công việc nặng nề.|a heavy workload; reduce the workload||
+work-life balance|n|ˌwɜːk laɪf ˈbæləns|B2|sự cân bằng giữa công việc và cuộc sống|A four-day week could improve work-life balance.|Tuần làm bốn ngày có thể cải thiện sự cân bằng giữa công việc và cuộc sống.|achieve a work-life balance; a healthy work-life balance||
+## ielts-do-thi|Thành phố và nhà ở|Cities and housing|ielts|B2
+accommodation|n|əˌkɒməˈdeɪʃn|B1|chỗ ở|Finding cheap accommodation in London is not easy.|Tìm chỗ ở rẻ tại London không dễ.|affordable accommodation; student accommodation|housing|accommodate (v)
+affordable|adj|əˈfɔːdəbl|B2|có giá phải chăng|The city needs more affordable homes.|Thành phố cần thêm nhà ở giá phải chăng.|affordable housing; affordable prices|reasonably priced|afford (v); affordability (n)
+amenity|n|əˈmiːnəti|C1|tiện ích|The area has good amenities such as parks and shops.|Khu này có nhiều tiện ích tốt như công viên và cửa hàng.|local amenities; basic amenities|facility|
+bustling|adj|ˈbʌslɪŋ|C1|nhộn nhịp|We walked through a bustling night market.|Chúng tôi dạo qua một khu chợ đêm nhộn nhịp.|a bustling city; a bustling market|lively|bustle (n, v)
+congestion|n|kənˈdʒestʃən|B2|sự tắc nghẽn|A new metro line will ease traffic congestion.|Tuyến metro mới sẽ giảm tắc nghẽn giao thông.|traffic congestion; ease congestion|traffic jams|congested (adj)
+cost of living|n|ˌkɒst əv ˈlɪvɪŋ|B2|chi phí sinh hoạt|The cost of living is much lower in small towns.|Chi phí sinh hoạt ở thị trấn nhỏ thấp hơn nhiều.|a high cost of living; the rising cost of living|living expenses|
+densely populated|adj|ˌdensli ˈpɒpjuleɪtɪd|C1|đông dân cư|Dhaka is one of the most densely populated cities in the world.|Dhaka là một trong những thành phố đông dân nhất thế giới.|a densely populated area; densely populated cities|crowded|density (n); population (n)
+infrastructure|n|ˈɪnfrəstrʌktʃə|B2|cơ sở hạ tầng|Poor infrastructure slows down economic growth.|Cơ sở hạ tầng kém làm chậm tăng trưởng kinh tế.|invest in infrastructure; transport infrastructure||
+neighbourhood|n|ˈneɪbəhʊd|B1|khu phố, khu dân cư|I grew up in a quiet neighbourhood.|Tôi lớn lên trong một khu phố yên tĩnh.|a safe neighbourhood; a residential neighbourhood|district|neighbour (n)
+outskirts|n|ˈaʊtskɜːts|B2|vùng ngoại ô, rìa thành phố|They live on the outskirts of Hanoi.|Họ sống ở vùng ngoại ô Hà Nội.|on the outskirts of; live on the outskirts|suburbs|
+overcrowded|adj|ˌəʊvəˈkraʊdɪd|B2|quá đông đúc|The buses are overcrowded during rush hour.|Xe buýt quá đông vào giờ cao điểm.|overcrowded cities; severely overcrowded|packed|overcrowding (n)
+pedestrian|n|pəˈdestriən|B2|người đi bộ|The bridge is only for pedestrians and cyclists.|Cây cầu chỉ dành cho người đi bộ và đi xe đạp.|a pedestrian crossing; a pedestrian zone|walker|
+public transport|n|ˌpʌblɪk ˈtrænspɔːt|B1|giao thông công cộng|More people would use public transport if it were cheaper.|Nhiều người sẽ đi phương tiện công cộng hơn nếu giá rẻ hơn.|use public transport; improve public transport|mass transit|
+residential|adj|ˌrezɪˈdenʃl|B2|thuộc khu dân cư|Factories should not be built in residential areas.|Không nên xây nhà máy trong khu dân cư.|a residential area; a residential building||reside (v); resident (n)
+rural|adj|ˈrʊərəl|B2|thuộc nông thôn|Many rural schools lack qualified teachers.|Nhiều trường ở nông thôn thiếu giáo viên có trình độ.|rural areas; rural life|countryside|
+urbanisation|n|ˌɜːbənaɪˈzeɪʃn|C1|sự đô thị hoá|Rapid urbanisation puts pressure on housing.|Đô thị hoá nhanh gây áp lực lên nhà ở.|rapid urbanisation; the process of urbanisation|city growth|urban (adj)
+## ielts-giao-thong|Đi lại và giao thông|Transport and travel|ielts|B2
+carpool|v|ˈkɑːpuːl|C1|đi chung xe|My colleagues carpool to save money on petrol.|Đồng nghiệp tôi đi chung xe để tiết kiệm tiền xăng.|carpool to work; a carpool lane|share a car|carpooling (n)
+convenient|adj|kənˈviːniənt|B1|thuận tiện|The metro is fast and convenient.|Tàu điện ngầm nhanh và thuận tiện.|a convenient location; convenient for sb|handy|convenience (n); conveniently (adv)
+destination|n|ˌdestɪˈneɪʃn|B1|điểm đến|Da Nang is a popular holiday destination.|Đà Nẵng là điểm nghỉ mát được ưa chuộng.|a tourist destination; reach your destination||
+eco-tourism|n|ˈiːkəʊtʊərɪzəm|C1|du lịch sinh thái|Eco-tourism brings money to small villages.|Du lịch sinh thái mang lại thu nhập cho các làng nhỏ.|promote eco-tourism; an eco-tourism project|green tourism|eco-tourist (n)
+electric vehicle|n|ɪˌlektrɪk ˈviːəkl|B2|xe điện|Electric vehicles are quieter than petrol cars.|Xe điện chạy êm hơn xe xăng.|switch to electric vehicles; charge an electric vehicle|electric car|
+fare|n|feə|B1|tiền vé tàu xe|Bus fares have gone up again.|Giá vé xe buýt lại tăng.|a bus fare; fare increase|ticket price|
+fuel consumption|n|ˈfjuːəl kənsʌmpʃn|C1|mức tiêu thụ nhiên liệu|Driving slowly can lower fuel consumption.|Lái chậm có thể giảm mức tiêu thụ nhiên liệu.|reduce fuel consumption; high fuel consumption|petrol use|consume (v)
+itinerary|n|aɪˈtɪnərəri|C1|lịch trình chuyến đi|Our itinerary includes three days in Hue.|Lịch trình của chúng tôi có ba ngày ở Huế.|plan an itinerary; a detailed itinerary|travel plan|
+journey|n|ˈdʒɜːni|B1|chuyến đi, hành trình|The journey to school takes twenty minutes.|Quãng đường tới trường mất hai mươi phút.|a long journey; go on a journey|trip|
+licence|n|ˈlaɪsns|B1|giấy phép, bằng lái|You must be eighteen to get a driving licence.|Bạn phải đủ mười tám tuổi mới được cấp bằng lái.|a driving licence; hold a licence|permit|license (v)
+mass tourism|n|ˌmæs ˈtʊərɪzəm|C1|du lịch đại trà|Mass tourism has damaged the old town.|Du lịch đại trà đã làm hại khu phố cổ.|the effects of mass tourism; control mass tourism||tourist (n)
+off the beaten track|phr|ˌɒf ðə ˌbiːtn ˈtræk|C1|xa nơi đông khách du lịch|We stayed in a village off the beaten track.|Chúng tôi ở một ngôi làng ít khách du lịch biết tới.|go off the beaten track; places off the beaten track|remote|
+road safety|n|ˌrəʊd ˈseɪfti|B2|an toàn giao thông|Children should learn about road safety at school.|Trẻ em nên được học về an toàn giao thông ở trường.|improve road safety; a road safety campaign||
+rush hour|n|ˈrʌʃ aʊə|B1|giờ cao điểm|Avoid the city centre during rush hour.|Hãy tránh trung tâm thành phố vào giờ cao điểm.|rush hour traffic; during rush hour|peak time|
+sightseeing|n|ˈsaɪtsiːɪŋ|B1|việc tham quan|We spent the whole morning sightseeing in Hoi An.|Chúng tôi dành cả buổi sáng tham quan Hội An.|go sightseeing; a sightseeing tour|touring|sight (n)
+vehicle|n|ˈviːəkl|B1|xe cộ, phương tiện|No vehicles are allowed on this street at weekends.|Cuối tuần không xe nào được vào phố này.|a motor vehicle; private vehicles|means of transport|
+## ielts-truyen-thong|Truyền thông và quảng cáo|Media and advertising|ielts|B2
+advertise|v|ˈædvətaɪz|B1|quảng cáo|Companies advertise their products on social media.|Các công ty quảng cáo sản phẩm trên mạng xã hội.|advertise a product; advertise online|promote|advertisement (n); advertising (n)
+audience|n|ˈɔːdiəns|B1|khán giả|The show attracts a young audience.|Chương trình thu hút khán giả trẻ.|a target audience; reach a wide audience|viewers|
+biased|adj|ˈbaɪəst|C1|thiên vị|Some newspapers are biased towards one party.|Một số tờ báo thiên vị một đảng.|a biased report; politically biased|one-sided|bias (n); unbiased (adj)
+brand|n|brænd|B1|thương hiệu|Teenagers often choose clothes by brand.|Thiếu niên thường chọn quần áo theo thương hiệu.|a famous brand; brand loyalty|make|branded (adj)
+broadcast|v|ˈbrɔːdkɑːst|B2|phát sóng|The final will be broadcast live tonight.|Trận chung kết sẽ được phát sóng trực tiếp tối nay.|broadcast live; a news broadcast|air|broadcaster (n)
+catchy|adj|ˈkætʃi|B2|dễ nhớ, bắt tai|The advert has a catchy tune.|Quảng cáo có giai điệu bắt tai.|a catchy slogan; a catchy song|memorable|
+celebrity|n|səˈlebrəti|B2|người nổi tiếng|Many celebrities earn money from advertising.|Nhiều người nổi tiếng kiếm tiền từ quảng cáo.|a celebrity endorsement; celebrity culture|star|
+censorship|n|ˈsensəʃɪp|C1|sự kiểm duyệt|The writer spoke out against censorship.|Nhà văn lên tiếng phản đối kiểm duyệt.|media censorship; strict censorship||censor (v)
+coverage|n|ˈkʌvərɪdʒ|C1|sự đưa tin|The flood received little media coverage.|Trận lụt ít được truyền thông đưa tin.|media coverage; news coverage|reporting|cover (v)
+fake news|n|ˌfeɪk ˈnjuːz|B2|tin giả|Fake news spreads faster than the truth.|Tin giả lan nhanh hơn sự thật.|spread fake news; tackle fake news|misinformation|
+headline|n|ˈhedlaɪn|B2|tiêu đề báo|The story made the headlines around the world.|Câu chuyện lên trang nhất khắp thế giới.|make the headlines; a front-page headline|title|
+influence|v|ˈɪnfluəns|B2|ảnh hưởng tới|Advertisements influence what children want to eat.|Quảng cáo ảnh hưởng tới món trẻ muốn ăn.|strongly influence; have an influence on|affect; shape|influential (adj); influencer (n)
+mislead|v|ˌmɪsˈliːd|C1|gây hiểu lầm|The label misleads customers about sugar levels.|Nhãn hàng khiến khách hiểu lầm về lượng đường.|mislead the public; deliberately mislead|deceive|misleading (adj)
+persuade|v|pəˈsweɪd|B1|thuyết phục|The advert persuaded me to try the drink.|Quảng cáo đã thuyết phục tôi thử món nước đó.|persuade sb to do; try to persuade|convince|persuasion (n); persuasive (adj)
+reliable|adj|rɪˈlaɪəbl|B2|đáng tin cậy|Always check that your source is reliable.|Luôn kiểm tra xem nguồn tin có đáng tin không.|a reliable source; reliable information|trustworthy|rely (v); reliability (n)
+viewer|n|ˈvjuːə|B1|người xem|The video reached a million viewers in a day.|Video đạt một triệu người xem trong một ngày.|TV viewers; attract viewers|audience|view (n, v)
+## ielts-gia-dinh|Gia đình và trẻ em|Family and children|ielts|B2
+adolescent|n|ˌædəˈlesnt|C1|thanh thiếu niên|Adolescents need more sleep than adults.|Thanh thiếu niên cần ngủ nhiều hơn người lớn.|adolescent behaviour; troubled adolescents|teenager|adolescence (n)
+breadwinner|n|ˈbredwɪnə|C1|trụ cột kiếm tiền trong nhà|My mother was the breadwinner of the family.|Mẹ tôi là người kiếm tiền chính trong nhà.|the main breadwinner; the sole breadwinner|main earner|
+bring up|phr|ˌbrɪŋ ˈʌp|B1|nuôi dạy; nêu ra|It is not easy to bring up three children alone.|Một mình nuôi dạy ba người con không dễ.|bring up children; bring up a topic|raise|upbringing (n)
+childcare|n|ˈtʃaɪldkeə|B2|việc trông trẻ|Good childcare lets both parents work.|Dịch vụ trông trẻ tốt giúp cả cha lẫn mẹ đi làm.|affordable childcare; provide childcare||
+divorce|n|dɪˈvɔːs|B2|sự ly hôn|Divorce is more common than it used to be.|Ly hôn giờ phổ biến hơn trước.|get a divorce; the divorce rate|separation|divorced (adj)
+extended family|n|ɪkˌstendɪd ˈfæməli|B2|đại gia đình nhiều thế hệ|In Vietnam, many people live with their extended family.|Ở Việt Nam, nhiều người sống cùng đại gia đình.|live in an extended family; an extended family household||extend (v)
+generation gap|n|ˌdʒenəˈreɪʃn ɡæp|B2|khoảng cách thế hệ|Talking openly can close the generation gap.|Nói chuyện cởi mở có thể xoá bỏ khoảng cách thế hệ.|bridge the generation gap; a wide generation gap||generation (n)
+independence|n|ˌɪndɪˈpendəns|B2|sự độc lập, tự lập|A part-time job gives teenagers some independence.|Việc làm thêm cho thiếu niên chút tự lập.|gain independence; financial independence|self-reliance|independent (adj)
+nuclear family|n|ˌnjuːkliə ˈfæməli|B2|gia đình hạt nhân|The nuclear family has replaced larger households.|Gia đình hạt nhân đã thay thế những gia đình đông người.|a traditional nuclear family; live in a nuclear family||
+nurture|v|ˈnɜːtʃə|C1|nuôi dưỡng|Good teachers nurture their pupils' talents.|Thầy cô giỏi nuôi dưỡng tài năng của học trò.|nurture talent; nurture a child|foster|
+obey|v|əˈbeɪ|B2|vâng lời, tuân theo|Children were expected to obey their parents.|Trẻ em được kỳ vọng phải vâng lời cha mẹ.|obey the rules; obey orders|follow|obedient (adj); disobey (v)
+pocket money|n|ˈpɒkɪt mʌni|B1|tiền tiêu vặt|I saved my pocket money to buy a bike.|Tôi để dành tiền tiêu vặt mua xe đạp.|give pocket money; earn pocket money|allowance|
+responsibility|n|rɪˌspɒnsəˈbɪləti|B2|trách nhiệm|Looking after a pet teaches children responsibility.|Chăm thú cưng dạy trẻ tính trách nhiệm.|take responsibility for; share responsibility|duty|responsible (adj); irresponsible (adj)
+role model|n|ˈrəʊl mɒdl|B2|tấm gương để noi theo|Parents are the first role models for their children.|Cha mẹ là tấm gương đầu tiên của con.|a positive role model; act as a role model|good example|
+spoil|v|spɔɪl|B2|chiều hư; làm hỏng|Grandparents sometimes spoil their grandchildren.|Ông bà đôi khi chiều hư các cháu.|spoil a child; a spoilt child|overindulge|spoilt (adj)
+strict|adj|strɪkt|B1|nghiêm khắc|My father was strict but fair.|Cha tôi nghiêm khắc nhưng công bằng.|strict rules; strict parents|firm|strictly (adv)
+## ielts-xa-hoi|Xã hội|Society|ielts|B2
+ageing population|n|ˌeɪdʒɪŋ pɒpjuˈleɪʃn|C1|dân số già|Japan is dealing with an ageing population.|Nhật Bản đang đối mặt với dân số già.|cope with an ageing population; a rapidly ageing population||age (n, v)
+charity|n|ˈtʃærəti|B1|từ thiện, tổ chức từ thiện|She gives ten per cent of her income to charity.|Cô ấy dành mười phần trăm thu nhập làm từ thiện.|donate to charity; charity work|good cause|charitable (adj)
+community|n|kəˈmjuːnəti|B1|cộng đồng|The whole community helped to rebuild the school.|Cả cộng đồng cùng góp sức xây lại ngôi trường.|the local community; community service||communal (adj)
+demographic|adj|ˌdeməˈɡræfɪk|C1|thuộc về nhân khẩu học|The country faces serious demographic changes.|Đất nước đối mặt với những thay đổi lớn về nhân khẩu.|demographic change; demographic trends|population-related|demography (n)
+discrimination|n|dɪˌskrɪmɪˈneɪʃn|B2|sự phân biệt đối xử|The law bans discrimination based on age.|Luật cấm phân biệt đối xử theo tuổi tác.|racial discrimination; face discrimination|unfair treatment|discriminate (v)
+diversity|n|daɪˈvɜːsəti|B2|sự đa dạng|The festival celebrates the diversity of the city.|Lễ hội tôn vinh sự đa dạng của thành phố.|cultural diversity; ethnic diversity|variety|diverse (adj); diversify (v)
+equality|n|ɪˈkwɒləti|B2|sự bình đẳng|Education is the best way to achieve gender equality.|Giáo dục là cách tốt nhất để đạt bình đẳng giới.|gender equality; promote equality|fairness|equal (adj); inequality (n)
+homelessness|n|ˈhəʊmləsnəs|B2|tình trạng vô gia cư|The new policy aims to reduce homelessness.|Chính sách mới nhằm giảm tình trạng vô gia cư.|tackle homelessness; rising homelessness||homeless (adj)
+immigrant|n|ˈɪmɪɡrənt|B2|người nhập cư|Immigrants often start small businesses.|Người nhập cư thường mở cửa hàng nhỏ.|illegal immigrants; an immigrant community|newcomer|immigrate (v); immigration (n)
+integrate|v|ˈɪntɪɡreɪt|C1|hoà nhập|Language classes help newcomers integrate into society.|Lớp học tiếng giúp người mới đến hoà nhập xã hội.|integrate into society; fully integrated|fit in|integration (n)
+living standards|n|ˈlɪvɪŋ stændədz|B2|mức sống|Living standards have improved since the 1990s.|Mức sống đã cải thiện từ những năm 1990.|raise living standards; poor living standards|quality of life|
+poverty|n|ˈpɒvəti|B2|sự nghèo đói|Millions of families have escaped poverty.|Hàng triệu gia đình đã thoát nghèo.|live in poverty; reduce poverty|hardship|poor (adj)
+prejudice|n|ˈpredʒədɪs|C1|định kiến|Travel can break down prejudice.|Đi đây đi đó có thể xoá bỏ định kiến.|racial prejudice; overcome prejudice|bias|prejudiced (adj)
+social norm|n|ˌsəʊʃl ˈnɔːm|C1|chuẩn mực xã hội|Shaking hands is a social norm in many countries.|Bắt tay là chuẩn mực xã hội ở nhiều nước.|follow social norms; break social norms|custom|normal (adj)
+volunteer|n|ˌvɒlənˈtɪə|B1|tình nguyện viên|Volunteers cleaned the beach at the weekend.|Các tình nguyện viên đã dọn bãi biển cuối tuần.|volunteer work; recruit volunteers|unpaid helper|voluntary (adj)
+vulnerable|adj|ˈvʌlnərəbl|C1|dễ bị tổn thương|Elderly people are vulnerable to extreme heat.|Người cao tuổi dễ bị ảnh hưởng bởi nắng nóng gay gắt.|vulnerable groups; vulnerable to|at risk|vulnerability (n)

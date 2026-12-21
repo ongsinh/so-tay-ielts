@@ -1,0 +1,496 @@
+## V2-01
+# C
+voyage: chuyến đi dài bằng tàu biển / journey: hành trình từ nơi này đến nơi khác / trip: chuyến đi ngắn rồi về / travel: việc đi lại nói chung / excursion: chuyến tham quan ngắn theo nhóm|The *voyage* across the Atlantic took the ship six weeks.//The hotel organises a half-day *excursion* to the waterfall.
+view: quang cảnh nhìn từ một chỗ / sight: cảnh đẹp, nơi tham quan|We had a wonderful *view* of the sea from our balcony.
+world: thế giới, mọi người và mọi nơi / earth: trái đất, hành tinh|She has travelled all over the *world*.
+area: khu vực / territory: lãnh thổ|This is a quiet residential *area*.
+season: mùa / period: giai đoạn|Hotels are cheaper outside the tourist *season*.
+fare: tiền vé đi lại / ticket: tấm vé / fee: phí dịch vụ, học phí|How much is the bus *fare* to the airport?//Show your *ticket* to the driver when you get on.
+miss: lỡ, nhớ / lose: làm mất|Hurry up or we'll *miss* the train!
+take: mang đi / bring: mang đến / go: đi|Don't forget to *bring* me a souvenir when you come back here.
+book: đặt trước / keep: giữ|We should *book* a table for eight o'clock.
+arrive: đến (in/at) / reach: đến (không giới từ)|What time did they *arrive* at the airport?//We should *reach* London by midnight.
+live: sinh sống lâu dài / stay: ở lại tạm thời|Which hotel did you *stay* at in Rome?
+border: biên giới / edge: mép, rìa / line: đường kẻ|We showed our passports at the *border* between the two countries.//Don't stand so near the *edge* of the cliff!
+length: chiều dài / distance: khoảng cách|What's the *distance* between Hue and Da Nang?
+guide: hướng dẫn tham quan / lead: dẫn đường, đi đầu|These steps *lead* to the beach.
+native: bản xứ / home: quê nhà, nhà|He's a *native* speaker of Spanish.
+# P
+catch up with|đuổi kịp|If we drive faster, we'll *catch up with* them.
+check in|làm thủ tục nhận phòng, lên máy bay|You must *check in* two hours before the flight.
+check out|trả phòng|Guests have to *check out* by noon.
+drop off|cho xuống xe|I can *drop* you *off* at the station on my way to work.
+get back|trở về|When did you *get back* from your holiday?
+go away|đi nghỉ xa|We usually *go away* for a week in August.
+keep up with|theo kịp|Slow down! I can't *keep up with* you.
+make for|đi về hướng|It was getting dark, so we decided to *make for* home.
+pick up|đón ai|Dad will *pick* us *up* from the airport.
+pull in|tấp xe vào lề|Let's *pull in* at the next café for a rest.
+run over|cán phải|Be careful not to *run over* that cat!
+see off|tiễn|We all went to the station to *see* her *off*.
+set out|khởi hành|The climbers *set out* at dawn.
+turn round|quay lại|We've gone the wrong way. *Turn round* at the next corner.
+# G
+in advance|trước|You should buy your tickets in *advance*.
+by accident|tình cờ|I found this lovely beach by *accident*.
+go straight ahead|đi thẳng|Go straight *ahead* and turn left at the lights.
+in the direction of|về hướng|They walked in the *direction* of the harbour.
+head for|đi về phía|Let's *head* for the hills.
+go on holiday|đi nghỉ|We're going on *holiday* to Greece this summer.
+on the left|bên trái|In Britain, people drive on the *left*.
+plan a route|lên lộ trình|We looked at the map to plan our *route*.
+see the sights|ngắm cảnh|We spent two days in Paris seeing the *sights*.
+go sightseeing|đi tham quan|On the first day we went *sightseeing*.
+at full speed|hết tốc lực|The train went past at full *speed*.
+go on a tour|đi tour|We went on a guided *tour* of the castle.
+business trip|chuyến công tác|My boss is away on a business *trip*.
+lose your way|lạc đường|We lost our *way* in the old streets.
+# W
+afraid of doing|sợ làm gì|He's afraid *of* flying.
+arrange for sb to do|sắp xếp cho ai làm|I've arranged *for* a taxi to meet you.
+arrive in|đến (thành phố, nước)|We arrived *in* Bangkok at midnight.
+continue with|tiếp tục với|Let's continue *with* our tour.
+differ from|khác với|How does this map differ *from* yours?
+dream of|mơ về|She dreams *of* travelling round the world.
+keen on|thích|I'm not keen *on* long flights.
+think of|nghĩ đến, cân nhắc|We're thinking *of* going to Laos.
+live on|sống bằng|They lived *on* bread and fruit during the trip.
+write to|viết thư cho|I wrote *to* the hotel to complain.
+# F
+arrange|rearrange, arrangement|We made an *arrangement* to meet at the station.
+arrive|arrival|The plane's *arrival* was delayed by fog.
+broad|breadth, broaden|They say that travel *broadens* the mind.
+culture|cultural, culturally, cultured, uncultured|The city has many *cultural* attractions, such as museums.
+differ|different, differently, difference|There's a big time *difference* between the two countries.
+direct|indirect, direction, director, directly, indirectly|The flight goes *directly* to Seoul without stopping.
+distant|distantly, distance|The *distance* to the next town is ten miles.
+enter|entrance|We met at the *entrance* to the museum.
+inhabit|inhabitant|Every *inhabitant* of the island speaks two languages.
+photograph|photography, photographer, photographic|A *photographer* took our picture in front of the palace.
+recognise|recognisable, unrecognisable, recognition|The town had changed beyond *recognition*.
+time|timetable|Check the bus *timetable* before you leave.
+tour|tourism, tourist|*Tourism* is important for the local economy.
+world|worldwide|The company has hotels *worldwide*.
+## V2-02
+# C
+pitch: sân bóng đá / track: đường đua, đường chạy / court: sân quần vợt, bóng rổ / course: sân gôn, trường đua / ring: sàn đấu quyền anh / rink: sân trượt băng|The players ran onto the football *pitch*.//We booked a tennis *court* for an hour.
+win: thắng (trận, giải) / beat: đánh bại (đối thủ) / score: ghi điểm|Did you *win* the match?//Nobody can *beat* her at chess.
+play: chơi; vở kịch / game: trò chơi, trận đấu|Monopoly is a popular board *game*.
+spectator: khán giả tại sân / viewer: người xem tivi|A *spectator* ran onto the field during the match.
+umpire: trọng tài (quần vợt, bóng chày) / referee: trọng tài (bóng đá, quyền anh)|The football *referee* showed him a red card.
+final: trận chung kết / finale: màn kết / end: lúc kết thúc / ending: cái kết của truyện, phim|Brazil reached the *final* of the World Cup.//I loved the film, but it had a sad *ending*.
+bat: gậy bóng chày / stick: gậy khúc côn cầu / rod: cần câu / racket: vợt|He hit the tennis ball with his *racket*.//Grandpa took his fishing *rod* to the lake.
+amateur: nghiệp dư / professional: chuyên nghiệp|She's a *professional* golfer and earns a lot of money.
+sport: môn thể thao / athletics: điền kinh|Running and the high jump are part of *athletics*.
+interval: giờ nghỉ khi xem kịch / half time: giờ nghỉ giữa hai hiệp|The score was 1–1 at *half time*.
+draw: hoà trận đấu / equal: ngang bằng|The match ended in a *draw*.
+competitor: người dự thi / opponent: đối thủ trực tiếp|Every *competitor* in the marathon gets a medal.
+# P
+bring forward|dời sớm hơn|They decided to *bring* the match *forward* from Sunday to Saturday.
+carry on|tiếp tục|Don't stop! *Carry on* running.
+get round to|cuối cùng cũng làm|I must *get round to* fixing my bike one day.
+get up to|làm trò (không nên)|What did the children *get up to* while I was out?
+go in for|thích, tham gia thi|I don't really *go in for* team sports.
+go off|hết thích|You might *go off* pizza if you eat it every day.
+join in|tham gia|We're playing cards. Do you want to *join in*?
+knock out|loại khỏi giải|One more defeat will *knock* us *out* of the cup.
+look out|coi chừng|*Look out*! The ball's coming towards you!
+pull out|rút lui|He had to *pull out* of the race with a bad knee.
+put off|hoãn|They might *put off* the game because of the snow.
+put up with|chịu đựng|I can't *put up with* his bad jokes any longer.
+take to|bắt đầu có thói quen; mến|She seems to *take to* every new sport she tries.
+take up|bắt đầu môn mới|Why don't you *take up* swimming to get fit?
+# G
+do your best|cố hết sức|You may not win, but do your *best*.
+have a chance of|có cơ hội|Do we have any *chance* of winning?
+have a go|thử một lần|Can I have a *go* on your skateboard?
+afraid of heights|sợ độ cao|I can't climb that. I'm afraid of *heights*.
+mad about|mê mẩn|Tom is *mad* about motorbikes.
+take pleasure in|thích thú với|He takes great *pleasure* in cooking for friends.
+popular with|được ưa chuộng bởi|Surfing is *popular* with young people here.
+on the winning side|ở phe thắng|It feels great to be on the winning *side*.
+have a talent for|có năng khiếu|She has a *talent* for languages.
+take your time|cứ từ từ|There's no hurry. Take your *time*.
+for the time being|tạm thời|I'm using my brother's racket for the *time* being.
+take turns|thay phiên nhau|We took *turns* to play the new game.
+# W
+compete against|thi đấu với|She competed *against* the best swimmers in Asia.
+compete in|thi đấu trong|Ten teams will compete *in* the event.
+concentrate on|tập trung vào|Concentrate *on* the ball, not the crowd.
+free from|không có, không bị|Try to keep your weekends free *from* work.
+interested in|quan tâm đến|Are you interested *in* joining our club?
+involved in|tham gia vào|How many people are involved *in* the project?
+listen to|nghe|Listen *to* your coach's advice.
+prefer sth to|thích hơn|I prefer tennis *to* golf.
+stop sb from|ngăn ai|Nothing will stop me *from* playing.
+sure of|chắc chắn về|Are you sure *of* the rules?
+# F
+allow|disallow, allowance, allowable|His parents give him a weekly *allowance* of ten pounds.
+associate|disassociate, association|The football *association* has changed the rules.
+compete|competition, competitor, competitive, competitively|Business is very *competitive* these days.//She won first prize in a *competition*.
+enjoy|enjoyment, enjoyable|We had a very *enjoyable* evening.
+equip|equipment, equipped|Climbing *equipment* can be expensive.
+fortune|misfortune, fortunate, unfortunate, fortunately, unfortunately|*Unfortunately*, the match was cancelled because of rain.
+interest|interesting, uninteresting|The film was so *uninteresting* that we left early.
+know|knowledge, knowledgeable|Her *knowledge* of chess is amazing.
+lose|lost, loss|The team's *loss* on Saturday was a surprise.
+maintain|maintenance|The swimming pool is closed for *maintenance*.
+medal|medallist, medallion|She's an Olympic gold *medallist*.
+oppose|opposition, opponent, opposite, opposing|My *opponent* was much taller than me.//The bank is on the *opposite* side of the street.
+practice|practise, practical, impractical, practically|You need to *practise* every day to improve.
+train|retrain, trainer|My *trainer* makes me do fifty push-ups.
+## V2-03
+# C
+artificial: nhân tạo / false: giả, sai|The stadium has *artificial* grass.
+natural: tự nhiên / physical: thuộc thể chất, vật lý|Earthquakes and floods are *natural* disasters.
+true: đúng sự thật / accurate: chính xác từng chi tiết|This clock isn't very *accurate*; it's two minutes slow.
+method: phương pháp / way: cách|Scientists developed a new *method* of testing water.
+engine: động cơ xe / machine: máy móc / motor: mô-tơ điện|The mechanic looked at the car's *engine*.//Put your dirty clothes in the washing *machine*.
+aim: mục đích / cause: nguyên nhân / reason: lý do|The *aim* of this experiment is to test the theory.//Nobody knows the *cause* of the fire.
+estimate: ước tính / calculate: tính toán chính xác|Use these numbers to *calculate* the exact speed.
+electric: chạy bằng điện / electronic: điện tử|We bought an *electric* kettle.
+invent: phát minh / discover: khám phá|When did Newton *discover* gravity?//Who was the first to *invent* the telephone?
+research: nghiên cứu / experiment: thí nghiệm|The students did an *experiment* in the lab.
+progress: sự tiến bộ / development: sự phát triển|You've made a lot of *progress* with your project.
+modern: hiện đại / new: mới|*Modern* art isn't to everyone's taste.
+industry: ngành công nghiệp / factory: nhà máy|They're building a car *factory* near the river.
+award: giải thưởng / reward: tiền thưởng, phần thưởng|The scientist won an *award* for her discovery.//There's a *reward* of 500 dollars for finding the lost dog.
+take place: diễn ra theo kế hoạch / occur: xảy ra|The conference will *take place* in June.
+# P
+break down|hỏng|The washing machine is so old that it may *break down* any day.
+carry out|tiến hành|They plan to *carry out* some tests on the new drug.
+come off|thành công|It's a risky plan, and I'm not sure it will *come off*.
+come on|tiến triển|How is your new invention *coming on*?
+come up with|nghĩ ra|We need to *come up with* a better idea.
+cut off|cắt nguồn cung|If we don't pay, they'll *cut off* the electricity.
+find out|tìm ra|I want to *find out* how this machine works.
+give off|toả ra|These old heaters *give off* a strange smell.
+narrow down|thu hẹp|We need to *narrow down* the list to three names.
+plug in|cắm điện|It won't work if you don't *plug* it *in*.
+put through|nối máy|Please hold and I'll *put* you *through* to the manager.
+turn into|biến thành|Heat will *turn* the ice *into* water.
+turn off|tắt|*Turn off* the computer before you leave.
+work out|giải ra|It took me an hour to *work out* the answer.
+# G
+make an attempt|cố gắng thử|He made an *attempt* to fix the radio.
+on average|trung bình|On *average*, I check my phone fifty times a day.
+at the beginning of|vào đầu|At the *beginning* of the century, few people had cars.
+at the bottom of|dưới đáy|They found the ship at the *bottom* of the ocean.
+come to the conclusion|đi đến kết luận|We came to the *conclusion* that the test had failed.
+carry out an experiment|tiến hành thí nghiệm|They're carrying out an *experiment* on plants.
+as a matter of fact|thật ra|As a matter of *fact*, I do know how it works.
+with the introduction of|khi ra đời|With the *introduction* of robots, many jobs changed.
+make a phone call|gọi điện|I need to make a phone *call*.
+take a photo of|chụp ảnh|Could you take a *photo* of us, please?
+do research into|nghiên cứu về|She's doing *research* into heart disease.
+# W
+consider sb for|cân nhắc ai cho|They're considering her *for* the prize.
+discuss sth with|thảo luận với|Discuss your idea *with* your partner.
+explain sth to|giải thích cho|Can you explain this *to* me?
+known as|được biết đến là|This plant is known *as* the spider plant.
+look for|tìm kiếm|They're looking *for* a new source of energy.
+look forward to|mong chờ|I'm looking forward *to* trying your invention.
+a result of|kết quả của|The crash was a result *of* human error.
+result in|dẫn đến|The experiment resulted *in* an explosion.
+result from|bắt nguồn từ|Many problems result *from* a lack of planning.
+wonder about|băn khoăn về|I often wonder *about* life on other planets.
+# F
+appear|appearance, apparently|The machine's *appearance* is old-fashioned, but it works.
+build|builder, building|This is the tallest *building* in the city.
+discover|discovery|The *discovery* of penicillin saved millions of lives.
+explain|explanation|There must be a simple *explanation*.
+important|unimportant, importance, importantly|We all know the *importance* of clean water.
+introduce|introduction, introductory|Read the *introduction* before you start chapter one.
+invent|inventor, invention|The wheel was a great *invention*.//Edison was a famous *inventor*.
+observe|observer, observation|The patient was kept in hospital for *observation*.
+possible|impossible, possibility, possibly|It's *impossible* to travel faster than light.//There's a *possibility* of rain tomorrow.
+psychology|psychologist, psychological|The *psychologist* asked him about his dreams.
+research|researcher|A *researcher* at the university made the discovery.
+revolution|revolutionary|The Internet was a *revolutionary* idea.
+science|scientist, scientific, unscientific|There's no *scientific* proof that ghosts exist.
+technology|technological, technical, technician, technique|A *technician* came to repair the network.
+wood|wooden|We sat on a *wooden* bench.
+## V2-04
+# C
+deny: phủ nhận / refuse: từ chối|The minister continues to *deny* that he lied.//If they offer you money for the story, *refuse*.
+agree: đồng ý / accept: chấp nhận, nhận|I'm happy to *accept* your invitation.
+headline: tít báo / heading: tiêu đề mục|The *headline* on the front page said "WAR ENDS".
+feature: bài chuyên đề / article: bài báo|I read an *article* in the newspaper about sharks.
+talk show: chương trình trò chuyện / quiz show: đố kiến thức / game show: trò chơi có thưởng|On this *talk show*, famous guests chat about their lives.
+announcer: phát thanh viên thông báo / commentator: bình luận viên|The football *commentator* got very excited when they scored.
+tabloid: báo lá cải khổ nhỏ / broadsheet: báo khổ lớn, nghiêm túc|That *tabloid* is full of gossip about film stars.
+journalist: nhà báo / columnist: người giữ chuyên mục|She's a *columnist*; she writes her opinions every Monday.
+press: báo chí / media: các phương tiện truyền thông|Television, radio and newspapers are all part of the *media*.
+programme: chương trình tivi, radio / program: chương trình máy tính|There's a good *programme* about whales on TV tonight.
+channel: kênh / broadcast: buổi phát sóng|Can we change the *channel*? This is boring.
+bulletin: bản tin ngắn định kỳ / newsflash: tin khẩn|We interrupt this programme to bring you a *newsflash*.
+# P
+bring up|nêu ra|I don't want to *bring up* that subject again.
+come on|bắt đầu phát sóng|What time does the news *come on*?
+come out|được xuất bản|The magazine will *come out* on Thursdays.
+fill in|điền|*Fill in* this form to enter the competition.
+flick through|lật nhanh|I like to *flick through* magazines at the hairdresser's.
+go into|đi sâu vào chi tiết|I'd rather not *go into* the details now.
+hand out|phát|Could you *hand out* these newspapers?
+look up|tra|*Look up* the word online if you don't know it.
+make out|giả vờ; nhận ra|The writing was so small that I couldn't *make* it *out*.
+make up|bịa ra|Journalists shouldn't *make up* stories.
+put forward|đề xuất|I'd like to *put forward* a suggestion.
+see through|nhìn thấu|She could *see through* his lies immediately.
+stand out|nổi bật|A red headline will make the page *stand out*.
+turn over|lật trang|*Turn over* to page six for the sports news.
+# G
+out of control|mất kiểm soát|The photographers were out of *control*.
+give a description of|mô tả|Can you give a *description* of the man?
+make a difference|tạo khác biệt|One article can make a big *difference*.
+take for granted|coi là đương nhiên|We take the Internet for *granted*.
+have an influence on|có ảnh hưởng đến|TV has a strong *influence* on children.
+surf the Internet|lướt mạng|He spends hours surfing the *Internet*.
+in the news|lên báo|Our school was in the *news* last week.
+take place|diễn ra|Where did the interview take *place*?
+ask a question|đặt câu hỏi|May I ask a *question*?
+in my view|theo tôi|In my *view*, the press has too much power.
+keep watch|canh chừng|Reporters kept *watch* outside her house.
+# W
+according to|theo|According *to* the paper, it will snow.
+comment on|bình luận về|The actor refused to comment *on* the story.
+confuse sth with|nhầm với|People confuse him *with* his brother.
+correspond with|thư từ với|She corresponds *with* a reader in Chile.
+describe sth as|mô tả là|He described the article *as* unfair.
+hear about|nghe nói về|Did you hear *about* the accident?
+hear from|nhận tin từ|I haven't heard *from* her for months.
+inform sb of|báo cho ai về|Please inform us *of* your decision.
+believe in|tin vào|I don't believe *in* horoscopes.
+surprised by|ngạc nhiên vì|We were surprised *by* the news.
+# F
+announce|announcement, unannounced|The president made an *announcement* on live TV.
+communicate|communication, communicative, uncommunicative|The Internet is a fast means of *communication*.
+discuss|discussion|There was a *discussion* about politics on the radio.
+edit|editor, editorial, edited|The *editor* decides which stories to print.
+humour|humorous, humourless|It was a *humorous* article and we laughed a lot.
+inform|information, informed, informative, uninformative|The documentary was extremely *informative*.
+journal|journalist, journalism, journalistic|She studied *journalism* and now works for a newspaper.
+politics|political, politically, politician|The *politician* refused to answer.
+power|powerful, powerfully, powerless, empower|The media are very *powerful* today.
+ridicule|ridiculous, ridiculously|What a *ridiculous* headline!
+second|secondly, secondary|Firstly, it's expensive. *Secondly*, it's boring.
+write|writer, writing, written, unwritten|He's a well-known *writer* of crime stories.
+## V2-05
+# C
+relationship: mối quan hệ giữa người với người / connection: sự liên hệ|She has a close *relationship* with her grandmother.
+blame: đổ lỗi / fault: lỗi|It wasn't my *fault* that we were late.
+old: cũ, già / ancient: cổ đại|The *ancient* Egyptians built the pyramids.
+crowd: đám đông / audience: khán giả trong rạp|The *audience* clapped when the play ended.
+enjoy: thích thú / please: làm hài lòng|It's impossible to *please* everyone.
+support: nuôi, ủng hộ / assist: hỗ trợ|He works two jobs to *support* his family.
+kind: tốt bụng / polite: lịch sự|It's *polite* to shake hands when you meet someone.
+sympathetic: thông cảm / likeable: dễ mến|When my dog died, my friends were very *sympathetic*.
+nervous: hồi hộp / bad-tempered: hay cáu|I always feel *nervous* before I speak in public.
+sensitive: nhạy cảm / sensible: khôn ngoan, hợp lý|Don't criticise him. He's very *sensitive*.//It would be *sensible* to call before you visit.
+company: sự bầu bạn / group: nhóm|I enjoy her *company*; she's good fun to be with.
+popular: được yêu mến / famous: nổi tiếng|She's very *popular* at school; everybody likes her.
+typical: điển hình / usual: thường lệ / ordinary: bình thường|I'll meet you at the *usual* time.//It's *typical* of him to forget my birthday.
+close: thân thiết / near: gần|We're a *close* family and talk every day.
+unknown: không ai biết / infamous: khét tiếng|Jack the Ripper was an *infamous* murderer.
+# P
+ask after|hỏi thăm|Grandma always *asks after* you when I see her.
+bring up|nuôi dạy|They tried to *bring up* their children to be honest.
+fall for|phải lòng; mắc lừa|He didn't expect to *fall for* his best friend.
+fall out (with)|cãi nhau|I don't want to *fall out* with you over money.
+get on (with)|hoà hợp|Do you *get on* with your mother-in-law?
+grow up|lớn lên|Children *grow up* so fast these days.
+look down on|coi thường|You shouldn't *look down on* people with less money.
+look up to|ngưỡng mộ|Many young people *look up to* sports stars.
+make up|làm lành|They argue a lot, but they always *make up*.
+pass away|qua đời|I was sorry to hear your uncle had *passed away*.
+pick on|bắt nạt|Why do the older boys *pick on* him?
+put down|hạ thấp|He likes to *put* people *down* in front of others.
+settle down|ổn định cuộc sống|She wants to *settle down* and have a family.
+stand up for|bênh vực|You must *stand up for* your friends.
+# G
+show approval of|tỏ ý tán thành|She smiled to show her *approval* of the plan.
+have an argument|cãi nhau|We had an *argument* about politics.
+take care of|chăm sóc|Who takes *care* of the baby?
+have the courage to do|có can đảm làm|I didn't have the *courage* to tell him.
+in disguise|cải trang|The actor went out in *disguise*.
+have a dream about|mơ về|I had a strange *dream* about you.
+start a family|sinh con|They want to buy a house and start a *family*.
+do sb a favour|giúp ai|Could you do me a *favour*?
+make friends with|kết bạn với|He made *friends* with a boy from Peru.
+fall in love with|phải lòng|She fell in *love* with a musician.
+in a good mood|vui vẻ|Dad's in a good *mood* today.
+it's a pity that|tiếc là|It's a *pity* that you can't come.
+keep a promise|giữ lời hứa|He always keeps his *promise*.
+# W
+agree with|đồng ý với (ai)|I don't agree *with* you.
+agree to|chấp thuận (đề nghị)|They agreed *to* our proposal.
+approve of|tán thành|Her father didn't approve *of* her boyfriend.
+attack sb for|công kích ai vì|He was attacked *for* his views.
+ban sb from|cấm ai|He was banned *from* the club.
+convince sb of|làm ai tin|She convinced me *of* her honesty.
+force sb into|ép ai vào|Don't let them force you *into* anything.
+independent of|độc lập với|He wants to be independent *of* his parents.
+object to|phản đối|I object *to* being treated like a child.
+rely on|tin cậy|You can rely *on* your best friends.
+# F
+able|unable, ability, inability, disabled, disability|He has the *ability* to get on with everyone.//The building has a lift for *disabled* people.
+achieve|achievement|Winning the prize was a great *achievement*.
+argue|argument, argumentative|They had an *argument* and stopped speaking.
+care|careful, careless, caring, uncaring|She's a warm, *caring* person who helps everyone.
+correspond|correspondence|All *correspondence* should be sent to this address.
+friend|friendship, friendly, unfriendly|Their *friendship* has lasted for forty years.
+happy|unhappy, happiness, unhappiness, happily|They lived *happily* ever after.
+jealous|jealousy, jealously|*Jealousy* destroyed their relationship.
+kind|unkind, kindness, kindly|Thank you for your *kindness*.//It was *unkind* to laugh at him.
+marry|marriage, married, unmarried|Their *marriage* lasted fifty years.
+nerve|nervous, nervously, nervousness|He laughed *nervously* and looked away.
+obey|disobey, obedient, disobedient, obedience|Soldiers must not *disobey* orders.
+person|personal, impersonal, personality|She has a lovely *personality*.
+polite|impolite, politely, politeness|It's *impolite* to stare at people.
+relate|relative, relation, relationship|Most of my *relatives* live abroad.
+willing|unwilling, willingness, willingly|He was *unwilling* to help, so we asked someone else.
+## V2-06
+# C
+proof: bằng chứng xác thực, chứng cứ chắc chắn / evidence: chứng cứ, dấu vết|The police found some *evidence* at the scene of the crime.
+suspect: nghi ngờ / arrest: bắt giữ / charge: buộc tội chính thức|The officers had to *arrest* him and take him to the station.//I *suspect* that he's lying, but I can't be sure.
+suspect: nghi phạm / accused: bị cáo|The *accused* stood up in court and listened to the judge.
+decision: quyết định / verdict: phán quyết của bồi thẩm đoàn|The jury returned a *verdict* of not guilty.
+commit: phạm tội / break: vi phạm luật|If you *break* the law, you will be punished.//Why did he *commit* such a terrible crime?
+rule: quy tắc / law: luật / justice: công lý / right: quyền|Everybody has the *right* to a fair trial.//The family of the victim only want *justice*.
+judge: thẩm phán / jury: bồi thẩm đoàn|There are twelve people on the *jury*.
+prosecute: truy tố / persecute: đàn áp, ngược đãi|Shops will *prosecute* anyone who steals.
+capital punishment: án tử hình / corporal punishment: hình phạt đánh đòn|Many countries have ended *capital punishment* and no longer execute criminals.
+robber: kẻ cướp / burglar: kẻ trộm đột nhập nhà / thief: kẻ trộm|The *burglar* got into the house through the bathroom window.
+vandal: kẻ phá hoại tài sản / hooligan: côn đồ gây rối|A *vandal* has broken all the windows of the phone box.
+sentence: tuyên án / imprison: bỏ tù|The judge will *sentence* him to five years in prison.
+innocent: vô tội / guilty: có tội|He's *innocent*; he wasn't even in the country.
+witness: nhân chứng / bystander: người đứng gần đó|The *witness* told the court what she had seen.
+lawyer: luật sư / solicitor: cố vấn pháp lý (Anh)|The *solicitor* prepared the papers for the sale of our house.
+# P
+back down|nhượng bộ|Neither side wanted to *back down*, so the argument continued.
+break out|vượt ngục|Three prisoners tried to *break out* last night.
+bring in|ban hành|The government plans to *bring in* a new law.
+chase after|đuổi theo|I saw a policeman *chase after* a thief.
+come forward|ra trình báo|The police asked witnesses to *come forward*.
+get away with|thoát tội|He won't *get away with* this crime.
+go off|phát nổ; kêu (chuông)|The bomb could *go off* at any moment.
+hand in|giao nộp|If you find a wallet, *hand* it *in* to the police.
+hold up|cướp có vũ khí|Two men tried to *hold up* the bank with guns.
+let off|tha, phạt nhẹ|It was his first offence, so the judge decided to *let* him *off*.
+look into|điều tra|Detectives are going to *look into* the case.
+make off|tẩu thoát|The thieves managed to *make off* with the paintings.
+take down|ghi lại|The officer had to *take down* my name and address.
+take in|lừa gạt|Don't let his smile *take* you *in*.
+# G
+take into account|xem xét, tính đến|The judge took his age into *account*.
+take advantage of|lợi dụng|The thief took *advantage* of the open window.
+be to blame|có lỗi|Who is to *blame* for the accident?
+cause damage to|gây thiệt hại|The vandals caused a lot of *damage* to the school.
+at fault|có lỗi|The lorry driver was at *fault*.
+have no intention of doing|không định làm|I have no *intention* of going to prison.
+by mistake|do nhầm lẫn|He was arrested by *mistake*.
+in order to do|để làm gì|He lied in *order* to protect his son.
+give permission to do|cho phép|They didn't have *permission* to enter.
+on purpose|cố ý|She didn't break it on *purpose*.
+find a solution to|tìm giải pháp|We must find a *solution* to street crime.
+go wrong|trục trặc|The plan went *wrong* and they were caught.
+# W
+accuse sb of|buộc tội ai|He was accused *of* murder.
+arrest sb for|bắt ai vì|She was arrested *for* dangerous driving.
+charge sb with|buộc tội chính thức|They charged him *with* robbery.
+forgive sb for|tha thứ vì|Can you forgive me *for* lying?
+catch a glimpse of|thoáng thấy|I caught a glimpse *of* the robber's face.
+guilty of|có tội|She was found guilty *of* fraud.
+respect for|tôn trọng|He has no respect *for* the law.
+threaten sb with|đe doạ bằng|He threatened the guard *with* a knife.
+a reason for|lý do của|What was the reason *for* his crime?
+account for|giải thích cho|How do you account *for* the missing money?
+# F
+accuse|accused, accusation|She denied the *accusation*.
+addict|addicted, addictive, addiction|Drug *addiction* often leads to crime.
+convict|convicted, conviction|He has a previous *conviction* for theft.
+crime|criminal|The police caught the *criminal* at the airport.
+evident|evidence, evidently|There isn't enough *evidence* to arrest him.
+forge|forgery, forger|The painting was a *forgery*, not a real Picasso.
+honest|dishonest, honesty, dishonesty, honestly|It's *dishonest* to copy someone else's work.
+investigate|investigation, investigator, investigative|The *investigation* lasted six months.
+law|lawyer, lawful, unlawful|You should speak to your *lawyer* before you sign.
+murder|murderer|The *murderer* was caught after ten years.
+offence|offensive, offend, offender|Many people found his racist joke *offensive*.//Young *offenders* are sent to a special prison.
+prison|prisoner, imprison, imprisonment|He was sentenced to life *imprisonment*.
+prove|proof, proven, unproven, disprove|Do you have any *proof* that he was there?
+rob|robbery, robber|There's been another bank *robbery*.
+secure|insecure, security|The airport has increased *security*.
+theft|thief|The *thief* ran off with her handbag.
+## V2-07
+# C
+prescription: đơn thuốc / recipe: công thức nấu ăn|The doctor gave me a *prescription* for some antibiotics.
+operation: ca mổ / surgery: phẫu thuật; phòng khám|She had an *operation* on her knee.
+sore: đau rát / hurt: đau, làm đau / pain: cơn đau|I've got a *sore* throat and I can't speak.//I woke up with a terrible *pain* in my back.
+illness: tình trạng ốm / disease: bệnh cụ thể|Malaria is a dangerous *disease* carried by mosquitoes.
+injured: bị thương (người) / damaged: hư hỏng (vật)|Two people were badly *injured* in the crash.
+thin: gầy / slim: thon thả|She's beautifully *slim* because she eats well and exercises.
+remedy: cách chữa dân gian / cure: thuốc chữa khỏi / therapy: liệu pháp|Honey and lemon is a traditional *remedy* for a cough.//After two years of *therapy*, he could walk again.
+effect: tác động / result: kết quả|Smoking has a bad *effect* on your lungs.//I'm waiting for the *result* of my blood test.
+healthy: khoẻ mạnh, lành mạnh / fit: có thể lực tốt|He runs marathons, so he's very *fit*.
+examine: khám / investigate: điều tra|The doctor needs to *examine* your ear.
+infection: nhiễm trùng / pollution: ô nhiễm|Clean the cut or you'll get an *infection*.
+plaster: băng cá nhân / bandage: băng gạc quấn|It's only a small cut. Put a *plaster* on it.
+ward: khoa, phòng bệnh / clinic: phòng khám|She's in the children's *ward* of the hospital.
+dose: liều lượng / fix: cách giải quyết tạm|Never take more than the recommended *dose* of medicine.
+fever: sốt / rash: phát ban|He has a high *fever* of 39 degrees.//Strawberries give me a red *rash* on my arms.
+# P
+break out|bùng phát|Flu often *breaks out* in winter.
+bring on|gây ra (bệnh)|Stress can *bring on* a headache.
+come down with|mắc (bệnh nhẹ)|I think I'm going to *come down with* a cold.
+come round|tỉnh lại|She fainted, but she started to *come round* after a minute.
+cut down (on)|cắt giảm|You should *cut down* on fried food.
+feel up to|đủ sức làm|I don't *feel up to* going to work today.
+get over|khỏi bệnh|It took me ages to *get over* that virus.
+give up|bỏ|The doctor told him to *give up* smoking.
+look after|chăm sóc|Nurses *look after* patients day and night.
+pass out|ngất|It was so hot that I thought I would *pass out*.
+pull through|qua khỏi|He was very ill, but the doctors say he'll *pull through*.
+put down|an tử (vật nuôi)|The vet had to *put* the old dog *down*.
+put on|tăng (cân)|I always *put on* weight at Tet.
+wear off|hết tác dụng|The pain will come back when the medicine *wears off*.
+# G
+alternative medicine|y học thay thế|She prefers *alternative* medicine, such as herbal tea.
+make an appointment|đặt lịch hẹn|I'd like to make an *appointment* with the dentist.
+have a bath|tắm bồn|Have a hot *bath* and go to bed.
+out of danger|qua cơn nguy hiểm|The patient is now out of *danger*.
+take exercise|tập thể dục|You should take more *exercise*.
+keep fit|giữ dáng|I cycle to work to keep *fit*.
+do sb good|có lợi cho ai|A week by the sea will do you *good*.
+in good health|khoẻ mạnh|My grandparents are both in good *health*.
+give sb an injection|tiêm cho ai|The nurse gave me an *injection*.
+take medicine|uống thuốc|Don't forget to take your *medicine*.
+get into shape|lấy lại vóc dáng|I need to get into *shape* before the summer.
+# W
+addicted to|nghiện|He's addicted *to* painkillers.
+benefit from|hưởng lợi từ|You would benefit *from* more sleep.
+complain of|than đau|She complained *of* a pain in her chest.
+cope with|đối phó với|How do you cope *with* stress?
+inject sth into|tiêm vào|The nurse injected the drug *into* his arm.
+lead to|dẫn đến|Too much sugar can lead *to* health problems.
+in need of|cần|These people are in need *of* medical help.
+operate on|mổ cho|The surgeon operated *on* him for five hours.
+suffer from|mắc bệnh|He suffers *from* asthma.
+worry about|lo lắng về|Don't worry *about* me. I'm fine.
+tired of|chán ngán|I'm tired *of* feeling ill.
+# F
+allergy|allergic|I'm *allergic* to cats.
+aware|unaware, awareness|The campaign wants to raise *awareness* of heart disease.
+benefit|beneficial|Swimming is *beneficial* to your health.
+comfort|discomfort, comfortable, uncomfortable|You may feel some *discomfort* after the operation.
+emphasis|emphasise, emphatic|Doctors *emphasise* the importance of sleep.
+fit|unfit, fitness|He joined a gym to improve his *fitness*.
+ill|illness|She missed school because of *illness*.
+inject|injection|Will the *injection* hurt?
+injure|injury, injuries|A knee *injury* ended his career.
+operate|operation, operator, cooperate, cooperation|The *operation* was a success.
+poison|poisonous, poisoning|Some mushrooms are *poisonous*.//I got food *poisoning* from that fish.
+recover|recovery|We wish you a quick *recovery*.
+strong|strength, strengthen, strongly|This exercise will *strengthen* your back.//He didn't have the *strength* to stand up.
+surgery|surgeon, surgical|The *surgeon* washed her hands before the operation.
+treat|treatment|There is now a new *treatment* for this disease.

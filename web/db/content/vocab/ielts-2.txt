@@ -1,0 +1,222 @@
+# Tiếp theo ielts-1.txt, cùng định dạng.
+## ielts-toi-pham|Tội phạm và pháp luật|Crime and law|ielts|B2
+arrest|v|əˈrest|B1|bắt giữ|Police arrested two men near the station.|Cảnh sát bắt hai người đàn ông gần nhà ga.|arrest a suspect; under arrest|detain|
+commit a crime|phr|kəˌmɪt ə ˈkraɪm|B2|phạm tội|Most people who commit a crime regret it later.|Phần lớn người phạm tội về sau đều hối hận.|commit a serious crime; commit murder|break the law|criminal (n, adj)
+community service|n|kəˌmjuːnəti ˈsɜːvɪs|B2|lao động công ích|The judge gave him fifty hours of community service.|Thẩm phán phạt anh ta năm mươi giờ lao động công ích.|do community service; sentence sb to community service||
+deterrent|n|dɪˈterənt|C1|biện pháp răn đe|Street cameras act as a deterrent to thieves.|Máy quay trên phố có tác dụng răn đe kẻ trộm.|act as a deterrent; an effective deterrent|discouragement|deter (v)
+enforce|v|ɪnˈfɔːs|C1|thực thi, cưỡng chế|The police must enforce the law fairly.|Cảnh sát phải thực thi pháp luật công bằng.|enforce the law; strictly enforce|implement|enforcement (n)
+evidence|n|ˈevɪdəns|B2|bằng chứng|There was not enough evidence to charge him.|Không đủ bằng chứng để buộc tội anh ta.|strong evidence; gather evidence|proof|evident (adj)
+fine|n|faɪn|B1|tiền phạt|She paid a fine for parking on the pavement.|Cô ấy nộp phạt vì đỗ xe trên vỉa hè.|pay a fine; a heavy fine|penalty|
+guilty|adj|ˈɡɪlti|B2|có tội|The court found him guilty of theft.|Toà tuyên anh ta phạm tội trộm cắp.|find sb guilty; feel guilty|responsible|guilt (n)
+illegal|adj|ɪˈliːɡl|B1|bất hợp pháp|It is illegal to drive without a seat belt.|Lái xe không thắt dây an toàn là phạm luật.|an illegal activity; highly illegal|against the law|legal (adj); illegally (adv)
+imprisonment|n|ɪmˈprɪznmənt|C1|sự bỏ tù, án tù|He faces up to ten years' imprisonment.|Anh ta đối mặt với án tù tới mười năm.|life imprisonment; face imprisonment|jail time|imprison (v); prisoner (n)
+offender|n|əˈfendə|C1|người phạm tội|Young offenders need education, not only punishment.|Người phạm tội trẻ tuổi cần được giáo dục chứ không chỉ bị phạt.|a young offender; a repeat offender|criminal|offence (n); offend (v)
+punishment|n|ˈpʌnɪʃmənt|B2|hình phạt|The punishment should fit the crime.|Hình phạt phải tương xứng với tội.|a harsh punishment; capital punishment|penalty|punish (v)
+rehabilitation|n|ˌriːəˌbɪlɪˈteɪʃn|C1|sự cải tạo, phục hồi|Prisons should focus on rehabilitation.|Nhà tù nên tập trung vào việc cải tạo.|a rehabilitation programme; drug rehabilitation|recovery|rehabilitate (v)
+theft|n|θeft|B2|tội trộm cắp|Bicycle theft is common around the campus.|Nạn trộm xe đạp rất phổ biến quanh khuôn viên trường.|identity theft; report a theft|stealing|thief (n)
+victim|n|ˈvɪktɪm|B2|nạn nhân|The charity supports victims of crime.|Tổ chức từ thiện hỗ trợ nạn nhân của tội phạm.|a victim of crime; fall victim to||
+witness|n|ˈwɪtnəs|B2|nhân chứng|A witness described the car to the police.|Một nhân chứng đã mô tả chiếc xe cho cảnh sát.|an eyewitness; witness an accident|observer|
+## ielts-kinh-te|Kinh tế và mua sắm|Money and consumerism|ielts|B2
+afford|v|əˈfɔːd|B1|có đủ tiền để|We cannot afford a new car this year.|Năm nay chúng tôi không đủ tiền mua xe mới.|can afford to do; barely afford||affordable (adj)
+bargain|n|ˈbɑːɡən|B1|món hời|These shoes were a real bargain.|Đôi giày này đúng là món hời.|find a bargain; bargain hunting|good deal|
+boost|v|buːst|B2|thúc đẩy|Tourism boosts the local economy.|Du lịch thúc đẩy kinh tế địa phương.|boost the economy; boost sales|increase; strengthen|
+budget|n|ˈbʌdʒɪt|B1|ngân sách|They planned the trip on a small budget.|Họ lên kế hoạch cho chuyến đi với ngân sách nhỏ.|on a tight budget; the national budget|financial plan|
+consumer|n|kənˈsjuːmə|B2|người tiêu dùng|Consumers want clear information about prices.|Người tiêu dùng muốn thông tin rõ ràng về giá.|consumer goods; consumer demand|buyer|consume (v); consumption (n)
+debt|n|det|B2|khoản nợ|Many students leave university in debt.|Nhiều sinh viên ra trường với khoản nợ.|get into debt; pay off a debt|money owed|
+disposable income|n|dɪˌspəʊzəbl ˈɪnkʌm|C1|thu nhập khả dụng|Young workers have little disposable income.|Người lao động trẻ có ít thu nhập khả dụng.|a high disposable income; spend disposable income|spending money|
+economic growth|n|ˌiːkənɒmɪk ˈɡrəʊθ|B2|tăng trưởng kinh tế|New roads can bring economic growth to poor areas.|Đường mới có thể mang lại tăng trưởng kinh tế cho vùng nghèo.|rapid economic growth; promote economic growth||economy (n); economist (n)
+expense|n|ɪkˈspens|B2|chi phí|Rent is my biggest monthly expense.|Tiền thuê nhà là khoản chi hằng tháng lớn nhất của tôi.|living expenses; at the expense of|cost|expensive (adj)
+impulse buying|n|ˈɪmpʌls baɪɪŋ|C1|mua sắm bốc đồng|Online sales encourage impulse buying.|Các đợt giảm giá trên mạng khuyến khích mua sắm bốc đồng.|avoid impulse buying; encourage impulse buying|unplanned shopping|impulsive (adj)
+inflation|n|ɪnˈfleɪʃn|C1|lạm phát|Inflation has pushed up the price of food.|Lạm phát đã đẩy giá thực phẩm lên.|high inflation; control inflation|rising prices|inflate (v)
+invest|v|ɪnˈvest|B2|đầu tư|The government should invest more in schools.|Chính phủ nên đầu tư nhiều hơn vào trường học.|invest in education; invest money|put money into|investment (n); investor (n)
+luxury|n|ˈlʌkʃəri|B2|sự xa xỉ|Eating out is a luxury for many families.|Ăn ngoài là thứ xa xỉ với nhiều gia đình.|luxury goods; live in luxury||luxurious (adj)
+profit|n|ˈprɒfɪt|B2|lợi nhuận|The café made a profit in its first year.|Quán cà phê có lãi ngay năm đầu.|make a profit; profit margin|earnings|profitable (adj)
+tax|n|tæks|B1|thuế|A tax on sugar could improve public health.|Đánh thuế đường có thể cải thiện sức khoẻ cộng đồng.|raise taxes; pay tax||taxation (n); taxpayer (n)
+wealthy|adj|ˈwelθi|B2|giàu có|Wealthy countries should help poorer ones.|Các nước giàu nên giúp các nước nghèo hơn.|a wealthy family; wealthy nations|rich; affluent|wealth (n)
+## ielts-toan-cau-hoa|Toàn cầu hoá và văn hoá|Globalisation and culture|ielts|B2
+ancestor|n|ˈænsestə|B2|tổ tiên|Vietnamese families honour their ancestors at Tet.|Gia đình Việt Nam tưởng nhớ tổ tiên vào dịp Tết.|a common ancestor; worship ancestors|forefather|ancestral (adj)
+cuisine|n|kwɪˈziːn|B2|ẩm thực|Vietnamese cuisine is famous for its fresh herbs.|Ẩm thực Việt Nam nổi tiếng với rau thơm tươi.|local cuisine; traditional cuisine|cooking|
+cultural exchange|n|ˌkʌltʃərəl ɪksˈtʃeɪndʒ|B2|giao lưu văn hoá|The programme promotes cultural exchange between students.|Chương trình thúc đẩy giao lưu văn hoá giữa sinh viên.|promote cultural exchange; a cultural exchange programme||
+culture shock|n|ˈkʌltʃə ʃɒk|B2|sốc văn hoá|He suffered from culture shock in his first month abroad.|Anh ấy bị sốc văn hoá trong tháng đầu ở nước ngoài.|experience culture shock; get over culture shock||
+custom|n|ˈkʌstəm|B2|phong tục|It is a local custom to remove your shoes indoors.|Cởi giày khi vào nhà là phong tục ở đây.|a local custom; follow a custom|tradition|customary (adj)
+dialect|n|ˈdaɪəlekt|C1|phương ngữ|My grandparents speak a northern dialect.|Ông bà tôi nói phương ngữ miền Bắc.|a regional dialect; speak a dialect|regional speech|
+globalisation|n|ˌɡləʊbəlaɪˈzeɪʃn|B2|toàn cầu hoá|Globalisation has made foreign goods easy to buy.|Toàn cầu hoá khiến hàng nước ngoài dễ mua.|the effects of globalisation; economic globalisation||global (adj); globally (adv)
+heritage|n|ˈherɪtɪdʒ|B2|di sản|Hoi An is a World Heritage site.|Hội An là di sản thế giới.|cultural heritage; preserve our heritage|legacy|inherit (v)
+identity|n|aɪˈdentəti|B2|bản sắc; danh tính|Language is an important part of our identity.|Ngôn ngữ là phần quan trọng trong bản sắc của ta.|national identity; cultural identity||identify (v)
+indigenous|adj|ɪnˈdɪdʒənəs|C1|bản địa|Indigenous people know the forest well.|Người bản địa hiểu rõ khu rừng.|indigenous people; indigenous culture|native|
+international trade|n|ˌɪntənæʃnəl ˈtreɪd|B2|thương mại quốc tế|International trade creates jobs in port cities.|Thương mại quốc tế tạo việc làm ở các thành phố cảng.|promote international trade; barriers to international trade|global trade|trader (n)
+minority|n|maɪˈnɒrəti|B2|thiểu số|Only a minority of young people speak the language.|Chỉ một số ít người trẻ nói ngôn ngữ này.|an ethnic minority; a small minority||minor (adj)
+multicultural|adj|ˌmʌltiˈkʌltʃərəl|B2|đa văn hoá|Singapore is a multicultural society.|Singapore là một xã hội đa văn hoá.|a multicultural society; a multicultural city|culturally diverse|multiculturalism (n)
+preserve|v|prɪˈzɜːv|B2|gìn giữ, bảo tồn|Museums help to preserve traditional crafts.|Bảo tàng giúp gìn giữ nghề thủ công truyền thống.|preserve traditions; preserve a building|maintain; protect|preservation (n)
+tradition|n|trəˈdɪʃn|B1|truyền thống|Making square cakes together is a family tradition.|Cùng nhau gói bánh chưng là truyền thống gia đình.|a long tradition; keep a tradition alive|custom|traditional (adj)
+widespread|adj|ˈwaɪdspred|B2|lan rộng, phổ biến|English is in widespread use around the world.|Tiếng Anh được dùng phổ biến khắp thế giới.|widespread use; become widespread|common|
+## ielts-khoa-hoc|Khoa học và không gian|Science and space|ielts|C1
+astronaut|n|ˈæstrənɔːt|B2|phi hành gia|Astronauts train for years before their first flight.|Phi hành gia luyện tập nhiều năm trước chuyến bay đầu tiên.|train astronauts; a female astronaut|space traveller|
+conduct|v|kənˈdʌkt|B2|tiến hành|Researchers conducted a survey of 500 patients.|Các nhà nghiên cứu tiến hành khảo sát 500 bệnh nhân.|conduct research; conduct an experiment|carry out|
+discovery|n|dɪˈskʌvəri|B1|sự khám phá|The discovery of penicillin saved millions of lives.|Việc khám phá ra penicillin đã cứu hàng triệu người.|make a discovery; a scientific discovery|finding|discover (v)
+ethical|adj|ˈeθɪkl|C1|thuộc đạo đức|Animal testing raises ethical questions.|Thử nghiệm trên động vật làm nảy sinh các vấn đề đạo đức.|ethical concerns; ethical issues|moral|ethics (n); unethical (adj)
+experiment|n|ɪkˈsperɪmənt|B1|thí nghiệm|The experiment failed because the room was too warm.|Thí nghiệm thất bại vì căn phòng quá nóng.|carry out an experiment; a scientific experiment|test|experimental (adj)
+funding|n|ˈfʌndɪŋ|B2|nguồn tài trợ|The project stopped when the funding ran out.|Dự án dừng lại khi hết nguồn tài trợ.|government funding; cut funding|financial support|fund (n, v)
+genetic|adj|dʒəˈnetɪk|C1|thuộc về gen, di truyền|Some illnesses have a genetic cause.|Một số bệnh có nguyên nhân di truyền.|genetic engineering; genetic disorder|inherited|gene (n); genetics (n)
+gravity|n|ˈɡrævəti|B2|trọng lực|There is very little gravity on the moon.|Trên mặt trăng trọng lực rất nhỏ.|the force of gravity; zero gravity||
+hypothesis|n|haɪˈpɒθəsɪs|C1|giả thuyết|The results support our hypothesis.|Kết quả ủng hộ giả thuyết của chúng tôi.|test a hypothesis; support a hypothesis|theory|hypothetical (adj)
+invention|n|ɪnˈvenʃn|B1|phát minh|The washing machine is a wonderful invention.|Máy giặt là một phát minh tuyệt vời.|a brilliant invention; the invention of|creation|invent (v); inventor (n)
+laboratory|n|ləˈbɒrətri|B2|phòng thí nghiệm|The samples were sent to a laboratory.|Các mẫu được gửi tới phòng thí nghiệm.|a research laboratory; laboratory tests|lab|
+observe|v|əbˈzɜːv|B2|quan sát|Scientists observed the birds for three months.|Các nhà khoa học quan sát đàn chim suốt ba tháng.|observe behaviour; closely observe|watch|observation (n); observer (n)
+orbit|n|ˈɔːbɪt|C1|quỹ đạo|The satellite is in orbit around the Earth.|Vệ tinh đang ở trên quỹ đạo quanh Trái Đất.|in orbit; launch into orbit|path|orbital (adj)
+satellite|n|ˈsætəlaɪt|B2|vệ tinh|Satellites help us to predict storms.|Vệ tinh giúp ta dự báo bão.|launch a satellite; satellite images||
+space exploration|n|ˌspeɪs ekspləˈreɪʃn|C1|thám hiểm không gian|Space exploration costs billions of dollars.|Thám hiểm không gian tốn hàng tỷ đô la.|invest in space exploration; the future of space exploration||explore (v); explorer (n)
+vaccine|n|ˈvæksiːn|B2|vắc-xin|The vaccine protects children from measles.|Vắc-xin bảo vệ trẻ khỏi bệnh sởi.|develop a vaccine; a flu vaccine|jab|vaccinate (v); vaccination (n)
+## ielts-am-thuc|Ăn uống|Food and diet|ielts|B2
+additive|n|ˈædətɪv|C1|chất phụ gia|This juice contains no artificial additives.|Loại nước ép này không có phụ gia nhân tạo.|food additives; artificial additives|preservative|add (v)
+appetite|n|ˈæpɪtaɪt|B2|sự ngon miệng|Swimming always gives me an appetite.|Đi bơi luôn khiến tôi thấy ngon miệng.|lose your appetite; a healthy appetite|hunger|
+crop|n|krɒp|B2|cây trồng, vụ mùa|Rice is the main crop in this region.|Lúa là cây trồng chính ở vùng này.|grow crops; a poor crop|harvest|
+dairy|adj|ˈdeəri|B2|làm từ sữa|She avoids dairy products because of an allergy.|Cô ấy tránh các sản phẩm từ sữa vì bị dị ứng.|dairy products; dairy farming||
+food waste|n|ˈfuːd weɪst|B2|sự lãng phí thực phẩm|Smaller plates can reduce food waste.|Đĩa nhỏ hơn có thể giảm lãng phí thực phẩm.|cut food waste; household food waste||wasteful (adj)
+genetically modified|adj|dʒəˌnetɪkli ˈmɒdɪfaɪd|C1|biến đổi gen|Some shoppers refuse to buy genetically modified food.|Một số người mua từ chối mua thực phẩm biến đổi gen.|genetically modified crops; genetically modified food|GM|modify (v)
+home-cooked|adj|ˌhəʊm ˈkʊkt|B2|nấu ở nhà|Nothing tastes better than a home-cooked meal.|Không gì ngon bằng bữa cơm nhà.|a home-cooked meal; home-cooked food|homemade|
+ingredient|n|ɪnˈɡriːdiənt|B1|nguyên liệu|Fresh ingredients make all the difference.|Nguyên liệu tươi tạo nên sự khác biệt.|fresh ingredients; the main ingredient|component|
+malnutrition|n|ˌmælnjuˈtrɪʃn|C1|suy dinh dưỡng|Malnutrition affects children's growth.|Suy dinh dưỡng ảnh hưởng tới sự phát triển của trẻ.|suffer from malnutrition; child malnutrition|poor diet|malnourished (adj)
+nutritious|adj|njuˈtrɪʃəs|B2|bổ dưỡng|Beans are cheap and nutritious.|Đậu vừa rẻ vừa bổ.|a nutritious meal; highly nutritious|nourishing|nutrition (n)
+organic|adj|ɔːˈɡænɪk|B2|hữu cơ|Organic vegetables usually cost more.|Rau hữu cơ thường đắt hơn.|organic food; organic farming|chemical-free|organically (adv)
+overeat|v|ˌəʊvərˈiːt|B2|ăn quá nhiều|People tend to overeat when they watch TV.|Người ta có xu hướng ăn quá nhiều khi xem TV.|tend to overeat; overeat at parties||overeating (n)
+portion|n|ˈpɔːʃn|B2|khẩu phần|The portions in this restaurant are huge.|Khẩu phần ở nhà hàng này rất lớn.|a small portion; portion size|serving|
+processed food|n|ˌprəʊsest ˈfuːd|B2|thực phẩm chế biến sẵn|Processed food often contains too much salt.|Thực phẩm chế biến sẵn thường quá nhiều muối.|avoid processed food; highly processed food|ready meals|process (n, v)
+staple food|n|ˌsteɪpl ˈfuːd|C1|lương thực chính|Rice is the staple food in much of Asia.|Gạo là lương thực chính ở phần lớn châu Á.|a staple food of; the main staple food|basic food|
+vegetarian|n|ˌvedʒəˈteəriən|B1|người ăn chay|My sister became a vegetarian two years ago.|Em gái tôi ăn chay từ hai năm trước.|become a vegetarian; a strict vegetarian|non-meat eater|vegetable (n)
+## ielts-nghe-thuat|Nghệ thuật và giải trí|Arts and leisure|ielts|B2
+appreciate|v|əˈpriːʃieɪt|B2|cảm thụ, trân trọng|Museum trips teach children to appreciate art.|Những chuyến thăm bảo tàng dạy trẻ biết cảm thụ nghệ thuật.|appreciate art; greatly appreciate|value|appreciation (n)
+box office|n|ˈbɒks ɒfɪs|C1|phòng vé; doanh thu phòng vé|The film was a huge box office hit.|Bộ phim thắng lớn ở phòng vé.|a box office success; box office sales|ticket office|
+creativity|n|ˌkriːeɪˈtɪvəti|B2|sự sáng tạo|Free play develops children's creativity.|Chơi tự do phát triển óc sáng tạo của trẻ.|encourage creativity; artistic creativity|imagination|create (v); creative (adj)
+exhibition|n|ˌeksɪˈbɪʃn|B1|cuộc triển lãm|The photo exhibition runs until Sunday.|Triển lãm ảnh kéo dài tới Chủ nhật.|hold an exhibition; an art exhibition|display|exhibit (v)
+genre|n|ˈʒɒnrə|C1|thể loại|Crime is my favourite genre of fiction.|Trinh thám là thể loại truyện tôi thích nhất.|a film genre; a popular genre|type; category|
+hobby|n|ˈhɒbi|A2|sở thích|Gardening is a relaxing hobby.|Làm vườn là một thú vui thư giãn.|take up a hobby; a popular hobby|pastime|
+masterpiece|n|ˈmɑːstəpiːs|C1|kiệt tác|This painting is considered a masterpiece.|Bức tranh này được coi là kiệt tác.|an artistic masterpiece; create a masterpiece|great work|master (n, v)
+musical instrument|n|ˌmjuːzɪkl ˈɪnstrəmənt|B1|nhạc cụ|Every child should learn a musical instrument.|Mọi đứa trẻ nên học một nhạc cụ.|play a musical instrument; learn a musical instrument||musician (n)
+performance|n|pəˈfɔːməns|B1|buổi biểu diễn; thành tích|The evening performance was sold out.|Buổi diễn tối đã bán hết vé.|a live performance; improve performance|show|perform (v); performer (n)
+recreation|n|ˌrekriˈeɪʃn|B2|sự giải trí|The park is used for recreation by local families.|Công viên là nơi giải trí của các gia đình quanh đây.|recreation centre; outdoor recreation|leisure|recreational (adj)
+sculpture|n|ˈskʌlptʃə|B2|tác phẩm điêu khắc|A bronze sculpture stands in front of the library.|Một bức tượng đồng đứng trước thư viện.|a stone sculpture; a modern sculpture|statue|sculptor (n)
+self-expression|n|ˌself ɪkˈspreʃn|C1|sự thể hiện bản thân|Dance is a form of self-expression.|Nhảy múa là một cách thể hiện bản thân.|a form of self-expression; encourage self-expression||express (v)
+spectator|n|spekˈteɪtə|B2|khán giả (thể thao)|Thousands of spectators watched the race.|Hàng nghìn khán giả theo dõi cuộc đua.|a crowd of spectators; a spectator sport|onlooker|
+subsidise|v|ˈsʌbsɪdaɪz|C1|trợ giá, trợ cấp|The government subsidises local theatres.|Chính phủ trợ cấp cho các nhà hát địa phương.|heavily subsidise; subsidise the arts|fund|subsidy (n)
+talented|adj|ˈtæləntɪd|B1|có tài|She is a talented young pianist.|Cô ấy là một nghệ sĩ dương cầm trẻ tài năng.|a talented musician; highly talented|gifted|talent (n)
+unwind|v|ˌʌnˈwaɪnd|C1|thư giãn|I listen to music to unwind after work.|Tôi nghe nhạc để thư giãn sau giờ làm.|unwind after work; a chance to unwind|relax|
+## ielts-the-thao|Thể thao|Sport and exercise|ielts|B2
+athlete|n|ˈæθliːt|B1|vận động viên|Professional athletes train six days a week.|Vận động viên chuyên nghiệp tập sáu ngày một tuần.|a professional athlete; a top athlete|sportsperson|athletic (adj)
+compete|v|kəmˈpiːt|B1|thi đấu, cạnh tranh|Twenty teams will compete for the cup.|Hai mươi đội sẽ tranh cúp.|compete against; compete for a prize|contend|competitor (n); competition (n)
+endurance|n|ɪnˈdjʊərəns|C1|sức bền|Marathon runners need great endurance.|Người chạy marathon cần sức bền tốt.|test of endurance; build endurance|stamina|endure (v)
+extreme sport|n|ɪkˌstriːm ˈspɔːt|B2|thể thao mạo hiểm|Rock climbing is a popular extreme sport.|Leo núi đá là môn thể thao mạo hiểm được ưa chuộng.|do extreme sports; the dangers of extreme sports|adventure sport|extremely (adv)
+facility|n|fəˈsɪləti|B2|cơ sở vật chất|The new school has excellent sports facilities.|Ngôi trường mới có cơ sở thể thao rất tốt.|sports facilities; public facilities|amenity|
+host|v|həʊst|B2|đăng cai|Vietnam hosted the Games in 2022.|Việt Nam đăng cai đại hội năm 2022.|host an event; the host country|hold|
+injury|n|ˈɪndʒəri|B1|chấn thương|A knee injury ended his career.|Chấn thương đầu gối đã chấm dứt sự nghiệp của anh ấy.|a serious injury; suffer an injury|wound|injure (v); injured (adj)
+physical activity|n|ˌfɪzɪkl ækˈtɪvəti|B2|hoạt động thể chất|Children need an hour of physical activity a day.|Trẻ cần một giờ vận động mỗi ngày.|regular physical activity; lack of physical activity|exercise|physically (adv)
+rival|n|ˈraɪvl|B2|đối thủ|The two teams are old rivals.|Hai đội là đối thủ lâu năm.|a main rival; beat a rival|competitor|rivalry (n)
+sponsor|v|ˈspɒnsə|B2|tài trợ|A local bank sponsors our football team.|Một ngân hàng địa phương tài trợ cho đội bóng của chúng tôi.|sponsor a team; a corporate sponsor|support|sponsorship (n)
+stamina|n|ˈstæmɪnə|C1|thể lực, sức bền|Cycling improves your stamina.|Đạp xe giúp cải thiện thể lực.|build up stamina; lack stamina|endurance|
+stay in shape|phr|ˌsteɪ ɪn ˈʃeɪp|B2|giữ dáng, giữ sức khoẻ|I walk to work to stay in shape.|Tôi đi bộ đi làm để giữ sức khoẻ.|exercise to stay in shape; help sb stay in shape|keep fit|
+team spirit|n|ˌtiːm ˈspɪrɪt|B2|tinh thần đồng đội|Group games build team spirit.|Trò chơi tập thể xây dựng tinh thần đồng đội.|build team spirit; a strong team spirit|cooperation|
+tournament|n|ˈtʊənəmənt|B2|giải đấu|She won her first tennis tournament at fourteen.|Cô ấy thắng giải quần vợt đầu tiên năm mười bốn tuổi.|win a tournament; enter a tournament|competition|
+work out|phr|ˌwɜːk ˈaʊt|B1|tập thể hình; tìm ra|He works out at the gym twice a week.|Anh ấy tập ở phòng gym hai lần một tuần.|work out regularly; work out a solution|exercise|workout (n)
+yoga|n|ˈjəʊɡə|B1|yoga|Yoga helps her to sleep better.|Yoga giúp cô ấy ngủ ngon hơn.|do yoga; a yoga class||
+## ielts-con-nguoi|Tính cách và cảm xúc|Personality and feelings|ielts|B2
+ambitious|adj|æmˈbɪʃəs|B2|tham vọng|She is ambitious and wants to run her own company.|Cô ấy có tham vọng và muốn điều hành công ty riêng.|highly ambitious; an ambitious plan|driven|ambition (n)
+anxious|adj|ˈæŋkʃəs|B2|lo lắng|He felt anxious before the interview.|Anh ấy thấy lo lắng trước buổi phỏng vấn.|feel anxious about; deeply anxious|worried; nervous|anxiety (n)
+considerate|adj|kənˈsɪdərət|B2|chu đáo, biết nghĩ cho người khác|It was considerate of you to call first.|Bạn gọi trước như vậy thật chu đáo.|considerate towards others; a considerate neighbour|thoughtful|inconsiderate (adj)
+curious|adj|ˈkjʊəriəs|B1|tò mò|Young children are naturally curious.|Trẻ nhỏ vốn hay tò mò.|curious about; naturally curious|inquisitive|curiosity (n)
+determined|adj|dɪˈtɜːmɪnd|B2|quyết tâm|He is determined to pass the exam.|Anh ấy quyết tâm thi đỗ.|determined to do; a determined effort|resolute|determination (n)
+down-to-earth|adj|ˌdaʊn tu ˈɜːθ|C1|giản dị, thực tế|Although she is famous, she is very down-to-earth.|Dù nổi tiếng, cô ấy vẫn rất giản dị.|a down-to-earth person; down-to-earth advice|practical|
+easy-going|adj|ˌiːzi ˈɡəʊɪŋ|B2|dễ tính|My flatmate is relaxed and easy-going.|Bạn cùng phòng của tôi thoải mái và dễ tính.|an easy-going person; easy-going nature|relaxed|
+empathy|n|ˈempəθi|C1|sự đồng cảm|Reading novels can increase empathy.|Đọc tiểu thuyết có thể tăng sự đồng cảm.|show empathy; have empathy for|understanding|empathise (v)
+grateful|adj|ˈɡreɪtfl|B1|biết ơn|I am grateful for all your help.|Tôi biết ơn mọi sự giúp đỡ của bạn.|grateful for; extremely grateful|thankful|gratitude (n)
+introvert|n|ˈɪntrəvɜːt|C1|người hướng nội|As an introvert, I prefer small groups.|Là người hướng nội, tôi thích nhóm nhỏ hơn.|a natural introvert; a shy introvert||introverted (adj); extrovert (n)
+open-minded|adj|ˌəʊpən ˈmaɪndɪd|B2|cởi mở, phóng khoáng|Travelling makes people more open-minded.|Đi đây đi đó khiến con người cởi mở hơn.|remain open-minded; an open-minded attitude|receptive|
+optimistic|adj|ˌɒptɪˈmɪstɪk|B2|lạc quan|Doctors are optimistic about his recovery.|Các bác sĩ lạc quan về sự hồi phục của anh ấy.|optimistic about; cautiously optimistic|hopeful|optimism (n); pessimistic (adj)
+overwhelmed|adj|ˌəʊvəˈwelmd|C1|choáng ngợp, quá tải|New students often feel overwhelmed.|Sinh viên mới thường cảm thấy choáng ngợp.|feel overwhelmed; overwhelmed by work|swamped|overwhelming (adj)
+patient|adj|ˈpeɪʃnt|B1|kiên nhẫn|You need to be patient with beginners.|Bạn cần kiên nhẫn với người mới học.|be patient with; extremely patient|tolerant|patience (n); impatient (adj)
+self-confidence|n|ˌself ˈkɒnfɪdəns|B2|sự tự tin|Speaking in public built her self-confidence.|Nói trước đám đông giúp cô ấy tự tin hơn.|lack self-confidence; boost self-confidence|assurance|confident (adj)
+stubborn|adj|ˈstʌbən|B2|bướng bỉnh|My uncle is too stubborn to ask for help.|Chú tôi quá bướng nên không chịu nhờ giúp.|a stubborn child; as stubborn as a mule|obstinate|stubbornness (n)
+## ielts-chinh-phu|Chính phủ và chính sách|Government and policy|ielts|C1
+allocate|v|ˈæləkeɪt|C1|phân bổ|The council allocated more money to libraries.|Hội đồng đã phân bổ thêm tiền cho thư viện.|allocate resources; allocate funds|assign|allocation (n)
+authority|n|ɔːˈθɒrəti|B2|chính quyền; quyền hạn|Local authorities closed the beach.|Chính quyền địa phương đã đóng cửa bãi biển.|local authorities; have the authority to|administration|authorise (v)
+ban|v|bæn|B2|cấm|Several cities have banned plastic bags.|Một số thành phố đã cấm túi nhựa.|ban smoking; a complete ban|prohibit|
+campaign|n|kæmˈpeɪn|B2|chiến dịch|The campaign encourages people to walk more.|Chiến dịch khuyến khích mọi người đi bộ nhiều hơn.|launch a campaign; an advertising campaign|drive|campaigner (n)
+citizen|n|ˈsɪtɪzn|B2|công dân|Every citizen has the right to vote.|Mọi công dân đều có quyền bầu cử.|a senior citizen; law-abiding citizens|national|citizenship (n)
+election|n|ɪˈlekʃn|B2|cuộc bầu cử|The election takes place every four years.|Cuộc bầu cử diễn ra bốn năm một lần.|win an election; hold an election|vote|elect (v)
+implement|v|ˈɪmplɪment|C1|thực hiện, triển khai|The plan will be implemented next year.|Kế hoạch sẽ được triển khai năm tới.|implement a policy; fully implement|carry out|implementation (n)
+incentive|n|ɪnˈsentɪv|C1|sự khuyến khích, ưu đãi|Lower taxes are an incentive to buy electric cars.|Thuế thấp hơn là động lực để mua xe điện.|a financial incentive; provide an incentive|motivation|
+initiative|n|ɪˈnɪʃətɪv|C1|sáng kiến|The recycling initiative was started by students.|Sáng kiến tái chế do sinh viên khởi xướng.|launch an initiative; take the initiative|scheme|initiate (v)
+legislation|n|ˌledʒɪsˈleɪʃn|C1|luật pháp|New legislation protects part-time workers.|Luật mới bảo vệ người làm bán thời gian.|introduce legislation; pass legislation|laws|legislate (v)
+policy|n|ˈpɒləsi|B2|chính sách|The school has a strict policy on phones.|Trường có chính sách nghiêm về điện thoại.|government policy; adopt a policy|approach|policymaker (n)
+prohibit|v|prəˈhɪbɪt|B2|nghiêm cấm|The rules prohibit eating in the library.|Nội quy cấm ăn uống trong thư viện.|strictly prohibited; prohibit sb from doing|ban; forbid|prohibition (n)
+public spending|n|ˌpʌblɪk ˈspendɪŋ|C1|chi tiêu công|Cuts in public spending affect hospitals.|Cắt giảm chi tiêu công ảnh hưởng tới bệnh viện.|cut public spending; increase public spending|government expenditure|
+regulation|n|ˌreɡjuˈleɪʃn|B2|quy định|Safety regulations must be followed at all times.|Phải luôn tuân thủ quy định an toàn.|safety regulations; strict regulations|rule|regulate (v)
+tackle|v|ˈtækl|B2|giải quyết|The government must tackle youth unemployment.|Chính phủ phải giải quyết nạn thất nghiệp ở người trẻ.|tackle a problem; tackle climate change|deal with; address|
+welfare|n|ˈwelfeə|C1|phúc lợi|The state is responsible for the welfare of its people.|Nhà nước chịu trách nhiệm về phúc lợi của người dân.|social welfare; animal welfare|well-being|
+## hoc-thuat-xu-huong|Mô tả số liệu và xu hướng (Task 1)|Describing data and trends|academic|B2
+account for|phr|əˈkaʊnt fɔː|B2|chiếm (tỷ lệ)|Cars account for sixty per cent of all journeys.|Ô tô chiếm sáu mươi phần trăm tổng số chuyến đi.|account for a large proportion; account for half|make up; represent|
+approximately|adv|əˈprɒksɪmətli|B2|xấp xỉ|Approximately two thirds of the students passed.|Xấp xỉ hai phần ba sinh viên đã đỗ.|approximately half; approximately equal|roughly; about|approximate (adj)
+decline|v|dɪˈklaɪn|B2|giảm sút|Sales of newspapers have declined since 2005.|Doanh số báo in giảm từ năm 2005.|decline steadily; a sharp decline|decrease; fall|
+dramatically|adv|drəˈmætɪkli|B2|một cách mạnh mẽ|Prices rose dramatically in the first quarter.|Giá tăng mạnh trong quý đầu.|increase dramatically; change dramatically|sharply|dramatic (adj)
+exceed|v|ɪkˈsiːd|C1|vượt quá|Demand exceeded supply for the first time.|Lần đầu tiên cầu vượt cung.|exceed expectations; exceed the limit|go beyond|excess (n); excessive (adj)
+figure|n|ˈfɪɡə|B2|con số, số liệu|The figure for Japan was much lower.|Con số của Nhật Bản thấp hơn nhiều.|the latest figures; official figures|number|
+fluctuate|v|ˈflʌktʃueɪt|C1|dao động|Oil prices fluctuated throughout the year.|Giá dầu dao động suốt cả năm.|fluctuate wildly; fluctuate between|vary|fluctuation (n)
+gradual|adj|ˈɡrædʒuəl|B2|dần dần|There was a gradual increase in temperature.|Nhiệt độ tăng dần.|a gradual increase; a gradual change|steady|gradually (adv)
+overall|adv|ˌəʊvərˈɔːl|B2|nhìn chung|Overall, the number of visitors went up.|Nhìn chung, số khách tham quan tăng lên.|overall trend; overall, it is clear that|in general|
+peak|v|piːk|B2|đạt đỉnh|The number of users peaked at two million in 2019.|Số người dùng đạt đỉnh hai triệu vào năm 2019.|peak at; reach a peak|reach the highest point|
+plateau|v|ˈplætəʊ|C1|chững lại, đi ngang|After 2015 the figure plateaued.|Sau năm 2015, con số chững lại.|reach a plateau; plateau at|level off|
+proportion|n|prəˈpɔːʃn|B2|tỷ lệ|A large proportion of the budget goes to health.|Một tỷ lệ lớn ngân sách dành cho y tế.|a large proportion of; in proportion to|percentage; share|proportional (adj)
+respectively|adv|rɪˈspektɪvli|C1|lần lượt là|Spain and Italy spent 10% and 12% respectively.|Tây Ban Nha và Ý chi lần lượt 10% và 12%.|X and Y respectively|in that order|respective (adj)
+slight|adj|slaɪt|B2|nhẹ, không đáng kể|There was a slight drop in sales in June.|Doanh số giảm nhẹ vào tháng Sáu.|a slight increase; a slight difference|small; marginal|slightly (adv)
+steady|adj|ˈstedi|B2|đều đặn, ổn định|The chart shows steady growth over ten years.|Biểu đồ cho thấy mức tăng đều trong mười năm.|a steady rise; remain steady|constant|steadily (adv)
+whereas|conj|ˌweərˈæz|B2|trong khi đó|Men preferred football, whereas women chose swimming.|Nam giới thích bóng đá, trong khi nữ giới chọn bơi lội.|whereas in 2010; X, whereas Y|while|
+## hoc-thuat-lap-luan|Lập luận và nêu ý kiến (Task 2)|Arguing and giving opinions|academic|C1
+advocate|v|ˈædvəkeɪt|C1|ủng hộ, tán thành|Many doctors advocate a tax on sugary drinks.|Nhiều bác sĩ ủng hộ việc đánh thuế đồ uống có đường.|advocate a policy; strongly advocate|support|advocacy (n)
+argument|n|ˈɑːɡjumənt|B2|lập luận|There is a strong argument for longer holidays.|Có lập luận vững chắc ủng hộ kỳ nghỉ dài hơn.|a convincing argument; an argument against|case|argue (v); arguable (adj)
+beneficial|adj|ˌbenɪˈfɪʃl|B2|có lợi|Part-time work can be beneficial to students.|Làm thêm có thể có lợi cho sinh viên.|beneficial effects; mutually beneficial|advantageous|benefit (n, v)
+consequence|n|ˈkɒnsɪkwəns|B2|hậu quả|Skipping sleep has serious consequences for health.|Bỏ ngủ gây hậu quả nghiêm trọng cho sức khoẻ.|as a consequence; suffer the consequences|result|consequently (adv)
+controversial|adj|ˌkɒntrəˈvɜːʃl|B2|gây tranh cãi|Zoos are a controversial topic.|Sở thú là một chủ đề gây tranh cãi.|a controversial issue; highly controversial|debatable|controversy (n)
+detrimental|adj|ˌdetrɪˈmentl|C1|có hại|Noise is detrimental to children's learning.|Tiếng ồn có hại cho việc học của trẻ.|detrimental effect; detrimental to health|harmful|detriment (n)
+drawback|n|ˈdrɔːbæk|B2|mặt hạn chế|The main drawback of the plan is its cost.|Hạn chế chính của kế hoạch là chi phí.|a major drawback; have drawbacks|disadvantage|
+furthermore|adv|ˌfɜːðəˈmɔː|B2|hơn nữa|The flat is cheap. Furthermore, it is near my office.|Căn hộ rẻ. Hơn nữa, nó gần văn phòng tôi.|furthermore, it is|moreover; in addition|
+inevitable|adj|ɪnˈevɪtəbl|C1|không thể tránh khỏi|Some mistakes are inevitable when you learn a language.|Khi học ngôn ngữ, mắc vài lỗi là không tránh khỏi.|an inevitable result; almost inevitable|unavoidable|inevitably (adv)
+issue|n|ˈɪʃuː|B2|vấn đề|Traffic is a serious issue in this city.|Giao thông là vấn đề nghiêm trọng ở thành phố này.|address an issue; raise an issue|problem; matter|
+justify|v|ˈdʒʌstɪfaɪ|B2|biện minh, chứng minh là đúng|The results do not justify the high cost.|Kết quả không đáng với chi phí cao.|justify a decision; fully justified|defend|justification (n)
+nevertheless|adv|ˌnevəðəˈles|B2|tuy nhiên|The work is hard. Nevertheless, most nurses love it.|Công việc vất vả. Tuy nhiên, phần lớn điều dưỡng yêu nghề.|but nevertheless|however; even so|
+outweigh|v|ˌaʊtˈweɪ|C1|vượt trội hơn, lớn hơn|The benefits outweigh the risks.|Lợi ích lớn hơn rủi ro.|outweigh the disadvantages; far outweigh|exceed|
+perspective|n|pəˈspektɪv|B2|góc nhìn, quan điểm|Living abroad gave me a new perspective.|Sống ở nước ngoài cho tôi một góc nhìn mới.|from a different perspective; a global perspective|viewpoint|
+whilst|conj|waɪlst|C1|trong khi, mặc dù|Whilst I understand the concern, I do not agree.|Dù hiểu nỗi lo đó, tôi không đồng ý.|whilst it is true that|while; although|
+widely|adv|ˈwaɪdli|B2|một cách rộng rãi|It is widely believed that exercise reduces stress.|Nhiều người tin rằng tập thể dục giúp giảm căng thẳng.|widely accepted; widely used|commonly|wide (adj); widen (v)
+## hoc-thuat-reading-1|Từ nối ý trong bài đọc 1|Academic words for Reading 1|academic|B2
+analyse|v|ˈænəlaɪz|B2|phân tích|The team analysed data from ten hospitals.|Nhóm nghiên cứu phân tích dữ liệu từ mười bệnh viện.|analyse data; carefully analyse|examine|analysis (n); analytical (adj)
+approach|n|əˈprəʊtʃ|B2|cách tiếp cận|We need a new approach to teaching maths.|Chúng ta cần một cách dạy toán mới.|a different approach; adopt an approach|method|
+assume|v|əˈsjuːm|B2|cho rằng, giả định|Many people assume that expensive food is healthier.|Nhiều người cho rằng thức ăn đắt tiền thì tốt cho sức khoẻ hơn.|assume that; it is safe to assume|suppose|assumption (n)
+component|n|kəmˈpəʊnənt|C1|thành phần|Trust is a key component of any friendship.|Lòng tin là thành phần quan trọng của mọi tình bạn.|a key component; an essential component|part; element|
+considerable|adj|kənˈsɪdərəbl|B2|đáng kể|The repairs took a considerable amount of time.|Việc sửa chữa mất khá nhiều thời gian.|a considerable amount; considerable interest|significant; substantial|considerably (adv)
+contribute|v|kənˈtrɪbjuːt|B2|góp phần|Stress contributes to heart disease.|Căng thẳng góp phần gây bệnh tim.|contribute to; contribute money|play a part in|contribution (n); contributor (n)
+derive|v|dɪˈraɪv|C1|bắt nguồn từ, thu được từ|Many English words derive from Latin.|Nhiều từ tiếng Anh bắt nguồn từ tiếng Latin.|derive from; derive pleasure from|come from|derivative (n)
+distinct|adj|dɪˈstɪŋkt|C1|riêng biệt, rõ rệt|The island has two distinct seasons.|Hòn đảo có hai mùa rõ rệt.|distinct from; a distinct advantage|separate; clear|distinction (n); distinctive (adj)
+establish|v|ɪˈstæblɪʃ|B2|thành lập, xác lập|The college was established in 1920.|Trường được thành lập năm 1920.|establish a company; well established|set up; found|establishment (n)
+estimate|v|ˈestɪmeɪt|B2|ước tính|Experts estimate that the bridge will cost ten million dollars.|Chuyên gia ước tính cây cầu tốn mười triệu đô la.|it is estimated that; a rough estimate|calculate roughly|estimation (n)
+factor|n|ˈfæktə|B2|yếu tố|Price is the most important factor for buyers.|Giá là yếu tố quan trọng nhất với người mua.|a key factor; a contributing factor|element|
+indicate|v|ˈɪndɪkeɪt|B2|cho thấy, chỉ ra|Studies indicate that naps improve memory.|Các nghiên cứu cho thấy ngủ trưa cải thiện trí nhớ.|clearly indicate; research indicates|show; suggest|indication (n); indicator (n)
+involve|v|ɪnˈvɒlv|B1|bao gồm, đòi hỏi|The job involves a lot of travel.|Công việc đòi hỏi đi lại nhiều.|get involved in; involve sb in|include; entail|involvement (n)
+occur|v|əˈkɜː|B2|xảy ra|Most accidents occur at home.|Phần lớn tai nạn xảy ra ở nhà.|occur naturally; frequently occur|happen; take place|occurrence (n)
+significant|adj|sɪɡˈnɪfɪkənt|B2|đáng kể, quan trọng|There is a significant difference between the two groups.|Có sự khác biệt đáng kể giữa hai nhóm.|a significant increase; a significant role|important; considerable|significance (n); significantly (adv)
+vary|v|ˈveəri|B2|thay đổi, khác nhau|Opening hours vary from shop to shop.|Giờ mở cửa mỗi cửa hàng một khác.|vary widely; vary from X to Y|differ|variation (n); variable (adj); various (adj)
+## hoc-thuat-reading-2|Từ nối ý trong bài đọc 2|Academic words for Reading 2|academic|C1
+abundant|adj|əˈbʌndənt|C1|dồi dào|Fish were once abundant in this lake.|Cá từng rất dồi dào trong hồ này.|abundant supply; abundant evidence|plentiful|abundance (n)
+adapt|v|əˈdæpt|B2|thích nghi|Camels have adapted to life in the desert.|Lạc đà đã thích nghi với cuộc sống trên sa mạc.|adapt to; quickly adapt|adjust|adaptation (n); adaptable (adj)
+coincide|v|ˌkəʊɪnˈsaɪd|C1|trùng với|The festival coincides with the rice harvest.|Lễ hội trùng với vụ gặt lúa.|coincide with; happen to coincide|happen at the same time|coincidence (n)
+comprehensive|adj|ˌkɒmprɪˈhensɪv|C1|toàn diện|The book is a comprehensive guide to birds.|Cuốn sách là cẩm nang toàn diện về các loài chim.|a comprehensive study; comprehensive coverage|complete; thorough|comprehensively (adv)
+crucial|adj|ˈkruːʃl|B2|cực kỳ quan trọng|Sleep plays a crucial role in learning.|Giấc ngủ đóng vai trò cực kỳ quan trọng trong việc học.|play a crucial role; crucial to|vital; essential|crucially (adv)
+diminish|v|dɪˈmɪnɪʃ|C1|suy giảm|The pain will diminish after a few days.|Cơn đau sẽ giảm sau vài ngày.|diminish in value; gradually diminish|decrease; lessen|
+eliminate|v|ɪˈlɪmɪneɪt|C1|loại bỏ|Vaccines have almost eliminated the disease.|Vắc-xin gần như đã xoá sổ căn bệnh.|eliminate waste; completely eliminate|remove; get rid of|elimination (n)
+enhance|v|ɪnˈhɑːns|C1|nâng cao, tăng cường|Pictures enhance children's understanding of a story.|Tranh ảnh giúp trẻ hiểu câu chuyện hơn.|enhance performance; greatly enhance|improve|enhancement (n)
+evolve|v|ɪˈvɒlv|C1|tiến hoá, phát triển dần|Languages evolve over hundreds of years.|Ngôn ngữ phát triển dần qua hàng trăm năm.|evolve from; evolve into|develop|evolution (n); evolutionary (adj)
+facilitate|v|fəˈsɪlɪteɪt|C1|tạo điều kiện|Good lighting facilitates reading.|Ánh sáng tốt giúp việc đọc dễ dàng hơn.|facilitate communication; facilitate learning|make easier|facilitator (n)
+initial|adj|ɪˈnɪʃl|B2|ban đầu|The initial results were disappointing.|Kết quả ban đầu gây thất vọng.|the initial stage; an initial reaction|first|initially (adv)
+novel|adj|ˈnɒvl|C1|mới lạ|The engineers found a novel solution.|Các kỹ sư tìm ra một giải pháp mới lạ.|a novel approach; a novel idea|original; new|novelty (n)
+perceive|v|pəˈsiːv|C1|nhận thức, coi là|Teenagers perceive risk differently from adults.|Thiếu niên nhìn nhận rủi ro khác với người lớn.|be perceived as; widely perceived|see; regard|perception (n)
+prevalent|adj|ˈprevələnt|C1|phổ biến, thịnh hành|The disease is more prevalent in hot countries.|Bệnh này phổ biến hơn ở các nước nóng.|prevalent among; increasingly prevalent|widespread; common|prevalence (n)
+sufficient|adj|səˈfɪʃnt|B2|đủ|There is not sufficient time to finish the test.|Không đủ thời gian để làm xong bài kiểm tra.|sufficient evidence; sufficient time|enough; adequate|sufficiently (adv); insufficient (adj)
+undergo|v|ˌʌndəˈɡəʊ|C1|trải qua|The old bridge will undergo major repairs.|Cây cầu cũ sẽ được đại tu.|undergo surgery; undergo a change|experience|

@@ -1,0 +1,484 @@
+## V2-08
+# C
+chop: chặt, thái miếng / slice: cắt lát mỏng / grate: bào sợi|*Grate* some cheese over the pasta.//*Slice* the bread thinly for the sandwiches.
+bake: nướng bánh trong lò / grill: nướng dưới lửa trực tiếp / fry: chiên / roast: quay / boil: luộc, đun sôi|*Boil* the eggs in water for six minutes.//*Fry* the onions in a little hot oil.
+cook: người nấu ăn; nấu / cooker: bếp nấu / chef: đầu bếp chuyên nghiệp|He's the head *chef* at a five-star hotel.//The soup is on the *cooker*.
+oven: lò nướng / grill: vỉ nướng / hob: mặt bếp|Put the cake in the *oven* for forty minutes.
+kitchen: nhà bếp / cuisine: nền ẩm thực|I love Italian *cuisine*, especially pasta.
+lunch: bữa trưa / dinner: bữa tối|We have *lunch* at noon.
+plate: đĩa phẳng / bowl: bát / saucer: đĩa lót tách / dish: món ăn; đĩa sâu|Would you like a *bowl* of soup?//Pho is my favourite *dish*.
+vegetable: rau củ / vegetarian: người ăn chay / vegan: người ăn thuần chay|A *vegan* doesn't eat meat, eggs or milk.//A carrot is a *vegetable*.
+fast food: đồ ăn nhanh / takeaway: đồ mua mang về|Let's get a *takeaway* and eat it at home.
+kettle: ấm đun nước / teapot: ấm pha trà|Put the *kettle* on and we'll have some tea.
+freezer: tủ đông / fridge: tủ lạnh|Keep the ice cream in the *freezer*.
+frozen: đông lạnh / freezing: lạnh cóng|We bought some *frozen* peas.
+mix: trộn / stir: khuấy / whisk: đánh bông|*Whisk* the egg whites until they are light and full of air.//*Stir* your coffee with a spoon.
+soft drink: nước uống không cồn / fizzy drink: nước có ga|Orange juice is a *soft drink* without bubbles.
+menu: thực đơn / catalogue: danh mục hàng|Could we see the *menu*, please?
+# P
+drop in (on)|ghé thăm bất chợt|*Drop in* for coffee any time you like.
+get on for|gần tới (mốc)|It must be *getting on for* eight o'clock. Let's eat.
+go off|ôi thiu|This meat smells bad. Did it *go off*?
+go on|tiếp tục|We can't *go on* eating like this!
+go round|ghé nhà|Let's *go round* to Lan's for dinner.
+keep on|cứ tiếp tục|If you *keep on* eating sweets, you'll feel sick.
+leave out|bỏ ra, bỏ sót|If you don't like garlic, *leave* it *out*.
+put off|làm mất hứng|The smell really *put* me *off* my food.
+run into|tình cờ gặp|You'll never guess who I *ran into* at the café!
+run out of|hết|We can't make a cake if we *run out of* eggs.
+take to|bắt đầu thích|I didn't *take to* sushi at first, but now I love it.
+try out|thử|I want to *try out* a new recipe tonight.
+turn out|hoá ra|The cake didn't *turn out* as I had hoped.
+turn up|xuất hiện bất ngờ|Twenty extra guests may *turn up* for dinner.
+# G
+do the cooking|nấu nướng|Who does the *cooking* in your house?
+drink a toast to|nâng ly chúc mừng|Let's drink a *toast* to the bride and groom.
+junk food|đồ ăn vặt không lành mạnh|Children eat too much junk *food*.
+full of|đầy|The fridge is *full* of vegetables.
+go out for a meal|ra ngoài ăn|Let's go out for a *meal* tonight.
+make a note of|ghi lại|Make a *note* of the ingredients.
+special occasion|dịp đặc biệt|We only use these plates on special *occasions*.
+follow a recipe|làm theo công thức|I can cook if I follow a *recipe*.
+lay the table|dọn bàn ăn|Could you lay the *table* for dinner?
+do the washing-up|rửa bát|I cooked, so you can do the *washing-up*.
+# W
+associate sth with|liên tưởng với|I associate this smell *with* my childhood.
+careful with|cẩn thận với|Be careful *with* that hot pan.
+choose between|chọn giữa|You can choose *between* rice and noodles.
+compliment sb on|khen ai về|We complimented him *on* his cooking.
+a lack of|sự thiếu|There's a lack *of* fresh food here.
+regard sb as|coi ai là|She is regarded *as* the best chef in the city.
+wait for|đợi|We waited an hour *for* our food.
+lacking in|thiếu|This soup is lacking *in* flavour.
+offer sth to|mời ai|She offered a biscuit *to* each guest.
+# F
+anxious|anxiously, anxiety|He waited *anxiously* for the cake to rise.
+appreciate|appreciative, appreciation|We gave the cook flowers to show our *appreciation*.
+contain|container, content, contents|Keep the rice in a plastic *container*.//She emptied the *contents* of the tin into a pan.
+create|creative, creation, creativity, creator|Cooking is a *creative* activity.
+disgust|disgusting, disgusted|This milk tastes *disgusting*!
+grow|growth, grown-up, home-grown, grower|Children need good food for healthy *growth*.
+mix|mixed, mixture, mixer|Pour the *mixture* into a pan.
+origin|original, unoriginal, originally, originate|Pizza *originally* came from Italy.
+prepare|preparation, preparatory, unprepared|The *preparation* of this dish takes two hours.
+safe|unsafe, safely, save, safety|It's *unsafe* to eat raw chicken.
+surprise|surprising, unsurprising, surprisingly, surprised|The food was *surprisingly* good.
+sweet|sweetly, sweetener, sweetness|I use honey as a *sweetener* in my tea.
+thorough|thoroughly, thoroughness|Wash the vegetables *thoroughly*.
+## V2-09
+# C
+take: dự (kỳ thi) / pass: đỗ|I studied hard and I'm sure I'll *pass* the test.
+read: đọc; học đại học / study: học, nghiên cứu|I have to *study* for my exams this weekend.
+test: bài kiểm tra ngắn / exam: kỳ thi|We have a short vocabulary *test* every Friday.
+primary: tiểu học / secondary: trung học / high: trung học (Mỹ)|My six-year-old sister goes to *primary* school.
+colleague: đồng nghiệp / classmate: bạn cùng lớp|A *classmate* lent me her notes from Monday's lesson.
+prefect: học sinh trực, lớp trưởng / pupil: học sinh nhỏ / student: sinh viên|He's a *student* at Hanoi University.
+qualifications: bằng cấp / qualities: phẩm chất|What *qualifications* do you need to become a vet?//Patience and kindness are important *qualities* in a teacher.
+count: đếm / measure: đo|My son can *count* to a hundred.//Use a ruler to *measure* the line.
+degree: bằng đại học / certificate: chứng chỉ / results: kết quả|She has a *degree* in physics from Oxford.//The exam *results* come out in August.
+speak: nói (ngôn ngữ) / talk: nói chuyện|How many languages can you *speak*?
+lesson: tiết học / subject: môn học|Biology is my favourite *subject*.
+achieve: đạt được / reach: đạt tới|You can *achieve* anything if you try.
+task: nhiệm vụ / effort: nỗ lực|You must put more *effort* into your homework.
+know: biết / recognise: nhận ra|I didn't *recognise* my old teacher; he had grown a beard.
+teach: dạy / learn: học|My uncle is going to *teach* me to drive.
+# P
+catch on|hiểu ra|He explained it twice before I began to *catch on*.
+come round (to)|đổi ý, bị thuyết phục|She'll *come round* to our idea in the end.
+cross out|gạch bỏ|*Cross out* the wrong answer.
+dawn on|chợt nhận ra|It didn't *dawn on* me until later that I'd failed.
+deal with|xử lý|The head teacher will *deal with* the problem.
+drop out (of)|bỏ học|He decided to *drop out* of college and get a job.
+get at|ám chỉ|What are you trying to *get at*? Say it clearly.
+get on with|tiếp tục làm|Stop talking and *get on with* your work.
+give in|bỏ cuộc, nhượng bộ|The puzzle is hard, but don't *give in*!
+keep up with|theo kịp|I can't *keep up with* the rest of the class.
+sail through|vượt qua dễ dàng|She's so clever that she'll *sail through* the exam.
+set out|trình bày rõ|*Set out* your reasons in the first paragraph.
+think over|cân nhắc|*Think* it *over* and tell me tomorrow.
+# G
+pay attention|chú ý|Please pay *attention* to the instructions.
+take a break|nghỉ giải lao|Let's take a *break* for ten minutes.
+have a discussion about|thảo luận về|We had a *discussion* about school rules.
+sit an exam|dự thi|We sit our final *exam* in June.
+do your homework|làm bài tập|Have you done your *homework*?
+have no idea|không biết gì|I have no *idea* what the answer is.
+learn your lesson|rút ra bài học|He failed once, but he's learned his *lesson*.
+make up your mind|quyết định|I can't make up my *mind* which course to take.
+in my opinion|theo tôi|In my *opinion*, exams are too long.
+there's no point in|chẳng ích gì|There's no *point* in worrying now.
+make sense|hợp lý, có nghĩa|This sentence doesn't make *sense*.
+make a suggestion|đưa ra gợi ý|May I make a *suggestion*?
+# W
+admire sb for|ngưỡng mộ vì|I admire her *for* her hard work.
+boast about|khoe khoang về|He's always boasting *about* his marks.
+capable of|có khả năng|You're capable *of* better work than this.
+congratulate sb on|chúc mừng về|They congratulated me *on* passing.
+learn about|học về|We're learning *about* the human body.
+settle for|chấp nhận|Don't settle *for* second best.
+similar to|giống với|My essay was similar *to* yours.
+study for|học để thi|I'm studying *for* a maths exam.
+succeed in|thành công trong|He succeeded *in* getting a place at university.
+suitable for|phù hợp với|This book is suitable *for* beginners.
+# F
+academy|academic, academically|She has an excellent *academic* record.
+attend|attention, attentive, inattentive, attendance, attendant|*Attendance* at all classes is required.//Pay *attention*, please!
+behave|behaviour|The teacher was angry about his bad *behaviour*.
+certify|certificate, certified|You'll get a *certificate* at the end of the course.
+educate|education, educator, educational|It's an *educational* toy that teaches children to count.
+fail|failure, failing|Don't be afraid of *failure*.
+improve|improvement, improved|There's been a great *improvement* in your English.
+intense|intensity, intensify, intensely|She studied *intensely* for a month.
+literate|illiterate, literacy, illiteracy, literature|He never went to school and is *illiterate*.//I'm studying English *literature*, mainly poetry.
+reason|reasonable, unreasonable, reasonably, reasoning|It's *unreasonable* to give us so much homework!
+revise|revision|I need to do some *revision* before the test.
+scholar|scholarship, scholarly|He won a *scholarship* to study in Japan.
+solve|solution, solvable, unsolvable|What's the *solution* to question six?
+study|student, studies, studious|She's a *studious* girl who loves the library.
+think|thought, unthinkable, thoughtful, thoughtless|It was *thoughtful* of you to send a card.
+understand|understanding, misunderstanding, understandable|There was a *misunderstanding* about the date of the exam.
+## V2-10
+# C
+urban: thuộc đô thị / suburban: ngoại ô / rural: nông thôn|Farming is the main industry in *rural* areas.//Traffic and noise are typical *urban* problems.
+smog: khói bụi đô thị / fog: sương mù dày / smoke: khói / mist: sương mù nhẹ|*Smoke* from the fire filled the kitchen.//Cars and factories cause *smog* in big cities.
+weather: thời tiết / climate: khí hậu|What's the *weather* like today?//Brazil has a tropical *climate*.
+forecast: dự báo thời tiết / prediction: lời dự đoán|According to the weather *forecast*, it'll be sunny.
+waste: chất thải / litter: rác vứt bừa bãi / rubbish: rác|Don't drop *litter* in the park; use the bin.//The factory puts chemical *waste* into the river.
+clean: sạch / clear: trong, quang|The sky was *clear* and we could see the stars.
+pour: mưa như trút / drizzle: mưa phùn / flood: lụt|Take an umbrella. It's going to *pour*!//The river could *flood* after so much rain.
+environment: môi trường / surroundings: cảnh vật xung quanh|We must protect the *environment* from pollution.
+wind: gió / air: không khí|A strong *wind* blew the roof off.
+reservoir: hồ chứa nước / lake: hồ / puddle: vũng nước / pond: ao|The child jumped into a *puddle* after the rain.//There are ducks on the garden *pond*.
+thunder: sấm / lightning: chớp|We saw a flash of *lightning*.
+global: toàn cầu / worldwide: khắp thế giới|*Global* warming is melting the ice.
+plain: đồng bằng / land: đất / field: cánh đồng / desert: sa mạc|The farmer was working in the *field*.//It almost never rains in the *desert*.
+extinct: tuyệt chủng / endangered: có nguy cơ tuyệt chủng|The tiger is an *endangered* animal; only a few thousand are left.
+recycle: tái chế / reuse: dùng lại|I *reuse* plastic bags when I go shopping.
+# P
+call for|đòi hỏi|This problem *calls for* quick action.
+call off|huỷ|They had to *call off* the picnic because of the rain.
+clear up|trời quang|I hope the weather will *clear up* soon.
+cut off|cô lập|Heavy snow can *cut off* the village for days.
+die down|lắng xuống|Wait for the wind to *die down*.
+do up|sửa sang|They bought an old farm and plan to *do* it *up*.
+face up to|đối mặt|We must *face up to* climate change.
+get down|làm buồn|This grey weather really *gets* me *down*.
+put down to|quy cho|Scientists *put* the floods *down to* global warming.
+put out|dập lửa|It took a week to *put out* the fire.
+set in|bắt đầu và kéo dài|We must get home before the rain *sets in*.
+stand for|viết tắt cho|What does "CO2" *stand for*?
+tear down|phá dỡ|They want to *tear down* the old factory.
+throw away|vứt bỏ|We *throw away* too much food.
+# G
+out of control|mất kiểm soát|The fire was out of *control*.
+have an effect on|có tác động đến|Cars have a bad *effect* on the air.
+come to an end|kết thúc|The dry season is coming to an *end*.
+make a fuss about|làm ầm ĩ|Don't make a *fuss* about a little rain.
+as long as|miễn là|You can come as *long* as you wear boots.
+have a look at|xem qua|Have a *look* at this map.
+make a mess of|làm hỏng|The storm made a *mess* of the garden.
+take responsibility for|chịu trách nhiệm về|We must all take *responsibility* for the planet.
+lose sight of|mất dấu|We lost *sight* of land in the fog.
+a waste of time|phí thời gian|It's a *waste* of time waiting for the sun.
+under the weather|không khoẻ|I'm feeling a bit under the *weather*.
+all over the world|khắp thế giới|Temperatures are rising all over the *world*.
+# W
+aware of|nhận thức về|Are you aware *of* the danger?
+covered in|phủ đầy|The mountains were covered *in* snow.
+depend on|phụ thuộc vào|It depends *on* the weather.
+disappointed with|thất vọng với|We were disappointed *with* the beach.
+familiar with|quen thuộc với|I'm not familiar *with* this area.
+famous for|nổi tiếng vì|The region is famous *for* its lakes.
+glance at|liếc nhìn|She glanced *at* the sky.
+prevent sb from|ngăn ai|The snow prevented us *from* leaving.
+short of|thiếu|The town is short *of* water.
+warn sb about|cảnh báo ai về|They warned us *about* the storm.
+# F
+accurate|accurately, inaccurate, accuracy|The forecast was *inaccurate*: it didn't rain at all.
+danger|dangerous, endanger, endangered|The panda is an *endangered* species.
+develop|developed, developing, developer, development|The *development* of new homes has destroyed the forest.
+environment|environmental, environmentalist|Pollution is a serious *environmental* problem.
+extreme|extremely, extremity, extremist|It's *extremely* hot in the desert.
+freeze|froze, frozen, freezing, freezer|The lake was *frozen*, so we could walk on it.
+globe|global, globally|We need a *global* solution to climate change.
+great|greatly, greatness|Air quality has improved *greatly*.
+harm|harmful, harmless, unharmed|Don't worry. This snake is *harmless*.//The sun's rays can be *harmful* to your skin.
+likely|unlikely, likelihood|It's *unlikely* to snow in Saigon.
+low|lower, lowness|The temperature will be *lower* tonight.
+nature|natural, unnatural, naturally|Many *natural* forests have been cut down.
+neighbour|neighbouring, neighbourhood|The smoke reached the *neighbouring* villages.
+pollute|polluted, unpolluted, pollution, pollutant|*Pollution* from cars makes people ill.
+reside|residential, resident, residence|Local *residents* complained about the smell.
+sun|sunny, sunshine|Tomorrow will be warm and *sunny*.
+## V2-11
+# C
+economic: thuộc kinh tế / economical: tiết kiệm|The country is facing an *economic* crisis.//A small car is more *economical* than a big one.
+receipt: biên lai / bill: hoá đơn cần trả|Waiter, could we have the *bill*, please?//You can't return the shirt without a *receipt*.
+make: hãng (xe, máy) / brand: nhãn hiệu (đồ tiêu dùng)|What *make* of car do you drive?
+bargain: món hời / sale: đợt giảm giá|At only five dollars, this bag was a *bargain*.
+discount: khoản giảm giá / offer: khuyến mãi|Students get a 10% *discount*.
+price: giá bán / cost: chi phí|The *price* of this camera is on the label.//The *cost* of living is rising.
+change: tiền thối, tiền lẻ / cash: tiền mặt|Do you want to pay by card or in *cash*?//Here's your ticket and two dollars *change*.
+wealth: sự giàu có / fortune: gia tài|He lost a *fortune* playing cards.
+till: ngăn kéo tiền, máy tính tiền / checkout: quầy thanh toán siêu thị|There was a long queue at the supermarket *checkout*.
+products: sản phẩm / goods: hàng hoá|The company launched two new *products* this year.
+refund: tiền hoàn lại / exchange: đổi hàng|The radio didn't work, so I got a full *refund*.
+fake: hàng giả / plastic: bằng nhựa|It's not a real Rolex; it's a *fake*.
+# P
+bank on|trông cậy|Don't *bank on* winning the lottery.
+come across|tình cờ thấy|I sometimes *come across* old coins at the market.
+come by|kiếm được (thứ hiếm)|Good jobs are hard to *come by* these days.
+come into|thừa kế|She'll *come into* a lot of money when she's eighteen.
+do without|sống thiếu|I can't *do without* my phone.
+get by|xoay xở sống|It's hard to *get by* on such a low salary.
+get through|tiêu hết|How can you *get through* so much money in a week?
+give away|cho không; để lộ|He wants to *give away* all his money to charity.
+live on|sống nhờ vào|Can you *live on* two hundred dollars a month?
+look round|xem quanh|I'm not buying anything. I just want to *look round*.
+make out|viết (séc)|Who shall I *make* the cheque *out* to?
+make up for|bù đắp|They gave us a free meal to *make up for* the delay.
+put by|để dành|Try to *put by* a little money each month.
+save up (for)|tiết kiệm dần|I'm trying to *save up* for a new bike.
+# G
+a large amount of|một lượng lớn|He spent a large *amount* of money.
+in charge of|phụ trách|Who's in *charge* of the shop?
+in debt|mắc nợ|They're in *debt* to the bank.
+in demand|được chuộng|These phones are in great *demand*.
+at sb's expense|bằng tiền của ai|We stayed at a hotel at the company's *expense*.
+cost a fortune|tốn cả gia tài|That dress must have cost a *fortune*!
+an increase in|sự tăng|There's been an *increase* in prices.
+at least|ít nhất|It costs at *least* fifty dollars.
+short of money|thiếu tiền|I'm short of *money* this month.
+at short notice|gấp, không báo trước|It's hard to find a room at short *notice*.
+make a profit|có lãi|Did you make a *profit* when you sold the car?
+do the shopping|đi mua sắm|We do the *shopping* on Saturdays.
+# W
+argue about|cãi nhau về|They always argue *about* money.
+beg for|cầu xin|The old man was begging *for* food.
+belong to|thuộc về|This credit card belongs *to* my wife.
+borrow sth from|mượn từ|He borrowed ten dollars *from* me.
+charge sb for|tính tiền ai về|They charged us *for* the bread.
+lend sth to|cho mượn|I never lend money *to* friends.
+pay for|trả tiền cho|Who paid *for* the tickets?
+profit from|thu lợi từ|Some companies profit *from* bad weather.
+spend sth on|tiêu vào|She spends a lot *on* shoes.
+forget about|quên|Let's forget *about* the money.
+# F
+accept|acceptance, acceptable, unacceptable|Such rude service is completely *unacceptable*.
+assist|assistance, assistant|Can I be of any *assistance*, madam?
+day|daily, everyday|The shop is open *daily* from nine to five.
+economy|economic, economical, economics, economist|It's more *economical* to buy in large packets.
+end|endless, endlessly, ending, unending|The queue at the bank seemed *endless*.
+expense|expensive, inexpensive, expenses|It's a simple, *inexpensive* restaurant for students.
+finance|financial, financially, finances|The company has *financial* problems.
+invest|investment, investor|Buying this house was a good *investment*.
+luxury|luxurious, luxuriously|They stayed in a *luxurious* hotel with gold taps.
+pay|paid, payment, payable|We accept *payment* by credit card.
+poor|poorly, poverty|Many families here live in *poverty*.
+real|unreal, really, realise, realisation, reality, realistic|I didn't *realise* how much it cost.//We need a *realistic* plan, not a dream.
+value|valuable, invaluable, valueless, valuation|The painting is extremely *valuable*.
+wealth|wealthy|A *wealthy* businessman bought the castle.
+## V2-12
+# C
+enjoy: thích thú / entertain: giải trí cho ai|The clown's job is to *entertain* the children.
+play: chơi; đóng vai / act: diễn xuất / star: đóng vai chính|She learned to *act* at drama school.
+audition: buổi thử vai / rehearsal: buổi tập dượt|We have one more *rehearsal* before the first night of the play.//She sang at an *audition* and got the part.
+rehearse: tập dượt vở diễn / practise: luyện tập kỹ năng|I have to *practise* the piano for an hour a day.
+scene: cảnh trong phim, kịch / scenery: phong cảnh; phông nền / stage: sân khấu|The actors came back onto the *stage* to bow.//The first *scene* of the film takes place in a bank.
+band: ban nhạc / orchestra: dàn nhạc giao hưởng / group: nhóm|The *orchestra* played Beethoven's fifth symphony.
+review: bài phê bình phim, sách / criticism: lời chỉ trích|The film got a good *review* in the newspaper.
+ticket: vé / fee: phí|I've got a spare *ticket* for tonight's concert.
+novel: tiểu thuyết / fiction: văn học hư cấu|Her first *novel* is four hundred pages long.
+comic: truyện tranh / cartoon: phim hoạt hình / comedian: diễn viên hài|The *comedian* told jokes for an hour.//My little brother loves watching Tom and Jerry in this *cartoon*.
+watch: xem (chuyển động) / see: nhìn thấy / look: nhìn|*Look* at that strange man over there!//Do you want to *watch* TV?
+listen: lắng nghe / hear: nghe thấy|Did you *hear* that noise?
+# P
+come round|lại đến dịp|I can't believe the festival has *come round* again so quickly.
+count on|trông cậy|You can *count on* me to help with the show.
+drop off|ngủ gật|The play was so dull that I started to *drop off*.
+drown out|át tiếng|The crowd's shouts *drown out* the singer's voice.
+fall for|mắc lừa|I can't believe you *fell for* that old trick!
+get along (with)|hoà hợp|The actors didn't *get along* with each other.
+go down (as)|được ghi nhận là|This concert will *go down* as one of the best ever.
+grow on|dần thích|I didn't like the song at first, but it's starting to *grow on* me.
+let down|làm thất vọng|Everyone's coming to see you, so don't *let* them *down*.
+name after|đặt tên theo|They want to *name* the theatre *after* a famous actor.
+put on|dàn dựng|Our school will *put on* a play at Christmas.
+show off|khoe khoang|He only dances to *show off*.
+take after|giống (người trong nhà)|She can sing well. She must *take after* her mother.
+take off|nổi tiếng nhanh|Her career started to *take off* after that film.
+# G
+make fun of|chế giễu|Don't make *fun* of his singing.
+find sth funny|thấy buồn cười|I didn't find the film very *funny*.
+make yourself at home|cứ tự nhiên như ở nhà|Come in and make yourself at *home*.
+make an impression on|gây ấn tượng với|The dancer made a big *impression* on me.
+tell a joke|kể chuyện cười|He can't tell a *joke* without laughing.
+roar with laughter|cười phá lên|The audience roared with *laughter*.
+take part in|tham gia|Two hundred singers took *part* in the show.
+throw a party|tổ chức tiệc|They threw a *party* after the last performance.
+play a role in|đóng vai trò trong|Music plays a big *role* in her life.
+join a queue|xếp hàng|We joined the *queue* for tickets.
+steal the show|chiếm hết sự chú ý|The little dog stole the *show*.
+in silence|trong im lặng|They listened in *silence*.
+in a low voice|hạ giọng|She spoke in a low *voice*.
+# W
+apologise for|xin lỗi vì|The singer apologised *for* being late.
+happy for|mừng cho|I'm so happy *for* you!
+instead of|thay vì|Let's watch a film instead *of* going out.
+talented at|có tài về|He's talented *at* dancing.
+laugh at|cười|Nobody laughed *at* his jokes.
+joke about|nói đùa về|You shouldn't joke *about* that.
+part with|chia tay (đồ vật)|I could never part *with* my guitar.
+say sth to|nói với|What did the actor say *to* you?
+shout at|quát|The director shouted *at* the actors.
+# F
+act|active, inactive, acting, actor, actress, action, activity|The film has great *acting* and a good story.
+amuse|amusing, unamusing, amusement|To my *amusement*, the actor's wig fell off.
+bore|boring, bored, boredom|I nearly died of *boredom* during that play.
+converse|conversation|They had a long *conversation* about music.
+current|currently|She is *currently* making a new film.
+entertain|entertaining, entertainment, entertainer|He's a popular *entertainer* who sings and tells jokes.
+excite|exciting, unexciting, excited, excitement|There was great *excitement* when the band arrived.
+fame|famous, infamous, famously|The theatre is *famous* for its musicals.
+involve|involved, uninvolved, involvement|His *involvement* with the theatre began at school.
+perform|performance, performer|Tonight's *performance* starts at eight.
+popular|unpopular, popularity|The *popularity* of this show is growing.
+suggest|suggestion, suggestive|Do you have any *suggestions* for tonight?
+vary|variable, invariably, varied, various, variation, variety|There's a wide *variety* of programmes.//She has appeared in *various* films.
+## V2-13
+# C
+put on: mặc vào (hành động) / wear: đang mặc (trạng thái)|What are you going to *wear* to the party?//It's cold. *Put on* a jumper before you go out.
+costume: trang phục biểu diễn, truyền thống / suit: bộ com lê|Each actor wore a *costume* from the 18th century.
+dye: nhuộm / paint: sơn, vẽ|I want to *dye* my hair red.
+fit: vừa kích cỡ / suit: hợp với dáng, người / match: hợp màu, hợp bộ|These shoes don't *fit*. They're too small.//That bag is the same green as your shoes, so they *match*.
+cloth: vải / clothing: quần áo nói chung|She cleaned the table with a damp *cloth*.
+blouse: áo sơ mi nữ / top: áo mặc phần trên|A *blouse* is a shirt for a woman.
+design: thiết kế / manufacture: sản xuất hàng loạt|They *manufacture* thousands of shirts a day in this factory.
+current: hiện tại / new: mới / modern: hiện đại|The *current* fashion is for wide trousers.
+look: kiểu, vẻ / appearance: vẻ bề ngoài|He doesn't care about his *appearance*; he never combs his hair.
+supply: cung cấp / produce: sản xuất|These farms *produce* the best wool in the country.
+glimpse: cái nhìn thoáng qua / glance: cái liếc có chủ ý|I only caught a *glimpse* of the model before she disappeared.
+average: trung bình / everyday: hằng ngày|These are my *everyday* shoes, not my best ones.
+# P
+catch on|trở nên thịnh hành|That style will never *catch on*!
+do away with|loại bỏ|Our school wants to *do away with* uniforms.
+draw up|soạn thảo|The designer will *draw up* a plan.
+dress up|diện đồ|You don't need to *dress up*. It's an informal party.
+go over|xem lại kỹ|Let's *go over* the design once more.
+grow out of|lớn không vừa|Children *grow out of* their clothes so quickly.
+hand down|truyền lại|In my family we *hand down* jewellery from mother to daughter.
+line up|xếp hàng|The models had to *line up* behind the curtain.
+pop in(to)|ghé nhanh|I need to *pop into* the shop for some buttons.
+show round|dẫn đi xem quanh|Let me *show* you *round* our new shop.
+take off|cởi|It's hot. *Take off* your jacket.
+tear up|xé vụn|She was so angry that she wanted to *tear up* the drawings.
+try on|mặc thử|Always *try* shoes *on* before you buy them.
+wear out|sờn, hỏng|Cheap shoes *wear out* quickly.
+# G
+work of art|tác phẩm nghệ thuật|This dress is a real work of *art*.
+best clothes|quần áo đẹp nhất|We wore our best *clothes* to the wedding.
+pay sb a compliment|khen ai|He paid me a *compliment* on my dress.
+set an example|làm gương|Stars should set a good *example* to young people.
+out of fashion|lỗi thời|Those jeans are out of *fashion*.
+have a haircut|đi cắt tóc|You need to have a *haircut*.
+put on make-up|trang điểm|She put on some *make-up* before the show.
+striped pattern|hoa văn kẻ sọc|The shirt has a striped *pattern*.
+in style|hợp mốt, sang trọng|She always travels in *style*.
+good taste|gu tốt|He has good *taste* in clothes.
+have a tendency to do|có xu hướng|She has a *tendency* to buy too many shoes.
+set a trend|tạo xu hướng|The singer's hat set a new *trend*.
+# W
+advise against|khuyên không nên|I'd advise *against* wearing heels.
+anxious about|lo lắng về|She's anxious *about* her first fashion show.
+criticise sb for|chỉ trích vì|They criticised him *for* using real fur.
+insist on|khăng khăng|He insists *on* wearing that old hat.
+plenty of|nhiều|There are plenty *of* clothes in the sale.
+prepare for|chuẩn bị cho|The models are preparing *for* the show.
+proud of|tự hào về|She's proud *of* her designs.
+refer to|nhắc đến|The article refers *to* a new style.
+stare at|nhìn chằm chằm|Everyone stared *at* his pink shoes.
+useful for|hữu ích cho|This bag is useful *for* travelling.
+# F
+advertise|advertisement, advertising, advertiser|I saw an *advertisement* for trainers.
+attract|attractive, unattractive, attraction|Blue is a very *attractive* colour on you.
+beauty|beautiful, beautifully|She was *beautifully* dressed.
+decide|decision, decisive, indecisive, undecided|I'm so *indecisive*: I can never choose what to wear!
+desire|desirable, undesirable|It's the most *desirable* handbag of the year.
+enthuse|enthusiastic, enthusiastically, enthusiasm, enthusiast|She spoke with great *enthusiasm* about her designs.
+expect|unexpected, unexpectedly, expectation|The success of the show was completely *unexpected*.
+fashion|fashionable, unfashionable|Long coats are very *fashionable* this winter.
+like|alike, dislike, unlike, likeness, likeable|The twins dress *alike*.//I *dislike* tight clothes.
+produce|product, producer, production, productive|The *production* of cotton uses a lot of water.
+similar|dissimilar, similarity|There's a *similarity* between the two designs.
+style|stylish, stylishly, stylist|He looks very *stylish* in that suit.
+succeed|success, successful, unsuccessful|The fashion show was a huge *success*.
+use|usage, useful, useless, user, unusable|A coat with no buttons is *useless* in winter.
+## V2-14
+# C
+employer: người thuê lao động / employee: người làm thuê / staff: toàn thể nhân viên|My *employer* pays me at the end of every month.//The whole *staff* went to the party.
+job: một công việc cụ thể / work: công việc nói chung / career: sự nghiệp|I'm looking for a part-time *job*.//I can't come out tonight; I have too much *work*.
+earn: kiếm tiền từ lao động / win: thắng giải / gain: thu được (kinh nghiệm)|How much do you *earn* a month?//You'll *gain* useful experience in this job.
+raise: nâng lên (cần tân ngữ) / rise: tăng lên (không tân ngữ)|The company decided to *raise* its prices.//Prices are expected to *rise* next year.
+wage: tiền công theo tuần, giờ / salary: lương tháng / pay: tiền lương nói chung|The manager's annual *salary* is $60,000.
+commute: đi làm hằng ngày đường xa / deliver: giao hàng|I *commute* to London every day by train.
+retire: nghỉ hưu / resign: từ chức|She's 65 and is about to *retire*.//The minister had to *resign* after the scandal.
+fire: đuổi việc / sack: sa thải (thân mật) / make redundant: cho nghỉ vì cắt giảm|The firm is closing the factory and will *make* fifty workers *redundant*.
+overtime: làm thêm giờ / promotion: thăng chức / pension: lương hưu|I worked ten hours of *overtime* last week.//She got a *promotion* and is now the manager.
+company: công ty / firm: hãng, công ty dịch vụ / business: việc kinh doanh|She runs her own *business* from home.
+union: công đoàn / charity: tổ chức từ thiện|The workers joined a *union* to ask for better pay.
+# P
+back out|rút khỏi thoả thuận|You can't *back out* of the deal now!
+bring out|tung ra (sản phẩm)|They will *bring out* a new phone in May.
+close down|đóng cửa|Many small shops had to *close down*.
+see through|theo đến cùng|It's a difficult project, but I'll *see* it *through* to the end.
+see to|lo liệu|Don't worry about lunch. I'll *see to* it.
+set to|bắt tay vào làm hăng hái|If we all *set to*, we can finish by noon.
+set out|bắt đầu với mục tiêu|He *set out* to become a millionaire.
+set up|thành lập|She borrowed money to *set up* her own firm.
+slow down|chậm lại|You're working too hard. *Slow down*!
+speed up|tăng tốc|New machines will *speed up* the work.
+stand in for|làm thay|Who will *stand in for* the boss while she's away?
+take on|tuyển; nhận việc|We need to *take on* more staff.
+take over|tiếp quản|A large company wants to *take over* ours.
+turn down|từ chối|It was a bad offer, so I had to *turn* it *down*.
+# G
+reach an agreement|đạt thoả thuận|The two sides reached an *agreement*.
+make an arrangement|sắp xếp|We've made an *arrangement* to meet on Monday.
+do business with|làm ăn với|We do a lot of *business* with Japan.
+make a complaint|khiếu nại|I'd like to make a *complaint* about the service.
+take a day off|nghỉ một ngày|Can I take a *day* off tomorrow?
+make a decision|ra quyết định|The board will make a *decision* today.
+off duty|hết ca trực|The guard is off *duty* until six.
+make an effort|nỗ lực|You must make an *effort* to be on time.
+gain experience|tích luỹ kinh nghiệm|She's gaining *experience* in marketing.
+put sb on hold|cho chờ máy|They put me on *hold* for ten minutes.
+take an interest in|quan tâm đến|He takes an *interest* in his workers.
+out of work|thất nghiệp|He's been out of *work* for a year.
+# W
+absent from|vắng mặt|He was absent *from* the meeting.
+apply for|nộp đơn xin|Why don't you apply *for* this job?
+attach sth to|đính kèm|Please attach a photo *to* your application.
+depend on|phụ thuộc vào|The bonus depends *on* sales.
+experienced in|có kinh nghiệm về|She's experienced *in* dealing with customers.
+good at|giỏi về|He's good *at* managing people.
+qualify as|đủ tiêu chuẩn làm|She qualified *as* a lawyer last year.
+responsible for|chịu trách nhiệm về|I'm responsible *for* the accounts.
+specialise in|chuyên về|The firm specialises *in* software.
+work for|làm cho|He works *for* a bank.
+# F
+add|addition, additional, additionally|There will be *additional* costs for delivery.
+apply|applicant, application, applicable, applied|We interviewed the best *applicant* this morning.//I sent in my *application* last week.
+commerce|commercial, commercially|The product was not a *commercial* success.
+dedicate|dedicated, dedication|She was praised for her *dedication* to the job.
+effect|effective, ineffective, effectively|It was an *effective* way to save time.
+employ|employed, unemployed, employment, unemployment, employer, employee|*Unemployment* rose when the factory closed.//Their *employer* gave them a pay rise.
+help|helpful, unhelpful, helpless, helper|The staff were rude and *unhelpful*.
+industry|industrial, industrious|She's an *industrious* worker who never stops.//It's an *industrial* city full of factories.
+machine|machinery|The factory has bought new *machinery*.
+manage|management, manager, managing|The workers had a meeting with the *management*.
+meet|met, meeting|The *meeting* starts at ten.
+profession|professional, unprofessional, professionally|It's *unprofessional* to arrive late for work.
+qualify|qualified, unqualified, qualification|He was *unqualified* for the job, so he didn't get it.
+responsible|irresponsible, responsibly, responsibility|The job comes with a lot of *responsibility*.
+supervise|supervision, supervisor|Ask your *supervisor* if you can leave early.
+work|working, workable, worker, works|Each *worker* has a locker.

@@ -1,0 +1,372 @@
+## B1-U19 | Nói về khả năng, xin phép và đưa lời khuyên.
+# Q14
+G13.3 | May I leave the table? | Yes, of course. You can play in the garden. | Câu hỏi xin phép, câu trả lời cho phép.
+G13.4 | I've had a headache for three days. | You ought to see a doctor. | Lời khuyên với ought to.
+G13.2 | Can your grandmother use a computer? | Yes, she can even edit videos. | Hỏi và trả lời về khả năng.
+G13.3 | Were you allowed to use your phone in class? | No, we had to leave it at home. | Sự cho phép trong quá khứ.
+G13.2 | Could you swim when you were five? | No, I learned when I was ten. | Khả năng chung trong quá khứ.
+# Q01
+G13.1 | She can [to play/*play] three instruments. | Sau modal là nguyên mẫu không to.
+G13.2 | One day I hope I [can/*will be able to] buy my own flat. | Khả năng trong tương lai chưa chắc.
+G13.4 | You [*shouldn't/don't should] eat so much salt. | Phủ định của modal là modal + not.
+G13.2 | The fire spread quickly, but everyone [could/*was able to] escape. | Một lần cụ thể làm được trong quá khứ.
+G13.3 | When I was at school, we [couldn't to/*weren't allowed to] wear jewellery. | Không được phép trong quá khứ.
+# Q02
+G13.3 | ___ I use your phone, please? | *May / Must / Should / Need | Xin phép lịch sự.
+G13.4 | You look tired. You ___ go to bed earlier. | can / *ought to / ought / are | ought to + V chỉ lời khuyên.
+G13.2 | I haven't ___ find my glasses all day. | can / could / *been able to / able to | Hiện tại hoàn thành dùng been able to.
+G13.1 | This medicine should ___ in a cool place. | keep / be keep / *be kept / to be kept | modal + be + V3.
+# Q11
+G13.1 | My brother {cans drive} a lorry. | can drive | Modal không thêm -s.
+G13.4 | You {should to apologise} to her. | should apologise ; ought to apologise | should không đi với to.
+G13.1 | {Do you can} help me with this box? | Can you | Modal tự đảo lên trước chủ ngữ.
+# Q16
+G13.4 | you / ought / tell / the truth | You ought to tell the truth. | ought to + V.
+G13.3 | we / not / allowed / park / here | We are not allowed to park here. ; We were not allowed to park here. | be allowed to + V.
+G13.1 | this door / must / keep / locked (bị động) | This door must be kept locked. | modal + be + V3.
+## B1-U20 | Phân biệt phải làm, không cần làm, bị cấm và suy đoán.
+# Q01
+G14.2 | You [mustn't/*don't have to] bring food. Lunch is provided. | Không cần, không phải là cấm.
+G14.2 | You [*mustn't/don't have to] touch that wire. It's dangerous! | Cấm vì nguy hiểm.
+G14.1 | Last year I [must/*had to] get up at five every day. | Quá khứ của must là had to.
+G14.3 | She's wearing a ring. She [can't/*must] be married. | Suy đoán chắc chắn từ bằng chứng.
+G14.1 | Do we [must/*have to] fill in this form? | Câu hỏi với Do dùng have to.
+# Q03
+G14.2 | You needn't come to the meeting. | *It isn't necessary for you to come. / You aren't allowed to come. | needn't nghĩa là không cần.
+G14.3 | He can't be the manager. | He isn't allowed to be the manager. / *I'm sure he isn't the manager. | can't chỉ suy đoán chắc chắn không.
+G14.3 | It might snow tonight. | *Perhaps it will snow tonight. / It will definitely snow tonight. | might chỉ khả năng có thể.
+G14.1 | Passengers must show their passports. | *It's a rule that passengers show their passports. / It's a good idea for passengers to show their passports. | must chỉ bắt buộc.
+# Q02
+G14.3 | The lights are off. They ___ be at home. | must / *can't / should / needn't | Suy đoán phủ định dùng can't.
+G14.1 | We'll ___ take a taxi if we miss the last bus. | must / should / *have to / had to | Sau will dùng have to.
+G14.3 | Don't worry, the bus ___ be here soon. It's always on time. | can't / *should / mustn't / needn't | should chỉ khả năng cao, điều mong đợi.
+G14.2 | We ___ wear uniforms at my school, so we wore what we liked. | mustn't / don't have to / hadn't to / *didn't have to | Không cần trong quá khứ.
+# Q14
+G14.2 | It's a holiday tomorrow. | You don't have to get up early. | Không cần dậy sớm.
+G14.1 | The sign says NO ENTRY. | We mustn't go in there. | Biển cấm.
+G14.3 | He's eaten three plates of rice. | He must be very hungry. | Suy đoán chắc chắn.
+G14.3 | I can't find my keys. | They might be in your coat. | Khả năng có thể.
+G14.1 | My visa is nearly out of date. | You need to renew it soon. | Sự cần thiết.
+## B1-U22 | Nói về điều lẽ ra nên làm và suy đoán chuyện đã qua.
+# Q02
+G15.2 | You ___ told me the meeting was cancelled! I waited for an hour. | must have / *should have / might have / needn't have | Phê phán việc không làm.
+G15.3 | The ground is wet. It ___ during the night. | should have rained / can't have rained / *must have rained / must rain | Suy đoán chắc chắn về quá khứ.
+G15.1 | I ___ gone to the party, but I decided to stay at home. | can have / must have / should / *could have | Có cơ hội nhưng không làm.
+G15.4 | Where's Ben? He ___ arrived an hour ago. | *should have / can't have / must have / needn't have | Điều lẽ ra đã xảy ra.
+G15.3 | She ___ seen me, because she didn't wave. | must have / *can't have / should have / need have | Suy đoán phủ định về quá khứ.
+# Q07 | title: A missing cat
+> Our cat has disappeared. Somebody must (1) left the door open last night. She (2) have gone far, because she's very old. She might have (3) into the neighbour's garden. I should have (4) the door before I went to bed. It's all my fault!
+G15.3 | have | must have + V3.
+G15.3 | can't ; couldn't ; cannot | Suy đoán chắc chắn không.
+G15.3 | gone ; got ; climbed ; run ; jumped ; walked ; wandered | Quá khứ phân từ chỉ di chuyển.
+G15.2 | checked ; locked ; closed ; shut | should have + V3: hối tiếc.
+# Q08
+G15.3 | I'm sure she didn't see us. | CAN'T | She ___ us. | can't have seen | Chắc chắn không trong quá khứ.
+G15.2 | It was wrong of you to shout at him. | SHOULDN'T | You ___ at him. | shouldn't have shouted | Phê phán việc đã làm.
+G15.3 | Perhaps they forgot about the meeting. | MIGHT | They ___ about the meeting. | might have forgotten | Có thể đã.
+G15.4 | It wasn't necessary to buy bread, but you did. | NEEDN'T | You ___ bread. | needn't have bought | Đã làm nhưng thừa.
+G15.1 | You had the chance to win, but you didn't. | COULD | You ___. | could have won | Có khả năng nhưng không xảy ra.
+# Q16
+G15.2 | I / should / study / harder (hối tiếc) | I should have studied harder. | should have + V3.
+G15.4 | the parcel / should / arrive / yesterday | The parcel should have arrived yesterday. | Điều mong đợi nhưng chưa xảy ra.
+G15.1 | we / could / take / a taxi / but / we / walk | We could have taken a taxi, but we walked. | Có lựa chọn nhưng không làm.
+G15.4 | you / needn't / bring / an umbrella (đã mang mà thừa) | You needn't have brought an umbrella. | needn't have + V3.
+## B1-U23 | Đặt câu hỏi, câu hỏi đuôi và câu hỏi gián tiếp.
+# Q02
+G16.2 | Who ___ this beautiful picture? | did paint / did painted / *painted / was painted | Who là chủ ngữ nên không có did.
+G16.3 | Let's start the meeting, ___? | will we / *shall we / don't we / won't we | Let's đi với shall we.
+G16.1 | What time ___ open on Sundays? | the shop does / opens the shop / *does the shop / is the shop | Trợ động từ đứng trước chủ ngữ.
+G16.4 | Could you tell me where ___? | is the toilet / does the toilet / *the toilet is / the toilet | Câu hỏi gián tiếp dùng trật tự khẳng định.
+G16.2 | Who ___ to the party? I need to write the list. | you invited / *did you invite / invited you to / did you invited | Who là tân ngữ nên cần did.
+# Q14
+G16.3 | You haven't seen my keys, | have you? | Câu phủ định hiện tại hoàn thành, đuôi khẳng định.
+G16.3 | She lives in Hue, | doesn't she? | Hiện tại đơn khẳng định, đuôi doesn't.
+G16.3 | They won't be late, | will they? | won't đi với will.
+G16.3 | I'm right, | aren't I? | I am có đuôi aren't I.
+G16.3 | You could swim at that age, | couldn't you? | could đi với couldn't.
+# Q07 | title: At the tourist office
+> Excuse me, (1) you help me? I'd like to know (2) there's a bus to the castle. And do you know how much (3) costs? Also, could you tell me (4) time the castle closes? One last question: (5) there a café near here?
+G16.1 | can ; could ; would ; will | Yêu cầu lịch sự.
+G16.4 | if ; whether | Câu hỏi Yes/No gián tiếp.
+G16.4 | it | Chủ ngữ đứng trước động từ, trật tự khẳng định.
+G16.4 | what | what time trong câu hỏi gián tiếp.
+G16.1 | is | Câu hỏi với there is.
+# Q08
+G16.4 | Where does she work? | KNOW | Do you ___ works? | know where she | Không có does trong câu hỏi gián tiếp.
+G16.4 | Is this seat free? | IF | Could you tell me ___ free? | if this seat is | Câu hỏi Yes/No dùng if.
+G16.2 | Somebody told you about the job. Who? | TOLD | ___ about the job? | who told you | Who làm chủ ngữ, không dùng did.
+G16.1 | What is the meaning of this word? | MEAN | What ___? | does this word mean | mean là động từ thường, cần does.
+# Q16
+G16.1 | how long / you / live / here? (đến nay) | How long have you lived here? ; How long have you been living here? | Kéo dài đến nay.
+G16.2 | what / happen / last night? | What happened last night? | What là chủ ngữ.
+G16.2 | who / she / marry? (quá khứ) | Who did she marry? | Who là tân ngữ.
+## B1-U25 | Diễn đạt mức độ và kết quả với so, such, too, enough.
+# Q01
+G17.1 | It was [so/*such] a boring film that I fell asleep. | such + a + tính từ + danh từ.
+G17.2 | These shoes are [*too/enough] small for me. | too + tính từ: quá mức.
+G17.3 | Is the water [enough warm/*warm enough] to swim in? | enough đứng sau tính từ.
+G17.1 | There were [*so/such] many people that we couldn't see anything. | so many + danh từ đếm được.
+G17.2 | I can't drink this. There's [too many/*too much] sugar in it. | sugar không đếm được.
+G17.3 | We don't have [*enough chairs/chairs enough] for everyone. | enough đứng trước danh từ.
+# Q08
+G17.1 | The exam was very difficult. Many students failed. | SUCH | It was ___ exam that many students failed. | such a difficult | such + a + tính từ + danh từ.
+G17.3 | He is too young to drive. | ENOUGH | He isn't ___ drive. | old enough to | not old enough = too young.
+G17.2 | This box is so heavy that I can't lift it. | TOO | This box is ___ lift. | too heavy for me to ; too heavy to | too + tính từ + to V.
+G17.1 | It was such a hot day that we went swimming. | SO | The day was ___ we went swimming. | so hot that ; so hot | so + tính từ + that.
+G17.2 | There isn't enough time to finish. | LITTLE | There's ___ to finish. | too little time | too little = không đủ.
+G17.3 | She is too short to reach the shelf. | TALL | She isn't ___ reach the shelf. | tall enough to | tính từ + enough + to V.
+# Q11
+G17.1 | She's {so nice girl}. | such a nice girl | Có danh từ girl nên dùng such a.
+G17.2 | I love this song. It's {too beautiful}! | very beautiful ; so beautiful ; really beautiful | too mang ý tiêu cực.
+G17.3 | He isn't {enough strong} to carry it. | strong enough | enough đứng sau tính từ.
+G17.2 | There are {too much cars} in the city. | too many cars | cars đếm được.
+G17.1 | We had {so good weather} on holiday. | such good weather | weather không đếm được: such + tính từ + danh từ.
+## B1-U26 | So sánh người, vật và cách làm việc.
+# Q05 | box: best, better, earlier, easier, farther, happiest, worse, worst | form: yes
+G18.1 | Yesterday's test was ___ than I expected. I finished in ten minutes. | easier | easy – easier.
+G18.1 | This is the ___ day of my life! I've just had a baby. | happiest | happy – the happiest.
+G18.2 | You sing much ___ than I do. | better | well – better.
+G18.2 | If you get up ___, you won't miss the bus. | earlier | early – earlier.
+G18.1 | The food was bad, but the service was even ___. | worse | bad – worse.
+G18.3 | It's the ___ storm we've had in twenty years. | worst | So sánh nhất có the: bad – worst.
+# Q04
+G18.1 | A plane is ___ (fast) than a train. | faster | Một âm tiết thêm -er.
+G18.2 | He drives ___ (careful) than his brother. | more carefully | Trạng từ đuôi -ly dùng more.
+G18.1 | Summer is ___ (hot) season in my country. | the hottest | Gấp đôi phụ âm, có the.
+G18.3 | She's ___ (intelligent) student in our school. | the most intelligent | So sánh nhất với tính từ dài.
+G18.2 | Who can run ___ (far), you or Tom? | further ; farther | far – further / farther.
+# Q01
+G18.3 | My room is bigger [that/*than] yours. | So sánh hơn dùng than.
+G18.3 | It's the oldest building [of/*in] the city. | in + nơi chốn.
+G18.2 | Could you speak [*more slowly/slowlier]? | Trạng từ -ly dùng more.
+G18.1 | This is the [more/*most] expensive watch in the shop. | So sánh nhất dùng the most.
+G18.3 | Of the three sisters, Hoa is [taller/*the tallest]. | So với cả nhóm ba người nên dùng so sánh nhất.
+# Q08
+G18.3 | No city in Vietnam is larger than Ho Chi Minh City. | LARGEST | Ho Chi Minh City is ___ Vietnam. | the largest city in ; the largest in | Đổi sang so sánh nhất.
+G18.2 | Lan works harder than anyone in the office. | HARDEST | Lan works ___ everyone in the office. | the hardest of ; hardest of | So sánh nhất của trạng từ hard.
+## B1-U28 | Nói về sự thật, khả năng có thật và điều không có thật ở hiện tại.
+# Q02
+G19.2 | If you ___ water to 100 degrees, it boils. | heated / will heat / *heat / would heat | Loại 0: cả hai vế hiện tại đơn.
+G19.3 | If it ___ tomorrow, we'll cancel the picnic. | will rain / *rains / rained / would rain | Loại 1: mệnh đề if dùng hiện tại.
+G19.4 | If I ___ you, I'd take the job. | am / will be / *were / would be | Lời khuyên If I were you.
+G19.3 | If you're hungry, ___ a sandwich. | you had / would have / having / *have | Mệnh lệnh ở mệnh đề kết quả.
+G19.4 | What would you do if you ___ a wallet in the street? | find / *found / will find / have found | Loại 2: quá khứ đơn trong mệnh đề if.
+# Q04
+G19.4 | If we ___ (have) a bigger flat, we could get a dog. | had | Không có thật ở hiện tại.
+G19.3 | I ___ (call) you if I hear any news. | will call | Loại 1: will ở mệnh đề kết quả.
+G19.2 | Plants die if they ___ (not get) enough water. | do not get | Sự thật chung.
+G19.4 | She ___ (not be) so tired if she went to bed earlier. | would not be | would not + V.
+G19.3 | If you ___ (not hurry), you'll miss the train. | do not hurry | Điều kiện có thật.
+# Q08
+G19.4 | I don't have a car, so I don't drive to work. | WOULD | If I had a car, ___ to work. | I would drive | Giả định trái hiện tại.
+G19.4 | I think you should talk to her. | WERE | If ___ talk to her. | I were you, I would ; I were you I would | Lời khuyên với If I were you.
+G19.1 | Study hard and you'll pass. | IF | You'll pass ___ hard. | if you study | Mệnh đề if đứng sau, không có dấu phẩy.
+# Q16
+G19.2 | if / you / mix / blue and yellow / you / get / green | If you mix blue and yellow, you get green. ; You get green if you mix blue and yellow. | Sự thật, loại 0.
+G19.1 | if / she / not / come / soon / we / leave / without her (có thật) | If she does not come soon, we will leave without her. ; We will leave without her if she does not come soon. | if đứng đầu cần dấu phẩy.
+G19.2 | ice / melt / if / you / heat / it | Ice melts if you heat it. ; If you heat ice, it melts. | Sự thật khoa học.
+# Q01
+G19.1 | If I [will see/*see] Tom, I'll give him your message. | Không dùng will trong mệnh đề if.
+G19.1 | [*If/Would] you need help, just ask. | if mở đầu mệnh đề điều kiện.
+G19.2 | If people [*eat/would eat] too much, they put on weight. | Loại 0 dùng hiện tại đơn.
+## B1-U29 | Giả định ngược với điều đã xảy ra trong quá khứ.
+# Q01
+G19.5 | If I [knew/*had known] you were ill, I would have visited you. | Giả định trái quá khứ.
+G19.5 | We [would catch/*would have caught] the train if we had run. | Kết quả trái quá khứ.
+G19.4 | If I [*lived/had lived] near the sea, I would swim every day. | Trái hiện tại nên là loại 2.
+G19.5 | If she hadn't been so busy, she [*could have come/could come] with us last night. | Trái quá khứ với could have.
+# Q02
+G19.5 | If you ___ me, I would have helped. | asked / *had asked / would ask / have asked | Loại 3: had + V3.
+G19.5 | He wouldn't have got lost if he ___ a map. | took / takes / *had taken / would have taken | Loại 3 trong mệnh đề if.
+G19.5 | What ___ if you had missed the flight? | will you do / did you do / would you do / *would you have done | Kết quả giả định trong quá khứ.
+# Q08
+G19.5 | I didn't study, so I failed. | STUDIED | If ___, I wouldn't have failed. | I had studied | Trái quá khứ.
+G19.5 | She didn't come because she was ill. | HAVE | She ___ if she hadn't been ill. | would have come | would have + V3.
+G19.5 | We got wet because we forgot our umbrella. | FORGOTTEN | If we ___ our umbrella, we wouldn't have got wet. | had not forgotten | Phủ định của had + V3.
+# Q16
+G19.5 | if / I / see / you / I / say hello (trái quá khứ) | If I had seen you, I would have said hello. ; I would have said hello if I had seen you. | Loại 3.
+G19.5 | if / they / leave / earlier / they / not / miss / the bus (trái quá khứ) | If they had left earlier, they would not have missed the bus. ; They would not have missed the bus if they had left earlier. | Loại 3 với kết quả phủ định.
+## B1-U31 | Thuật lại lời người khác: lùi thì, đổi đại từ và thời gian.
+# Q02
+G20.1 | "I'm tired," said Anna. Anna said that she ___ tired. | is / *was / has been / will be | am lùi thành was.
+G20.1 | "We'll win," said the captain. The captain said they ___. | will win / won / *would win / had won | will lùi thành would.
+G20.2 | "I'll do it tomorrow," he said. He said he would do it ___. | tomorrow / the day before / *the next day / yesterday | tomorrow đổi thành the next day.
+G20.5 | He ___ me that he was moving to Canada. | said / explained / *told / spoke | tell + người + that.
+G20.1 | "I've lost my phone," she said. She said she ___ her phone. | lost has / has lost / *had lost / was losing | have lost lùi thành had lost.
+# Q05 | box: admitted, denied, offered, promised, refused, suggested
+G20.5 | "I didn't break the vase," said Tom. Tom ___ breaking the vase. | denied | deny + V-ing: phủ nhận.
+G20.5 | "I'll always love you," he said. He ___ to love her always. | promised | promise + to V.
+G20.5 | "Let's go to the beach," said Mai. Mai ___ going to the beach. | suggested | suggest + V-ing.
+G20.5 | "I won't pay!" said the customer. The customer ___ to pay. | refused | refuse + to V.
+G20.5 | "Shall I carry your bag?" he said. He ___ to carry my bag. | offered | offer + to V.
+G20.5 | "Yes, I took the money," she said. She ___ taking the money. | admitted | admit + V-ing: thừa nhận.
+# Q08
+G20.1 | "I can't swim," Ben said. | COULDN'T | Ben said ___ swim. | he couldn't ; that he couldn't | can't lùi thành couldn't.
+G20.2 | "I saw Lan yesterday," Nam said. | BEFORE | Nam said he had seen Lan ___. | the day before | yesterday đổi thành the day before.
+G20.2 | "I live here," the old man said. | THERE | The old man said ___. | he lived there ; that he lived there | here đổi thành there, lives lùi thì.
+G20.1 | "We must go," they said. | HAD | They said they ___. | had to go | must lùi thành had to.
+# Q11
+G20.2 | Last month she said she was leaving {tomorrow}. | the next day ; the following day | Đổi từ chỉ thời gian.
+G20.1 | He said that he {will help} me, but he didn't. | would help | Lùi thì sau said.
+G20.2 | Two years ago she told me she was busy {today}. | that day | today đổi thành that day.
+## B1-U32 | Thuật lại câu hỏi, mệnh lệnh và yêu cầu.
+# Q02
+G20.3 | "Where do you live?" She asked me where ___. | do I live / did I live / *I lived / I live do | Trật tự khẳng định, lùi thì.
+G20.3 | "Are you ready?" He asked me ___ ready. | was I / that I was / *if I was / if was I | Câu hỏi Yes/No dùng if.
+G20.4 | "Sit down!" The teacher told us ___. | sit down / sitting down / that sit down / *to sit down | tell + người + to V.
+G20.4 | "Please don't smoke." She asked him ___. | to not smoking / *not to smoke / don't smoke / didn't smoke | Phủ định: not to V.
+# Q08
+G20.3 | "Have you finished?" Dad asked me. | WHETHER | Dad asked me ___ finished. | whether I had | Yes/No với whether, lùi thì.
+G20.3 | "What time is it?" she asked. | WAS | She asked what ___. | time it was | Chủ ngữ trước động từ.
+G20.4 | "Open your books," the teacher said to us. | TOLD | The teacher ___ our books. | told us to open | told + người + to V.
+G20.4 | "Could you help me, please?" Lan said to me. | ASKED | Lan ___ her. | asked me to help | Yêu cầu: asked + người + to V.
+# Q07 | title: The interview
+> Yesterday I had my first job interview. The manager asked me (1) I had any experience. Then she asked me what my strengths (2). She wanted to know (3) I had left my last job. At the end she told me (4) to worry and asked me (5) wait outside.
+G20.3 | if ; whether | Câu hỏi Yes/No.
+G20.3 | were | Lùi thì, động từ đứng sau chủ ngữ.
+G20.3 | why | Hỏi lý do nghỉ việc.
+G20.4 | not | told me not to V.
+G20.4 | to | asked me to V.
+# Q11
+G20.3 | He asked me where {did I work}. | I worked | Không đảo ngữ.
+G20.4 | The doctor {said me to rest}. | told me to rest | say không đi trực tiếp với người.
+G20.4 | Mum told us {don't make} a noise. | not to make | Phủ định: not to V.
+# Q16
+G20.4 | "Wait here!" (the guard / tell / us) | The guard told us to wait there. ; The guard told us to wait here. | Mệnh lệnh tường thuật.
+G20.3 | "Do you like music?" (he / ask / me) | He asked me if I liked music. ; He asked me whether I liked music. ; He asked if I liked music. | Câu hỏi Yes/No tường thuật.
+## B1-U34 | Đặt đúng vị trí hai tân ngữ và dùng đúng to, for.
+# Q10
+G08.3 | Could you pass to me the salt, please? | to | Người đứng trước vật thì không có to.
+G08.1 | We discussed about the problem for an hour. | about | discuss cần tân ngữ trực tiếp.
+G08.2 | She sent a postcard to all her friends. | - | Câu đúng: vật + to + người.
+G08.3 | My aunt bought for me a new jacket. | for | Người đứng trước vật thì không có for.
+G08.3 | He told us a funny story about his dog. | - | Câu đúng: người + vật.
+# Q10
+G08.1 | The leaves fell it down in autumn. | it | fall down là nội động từ.
+G08.1 | The baby laughed at the clown. | - | Câu đúng: laugh at + tân ngữ.
+G08.3 | Can you lend to your brother some money? | to | lend + người + vật.
+G08.1 | I enjoyed with the party very much. | with | enjoy cần tân ngữ trực tiếp.
+# Q14
+G08.2 | I bought a scarf | for my mother. | buy đi với for.
+G08.2 | She lent her bike | to me last week. | lend đi với to.
+G08.1 | We all invited | them to the wedding. | invite cần tân ngữ trực tiếp.
+G08.3 | He showed me | his new phone. | show + người + vật.
+# Q06 | set: to, for
+G08.2 | I made some coffee ___ everyone. | for | make đi với for.
+G08.2 | He owes a lot of money ___ the bank. | to | owe đi với to.
+G08.2 | Can you read this letter ___ me? My eyes are bad. | to ; for | read to me: đọc cho tôi nghe; read for me: đọc giúp tôi.
+# Q08
+G08.3 | My uncle gave a watch to me. | ME | My uncle ___ watch. | gave me a | Người đứng trước vật, bỏ to.
+G08.2 | She cooked us a wonderful meal. | FOR | She cooked a wonderful meal ___. | for us | cook đi với for.
+## B1-U35 | Diễn đạt điều ước về hiện tại, quá khứ và lời phàn nàn.
+# Q01
+G21.1 | I wish I [have/*had] more free time. | Ước về hiện tại dùng quá khứ đơn.
+G21.1 | She wishes she [didn't say/*hadn't said] that yesterday. | Ước về quá khứ dùng had + V3.
+G21.2 | I [wish/*hope] you have a great holiday! | Điều có thể xảy ra dùng hope.
+G21.1 | I wish you [*would stop/stop] making that noise! | Phàn nàn người khác dùng would.
+G21.2 | We [wish/*hope] it doesn't rain on our wedding day. | Điều có thể xảy ra ở tương lai.
+# Q04
+G21.1 | I wish I ___ (not spend) so much money last weekend. | had not spent | last weekend là quá khứ.
+G21.1 | If only I ___ (can) speak Japanese! | could | Ước về khả năng.
+G21.1 | He wishes he ___ (live) closer to his parents. | lived | Ước về hiện tại.
+G21.2 | I hope ___ (see) you again soon. | to see | hope + to V.
+# Q16
+G21.1 | Tôi không có xe hơi. (I wish …) | I wish I had a car. | Trái hiện tại.
+G21.1 | Tôi đã không nghe lời mẹ. (I wish / listen to) | I wish I had listened to my mother. ; I wish I had listened to my mum. | Trái quá khứ.
+G21.2 | Chúc bạn thi đậu. (I hope / pass / your exam) | I hope you pass your exam. ; I hope you will pass your exam. | hope cho điều có thể xảy ra.
+# Q08
+G21.1 | It's a pity I'm not taller. | WERE | I wish ___. | I were taller | Trái hiện tại.
+G21.1 | I regret selling my guitar. | SOLD | I wish I ___ my guitar. | had not sold | Trái quá khứ.
+G21.2 | I'd like you to get better soon. | HOPE | I ___ better soon. | hope you get ; hope you will get | Điều có thể xảy ra.
+## B1-U37 | Chọn V-ing, to V hoặc động từ nguyên mẫu sau động từ khác.
+# Q01
+G22.1 | Would you mind [to open/*opening] the window? | mind + V-ing.
+G22.2 | We can't afford [*to buy/buying] a new car. | afford + to V.
+G22.3 | My parents let me [to stay/*stay] up late on Saturdays. | let + người + V.
+G22.1 | He's good at [cook/*cooking]. | Sau giới từ dùng V-ing.
+G22.2 | She promised [*to write/writing] every week. | promise + to V.
+# Q01
+G22.4 | I'll never forget [*meeting/to meet] my idol for the first time. | Nhớ về việc đã xảy ra.
+G22.4 | Don't forget [locking/*to lock] the door when you leave. | Nhớ phải làm.
+G22.4 | He stopped [*smoking/to smoke] two years ago and feels much better. | Bỏ hẳn một thói quen.
+G22.4 | I was tired, so I stopped [having/*to have] a rest. | Dừng lại để làm việc khác.
+# Q02
+G22.1 | I'm looking forward to ___ you. | see / *seeing / be seeing / saw | to là giới từ.
+G22.3 | The sad film made me ___. | to cry / crying / *cry / cried | make + người + V.
+G22.2 | My teacher encouraged me ___ for the job. | apply / applying / *to apply / that I apply | encourage + người + to V.
+G22.1 | ___ too much sugar is bad for your teeth. | Eat / *Eating / To eating / Eaten | V-ing làm chủ ngữ.
+# Q04
+G22.2 | They decided ___ (not go) to the concert. | not to go | Phủ định: not to V.
+G22.1 | She avoids ___ (drive) at night. | driving | avoid + V-ing.
+G22.3 | I heard someone ___ (shout) my name, then it was quiet. | shout | Nghe trọn vẹn hành động.
+G22.3 | We watched the children ___ (play) in the park for a while. | playing ; play | Xem một phần của hành động đang diễn ra.
+# Q08
+G22.3 | We weren't allowed to use calculators. | LET | They didn't ___ calculators. | let us use | let + người + V.
+G22.2 | "I'll help you," Nam said to me. | OFFERED | Nam ___ me. | offered to help | offer + to V.
+G22.4 | I remember that I locked the door. | LOCKING | I ___ the door. | remember locking | Nhớ việc đã làm.
+## B1-U38 | Nói về hai đối tượng và đồng tình ngắn gọn.
+# Q01
+G23.1 | [*Both/Either] my parents are teachers. | Cả hai, động từ số nhiều.
+G23.2 | "I love pizza." "[*So do I/So am I]." | Câu trước là hiện tại đơn khẳng định.
+G23.1 | Neither of the answers [*is/isn't] correct. | neither đã mang nghĩa phủ định.
+G23.2 | "I haven't eaten yet." "[So have I/*Neither have I]." | Đồng tình với câu phủ định.
+G23.1 | You can have [both/*either] tea or coffee. | either … or.
+# Q07 | title: Twins
+> My twin sister and I are very similar. We (1) have long black hair, and (2) of us likes getting up early. She plays the violin and (3) do I. She can't cook and (4) can I! At weekends we usually stay at home: we (5) watch films or play board games.
+G23.1 | both | Cả hai đều có.
+G23.1 | neither | Cả hai đều không, động từ số ít likes.
+G23.2 | so | Đồng tình câu khẳng định.
+G23.2 | neither ; nor | Đồng tình câu phủ định.
+G23.1 | either | either … or.
+# Q16
+G23.1 | Nối câu: Tom can't swim. His sister can't swim. (neither … nor) | Neither Tom nor his sister can swim. | neither … nor + động từ khẳng định.
+G23.1 | Nối câu: Lan speaks French. Hoa speaks French. (both) | Both Lan and Hoa speak French. ; Lan and Hoa both speak French. | Động từ số nhiều.
+G23.2 | Đồng tình: "I went to bed late." (so / I) | So did I. | Quá khứ đơn dùng did.
+# Q08
+G23.1 | Ben isn't tall and he isn't short. | NEITHER | Ben is ___ short. | neither tall nor | neither … nor với tính từ.
+G23.2 | I don't like snakes. My brother doesn't like them. | NOR | I don't like snakes and ___ my brother. | nor does | nor + trợ động từ + S.
+G23.2 | She's a doctor. Her husband is a doctor. | SO | She's a doctor, and ___ husband. | so is her | so + be + S.
+## B1-U40 | Nối ý bằng từ chỉ thời gian, tương phản và điều kiện.
+# Q01
+G24.3 | [*Despite/Although] the heavy rain, the match continued. | Theo sau là cụm danh từ.
+G24.2 | [In spite of/*Although] he was tired, he finished the work. | Theo sau là mệnh đề.
+G24.1 | Wait here until the doctor [will call/*calls] you. | Không dùng will sau until.
+G19.7 | You'll be cold [*unless/if] you wear a coat. | unless = if … not.
+G24.4 | It's a small flat. [Although/*However], it's very bright. | Nối hai câu riêng có dấu phẩy.
+# Q02
+G24.1 | I'll phone you as soon as I ___ home. | will get / *get / got / am getting | Thì hiện tại sau as soon as.
+G24.3 | She passed the exam in spite of ___ ill. | she was / was / to be / *being | in spite of + V-ing.
+G24.4 | Tom loves football, ___ his brother hates it. | despite / *whereas / however / in spite | Đối lập hai sự thật.
+G24.2 | He didn't get the job ___ he had a lot of experience. | despite / however / *even though / in spite of | even though + mệnh đề.
+G04.6 | Don't cross the road until the light ___ green. | *turns / will turn / turned / is going to turn | Mệnh đề thời gian dùng hiện tại.
+# Q04
+G24.1 | We'll start the meeting when everyone ___ (be) here. | is | Hiện tại đơn sau when.
+G19.7 | Unless you ___ (study), you won't pass. | study | unless + thì hiện tại, đã có nghĩa phủ định.
+G24.1 | After she ___ (finish) work today, she'll go shopping. | finishes ; has finished | Hiện tại đơn hoặc hoàn thành sau after.
+G24.3 | Despite ___ (live) in France for years, he can't speak French. | living ; having lived | despite + V-ing.
+# Q08
+G24.3 | Although it was cold, we went swimming. | SPITE | We went swimming ___ the cold. | in spite of | in spite of + danh từ.
+G19.7 | We'll miss the bus if we don't leave now. | UNLESS | We'll miss the bus ___ now. | unless we leave | unless thay cho if … not.
+G24.2 | Despite being rich, he isn't happy. | ALTHOUGH | ___, he isn't happy. | although he is rich | although + mệnh đề.
+G24.4 | He was ill but he came to work. | HOWEVER | He was ill. ___ to work. | however, he came | however đứng đầu câu thứ hai.
+G24.1 | I'll do my homework first. Then I'll watch TV. | BEFORE | I'll do my homework ___ TV. | before I watch ; before watching | before + hiện tại hoặc V-ing.
+## B1-U41 | Nói về việc nhờ, thuê người khác làm hoặc việc xui xảy ra.
+# Q01
+G07.1 | I [cut my hair/*had my hair cut] at that new salon yesterday. | Thợ cắt cho mình.
+G07.1 | We're having the kitchen [paint/*painted] next week. | have + tân ngữ + V3.
+G07.2 | She [was stolen her bag/*had her bag stolen] on the bus. | Việc không mong muốn.
+G07.1 | Did you [*have the car washed/have washed the car] at the garage? | V3 đứng sau tân ngữ.
+# Q04
+G07.1 | You should ___ (have / your eyes / test) every year. | have your eyes tested | should + have + O + V3.
+G07.2 | I need to ___ (get / my passport / renew) before the trip. | get my passport renewed | get + O + V3, thân mật hơn.
+G07.1 | They ___ (have / a pizza / deliver) last night. | had a pizza delivered | Quá khứ đơn của have.
+G07.2 | He ___ (have / his nose / break) in a fight last year. | had his nose broken | Việc xui xảy ra.
+# Q08
+G07.1 | A mechanic is repairing my motorbike. | HAVING | I ___ by a mechanic. | am having my motorbike repaired | Hiện tại tiếp diễn của have sth done.
+G07.2 | Someone stole my phone on the train. | HAD | I ___ on the train. | had my phone stolen | have sth done chỉ việc xui.
+G07.1 | A photographer is going to take our picture. | TAKEN | We are going to ___ by a photographer. | have our picture taken ; get our picture taken | be going to + have + O + V3.
+G07.2 | An optician checked her eyes. | GOT | She ___. | got her eyes checked ; got her eyes checked by an optician | get + O + V3.
+# Q16
+G07.1 | we / have / our house / paint / at the moment | We are having our house painted at the moment. ; At the moment, we are having our house painted. | Đang thuê sơn nhà.
+G07.1 | how often / you / have / your hair / cut? | How often do you have your hair cut? | Nghi vấn với do.
+G07.2 | I / must / get / this watch / fix | I must get this watch fixed. | must + get + O + V3.
