@@ -13,6 +13,7 @@
     "db:seed": "tsx --env-file=.env.local scripts/seed.ts",
     "db:seed:grammar": "tsx --env-file=.env.local scripts/seed-grammar.ts",
     "db:seed:vocab": "tsx --env-file=.env.local scripts/seed-vocab.ts",
+    "db:seed:game": "tsx --env-file=.env.local scripts/seed-game.ts",
     "db:admin": "tsx --env-file=.env.local scripts/make-admin.ts"
   },
   "dependencies": {

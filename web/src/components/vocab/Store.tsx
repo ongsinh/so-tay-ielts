@@ -8,7 +8,7 @@ import type { MyList, StoreWord } from "@/lib/vocab/server";
 import { Dialog, useApp } from "../ClientRoot";
 import { Empty, Ipa, LevelChip, Say, WordBody } from "./ui";
 
-const SRC: Record<string, string> = { video: "Video", dictionary: "Từ điển", set: "Bộ từ", lesson: "Bài học", manual: "Tự thêm", file: "Nhập tệp", ai: "AI gợi ý" };
+const SRC: Record<string, string> = { video: "Video", dictionary: "Từ điển", set: "Bộ từ", lesson: "Bài học", manual: "Tự thêm", file: "Nhập tệp", ai: "AI gợi ý", game: "Game" };
 const LV = [["", "Mọi mức"], ["due", "Cần ôn"], ["0", "Mới"], ["1", "Đang học"], ["on", "Đang ôn"], ["5", "Đã thuộc"]] as const;
 
 export function Store({ words, lists, list, ai }: { words: StoreWord[]; lists: MyList[]; list: MyList | null; ai: boolean }) {

@@ -1,4 +1,4 @@
-import { BookA, BookMarked, GraduationCap, Home, LogIn, LogOut, Newspaper, PlaySquare, ShieldCheck, UserRound } from "lucide-react";
+import { BookA, Gamepad2, BookMarked, GraduationCap, Home, LogIn, LogOut, Newspaper, PlaySquare, ShieldCheck, UserRound } from "lucide-react";
 import Link from "next/link";
 import { logout } from "@/app/actions";
 import type { User } from "@/lib/auth";
@@ -7,7 +7,7 @@ import { Logo } from "./Logo";
 
 const NAV = [
   ["/", "Trang chủ", Home, "ivory", ""], ["/video", "Video", PlaySquare, "pink", ""], ["/ngu-phap", "Ngữ pháp", GraduationCap, "mint", ""], ["/tu-vung", "Từ vựng", BookMarked, "lavender", ""],
-  ["/tu-dien", "Từ điển", BookA, "teal", ""], ["/bang-tin", "Bảng tin", Newspaper, "peach", "hide-m"], ["/ho-so", "Hồ sơ", UserRound, "sky", ""],
+  ["/game", "Game", Gamepad2, "sky", ""], ["/tu-dien", "Từ điển", BookA, "teal", ""], ["/bang-tin", "Bảng tin", Newspaper, "peach", "hide-m"], ["/ho-so", "Hồ sơ", UserRound, "sky", ""],
 ] as const;
 export function Shell({ user, active, theme, children }: { user: User | null; active: string; theme: string; children: React.ReactNode }) {
   return (
@@ -16,7 +16,7 @@ export function Shell({ user, active, theme, children }: { user: User | null; ac
       <div className="app">
         <nav className="rail" aria-label="Điều hướng chính">
           <Link href="/" className="rail__logo hide-m" aria-label="Sổ Tay IELTS"><Logo /></Link>
-          {NAV.filter(([h]) => user || h === "/" || h === "/ngu-phap" || h === "/tu-vung").map(([href, label, Icon, t, c]) => (
+          {NAV.filter(([h]) => user || h === "/" || h === "/ngu-phap" || h === "/tu-vung" || h === "/game").map(([href, label, Icon, t, c]) => (
             <Link key={href} href={href} className={`rail__item theme-${t} ${c}`} aria-current={active === href ? "page" : undefined}><span className="rail__icon"><Icon size={20} /></span>{label}</Link>
           ))}
           {user?.role === "admin" && <Link href="/quan-tri" className="rail__item theme-kraft hide-m" aria-current={active === "/quan-tri" ? "page" : undefined}><span className="rail__icon"><ShieldCheck size={20} /></span>Quản trị</Link>}

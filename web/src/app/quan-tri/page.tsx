@@ -1,4 +1,4 @@
-import { BookMarked, Eye, EyeOff, GraduationCap, Pencil, Star, Users } from "lucide-react";
+import { Gamepad2, BookMarked, Eye, EyeOff, GraduationCap, Pencil, Star, Users } from "lucide-react";
 import Link from "next/link";
 import { geminiEnabled } from "@/lib/gemini";
 import { AddVideo } from "@/components/MyVideos";
@@ -17,7 +17,7 @@ export default async function Page() {
   ]);
   const tiles: [number, string][] = [[s.users, "tài khoản"], [s.lib, "video thư viện"], [s.mine, "video người dùng"], [s.errs, "lượt thêm lỗi (7 ngày)"]];
   return <Shell user={user} active="/quan-tri" theme="kraft"><div className="stack">
-    <header className="page-header"><div className="row wrap"><h1 className="t-display grow">Quản trị nội dung</h1><Link href="/quan-tri/tai-khoan" className="btn btn--soft btn--sm"><Users size={17} />Tài khoản</Link><Link href="/quan-tri/ngu-phap" className="btn btn--soft btn--sm"><GraduationCap size={17} />Nội dung ngữ pháp</Link><Link href="/quan-tri/tu-vung" className="btn btn--soft btn--sm"><BookMarked size={17} />Nội dung từ vựng</Link></div></header>
+    <header className="page-header"><div className="row wrap"><h1 className="t-display grow">Quản trị nội dung</h1><Link href="/quan-tri/tai-khoan" className="btn btn--soft btn--sm"><Users size={17} />Tài khoản</Link><Link href="/quan-tri/ngu-phap" className="btn btn--soft btn--sm"><GraduationCap size={17} />Nội dung ngữ pháp</Link><Link href="/quan-tri/tu-vung" className="btn btn--soft btn--sm"><BookMarked size={17} />Nội dung từ vựng</Link><Link href="/quan-tri/game" className="btn btn--soft btn--sm"><Gamepad2 size={17} />Nội dung game</Link></div></header>
     <section className="tiles">{tiles.map(([n, l]) => <div key={l} className="tile"><b className="num">{n}</b><span className="t-small">{l}</span></div>)}</section>
     <section className="card stack-s"><h2 className="t-h2">Chờ duyệt ({pending.length}).</h2>{pending.length ? <ul className="list">{pending.map((v) => <li key={v.id}><div className="grow"><Link href={`/video/${v.slug}?mode=chill`}><b>{v.title_en}</b></Link><p className="t-small">{v.channel_name} · {fmtTime(v.duration_sec)} · {v.cefr} · {v.name} đề xuất</p></div><Link className="btn btn--outline btn--sm" href={`/quan-tri/video/${v.id}`}>Sửa</Link><form action={reviewVideo} className="row"><input type="hidden" name="id" value={v.id} /><button className="btn btn--soft btn--sm" name="ok" value="0">Từ chối</button><button className="btn btn--accent btn--sm" name="ok" value="1">Duyệt</button></form></li>)}</ul> : <p>Không có video nào chờ duyệt.</p>}</section>
     <section className="card stack-s"><h2 className="t-h2">Thêm video vào thư viện.</h2><AddVideo auto={geminiEnabled()} left={99} asLibrary /></section>

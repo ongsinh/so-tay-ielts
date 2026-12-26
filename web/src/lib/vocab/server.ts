@@ -225,6 +225,16 @@ export async function addLesson(c: PoolClient, uid: string, vocab: string) {
   const r = await put(c, uid, items.slice(0, Math.max(0, await room(uid, c))), "lesson");
   await q("update saved_words set box=1,interval_days=1,learned_at=now(),due_at=now()+interval '1 day' where user_id=$1 and id=any($2) and box=0", [uid, r.ids], c);
 }
+/** Game BR-15: từ sai vào kho (nếu chưa có) với nguồn "game" và về hộp 1, hẹn ôn ngay. Kho đầy thì chỉ thêm phần còn chỗ. */
+export async function addGameWords(c: PoolClient, uid: string, items: Item[]) {
+  if (!items.length) return 0;
+  const have = new Set((await q("select word from saved_words where user_id=$1 and word=any($2) and deleted_at is null", [uid, items.map((x) => x.word)], c)).map((x) => x.word));
+  const fresh = items.filter((x) => !have.has(x.word)), keep = [...items.filter((x) => have.has(x.word)), ...fresh.slice(0, Math.max(0, await room(uid, c)))];
+  if (!keep.length) return 0;
+  const r = await put(c, uid, keep, "game");
+  await q("update saved_words set box=1,interval_days=0,due_at=now(),learned_at=coalesce(learned_at,now()) where user_id=$1 and id=any($2)", [uid, r.ids], c);
+  return r.ids.length;
+}
 /** Ôn thẻ ở module Ngữ pháp cũng cập nhật kho từ chung. */
 export async function fromCard(c: PoolClient, uid: string, entry: number, box: number, days: number) {
   const e = await one("select kind,term,pos,ipa,meaning,replace(coalesce(examples->>0,''),'*','') example from g_entries where id=$1", [entry], c);

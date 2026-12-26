@@ -285,3 +285,32 @@ create table if not exists v_push (
 );
 create index if not exists v_push_hour on v_push(hour);
 alter table users add column if not exists voice text not null default 'uk' check (voice in ('uk','us'));
+
+-- ===== Module Game Destination (3 game theo chặng sách B1, B2, C1 & C2) =====
+create table if not exists gm_sets (
+  id text primary key, book text not null check (book in ('B1','B2','C')), no int not null, units text not null, topic_en text not null, topic_vi text not null, grammar_vi text not null,
+  words jsonb not null, grammar jsonb not null, status text not null default 'published' check (status in ('draft','published','archived')), updated_at timestamptz not null default now()
+);
+create table if not exists gm_maps (id text primary key, rows text[] not null, status text not null default 'published' check (status in ('published','archived')));
+create table if not exists gm_sessions (
+  id uuid primary key default gen_random_uuid(), user_id uuid not null references users on delete cascade, game int not null check (game in (1,2,3,5,6,8)),
+  set_id text not null references gm_sets on delete cascade, map_id text, plan jsonb not null, state jsonb not null,
+  score int not null default 0, correct int not null default 0, started_at timestamptz not null default now(), deadline timestamptz not null, ended_at timestamptz, seconds int,
+  status text not null default 'active' check (status in ('active','done')), reason text check (reason in ('completed','time_up','three_wrong','no_path','quit')), xp int not null default 0
+);
+create unique index if not exists gm_sessions_one on gm_sessions(user_id, game) where status='active';
+create index if not exists gm_sessions_board on gm_sessions(set_id, game, ended_at) where status='done';
+create table if not exists gm_best (
+  user_id uuid not null references users on delete cascade, set_id text not null references gm_sets on delete cascade, game int not null,
+  score int not null, seconds int not null, last_score int not null, plays int not null default 1, updated_at timestamptz not null default now(), primary key (user_id, set_id, game)
+);
+create table if not exists gm_mistakes (
+  user_id uuid not null references users on delete cascade, item_id text not null, set_id text not null references gm_sets on delete cascade, kind text not null,
+  given text not null default '', times int not null default 1, last_at timestamptz not null default now(), resolved_at timestamptz, primary key (user_id, item_id)
+);
+
+-- ===== Module Game phần 2: G5 Thứ tự nào đúng?, G6 Chú khỉ thông minh, G8 Loại chữ cái thừa =====
+alter table gm_sets add column if not exists g5 jsonb not null default '[]';
+alter table gm_sets add column if not exists g8 jsonb not null default '[]';
+alter table gm_sessions drop constraint if exists gm_sessions_game_check;
+alter table gm_sessions add constraint gm_sessions_game_check check (game in (1,2,3,5,6,8));

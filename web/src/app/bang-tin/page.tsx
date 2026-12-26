@@ -6,7 +6,7 @@ import { q } from "@/lib/db";
 import { MODE_ICON } from "@/lib/icons";
 import { MODES, type Mode } from "@/lib/text";
 export const metadata = { title: "Bảng tin" };
-const EXTRA: Record<string, string> = { grammar: "Ngữ pháp và từ vựng", "grammar-test": "kiểm tra ngữ pháp", vocab: "Từ vựng" };
+const EXTRA: Record<string, string> = { grammar: "Ngữ pháp và từ vựng", "grammar-test": "kiểm tra ngữ pháp", vocab: "Từ vựng", game: "Game Destination" };
 const ago = (d: Date) => { const s = (Date.now() - d.getTime()) / 1000; return s < 60 ? "vừa xong" : s < 3600 ? `${Math.floor(s / 60)} phút trước` : s < 86400 ? `${Math.floor(s / 3600)} giờ trước` : `${Math.floor(s / 86400)} ngày trước`; };
 export default async function Page() {
   const user = await requireUser("/bang-tin");
